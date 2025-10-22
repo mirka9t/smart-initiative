@@ -1,0 +1,2838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal - SMART Education Ecosystem</title>
+    <meta name="description" content="SMART Journal - Premier academic publishing platform for student research. Submit your research papers, access peer-reviewed articles, and contribute to scientific knowledge.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">SMART</span>
+                    <span class="logo-subtitle">Education Ecosystem</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <div class="nav-links desktop-nav" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="olympiad.html" class="dropdown-item">Olympiad</a>
+                        <a href="academy.html" class="dropdown-item">Academy</a>
+                        <a href="startup.html" class="dropdown-item">Start-Up</a>
+                        <a href="essay.html" class="dropdown-item">Essay Challenge</a>
+                        <a href="journal.html" class="dropdown-item active">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="nav-link">Team</a>
+                <a href="partners.html" class="nav-link">Partners</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i data-lucide="sun"></i>
+                    </button>
+                    <div class="language-switcher">
+                        <button class="lang-toggle" id="langToggle">EN <i data-lucide="globe"></i></button>
+                        <div class="lang-menu" id="langMenu">
+                            <button data-lang="en">English</button>
+                            <button data-lang="uz">O'zbek</button>
+                            <button data-lang="ru">Русский</button>
+                        </div>
+                    </div>
+                    <a href="#submit" class="btn btn-primary">Submit Paper</a>
+                </div>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-content">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <div class="mobile-dropdown">
+                    <button class="mobile-dropdown-toggle">Programs <i data-lucide="chevron-down"></i></button>
+                    <div class="mobile-dropdown-menu">
+                        <a href="olympiad.html" class="mobile-nav-link">Olympiad</a>
+                        <a href="academy.html" class="mobile-nav-link">Academy</a>
+                        <a href="startup.html" class="mobile-nav-link">Start-Up</a>
+                        <a href="essay.html" class="mobile-nav-link">Essay Challenge</a>
+                        <a href="journal.html" class="mobile-nav-link active">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="mobile-nav-link">Team</a>
+                <a href="partners.html" class="mobile-nav-link">Partners</a>
+                <a href="blog.html" class="mobile-nav-link">Blog</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <div class="mobile-nav-actions">
+                    <button class="theme-toggle mobile" id="mobileThemeToggle">
+                        <i data-lucide="sun"></i> Toggle Theme
+                    </button>
+                    <div class="mobile-lang-switcher">
+                        <span>Language:</span>
+                        <button data-lang="en" class="active">EN</button>
+                        <button data-lang="uz">UZ</button>
+                        <button data-lang="ru">RU</button>
+                    </div>
+                    <a href="#submit" class="btn btn-primary mobile">Submit Paper</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="water-fill" id="waterFill"></div>
+    </div>
+
+    <!-- Quick Navigation -->
+    <div class="quick-nav" id="quickNav">
+        <button class="quick-nav-btn" data-target="hero">
+            <i data-lucide="home"></i>
+            <span>Home</span>
+        </button>
+        <button class="quick-nav-btn" data-target="latest">
+            <i data-lucide="newspaper"></i>
+            <span>Latest</span>
+        </button>
+        <button class="quick-nav-btn" data-target="categories">
+            <i data-lucide="folders"></i>
+            <span>Categories</span>
+        </button>
+        <button class="quick-nav-btn" data-target="process">
+            <i data-lucide="workflow"></i>
+            <span>Process</span>
+        </button>
+        <button class="quick-nav-btn" data-target="submit">
+            <i data-lucide="upload"></i>
+            <span>Submit</span>
+        </button>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-layout">
+        <!-- Hero Section -->
+        <section class="journal-hero" id="hero" data-section>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i data-lucide="file-text"></i>
+                        <span>SMART Journal</span>
+                    </div>
+                    <h1>Publish Your Research</h1>
+                    <p class="hero-description">Join the premier academic publishing platform for young researchers. Share your discoveries, contribute to scientific knowledge, and connect with a global community of scholars and innovators.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="300">0</div>
+                            <div class="stat-label">Papers Published</div>
+                            <div class="stat-sublabel">Peer-Reviewed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="85">0</div>
+                            <div class="stat-label">Acceptance Rate</div>
+                            <div class="stat-sublabel">Quality Focused</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="50000">0</div>
+                            <div class="stat-label">Global Readers</div>
+                            <div class="stat-sublabel">Monthly</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#submit" class="btn btn-primary btn-large">
+                            <i data-lucide="upload"></i>
+                            Submit Your Paper
+                        </a>
+                        <a href="#latest" class="btn btn-secondary btn-large">
+                            <i data-lucide="search"></i>
+                            Browse Articles
+                        </a>
+                    </div>
+
+                    <div class="journal-metrics">
+                        <div class="metric-item">
+                            <i data-lucide="eye"></i>
+                            <div class="metric-info">
+                                <span class="metric-value">2.5M</span>
+                                <span class="metric-label">Total Views</span>
+                            </div>
+                        </div>
+                        <div class="metric-item">
+                            <i data-lucide="download"></i>
+                            <div class="metric-info">
+                                <span class="metric-value">150K</span>
+                                <span class="metric-label">Downloads</span>
+                            </div>
+                        </div>
+                        <div class="metric-item">
+                            <i data-lucide="quote"></i>
+                            <div class="metric-info">
+                                <span class="metric-value">5,200</span>
+                                <span class="metric-label">Citations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="journal-preview">
+                        <div class="journal-header">
+                            <div class="journal-title">SMART Journal</div>
+                            <div class="journal-subtitle">Volume 5, Issue 2 - 2024</div>
+                            <div class="journal-issn">ISSN: 2789-SMART</div>
+                        </div>
+                        <div class="journal-content">
+                            <div class="article-preview">
+                                <div class="article-category">Computer Science</div>
+                                <h4>Machine Learning Approaches to Personalized Education</h4>
+                                <p class="article-authors">Sarah Chen, Michael Rodriguez, Aisha Patel</p>
+                                <p class="article-abstract">This study explores the application of machine learning algorithms in creating personalized learning experiences...</p>
+                                <div class="article-metrics">
+                                    <span><i data-lucide="eye"></i> 2.3K views</span>
+                                    <span><i data-lucide="download"></i> 450 downloads</span>
+                                </div>
+                            </div>
+                            <div class="more-articles">
+                                <span>+ 12 more articles in this issue</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Publications -->
+        <section class="latest-publications" id="latest" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="newspaper"></i>
+                        <span>Latest Publications</span>
+                    </div>
+                    <h2>Recent Research</h2>
+                    <p>Discover the latest research papers published by our global community of young researchers and scholars.</p>
+                </div>
+
+                <div class="publication-filter">
+                    <button class="filter-btn active" data-filter="all">All Articles</button>
+                    <button class="filter-btn" data-filter="computer-science">Computer Science</button>
+                    <button class="filter-btn" data-filter="physics">Physics</button>
+                    <button class="filter-btn" data-filter="biology">Biology</button>
+                    <button class="filter-btn" data-filter="mathematics">Mathematics</button>
+                    <button class="filter-btn" data-filter="engineering">Engineering</button>
+                </div>
+
+                <div class="publications-grid" id="publicationsGrid">
+                    <div class="publication-card featured" data-category="computer-science">
+                        <div class="publication-header">
+                            <div class="publication-category">Computer Science</div>
+                            <div class="publication-badge">Featured</div>
+                        </div>
+                        <div class="publication-content">
+                            <h3>Quantum Machine Learning for Educational Data Mining</h3>
+                            <p class="publication-authors">
+                                <span class="author">Dr. Sarah Chen</span>, 
+                                <span class="author">Prof. Michael Rodriguez</span>, 
+                                <span class="author">Alex Thompson</span>
+                            </p>
+                            <p class="publication-abstract">This research presents a novel approach to educational data mining using quantum machine learning algorithms, demonstrating significant improvements in pattern recognition and predictive accuracy for student learning outcomes.</p>
+                            <div class="publication-details">
+                                <span class="detail">
+                                    <i data-lucide="calendar"></i>
+                                    Published: Dec 15, 2024
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="file-text"></i>
+                                    15 pages
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="quote"></i>
+                                    12 citations
+                                </span>
+                            </div>
+                            <div class="publication-metrics">
+                                <div class="metric">
+                                    <i data-lucide="eye"></i>
+                                    <span>3.2K views</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="download"></i>
+                                    <span>890 downloads</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="star"></i>
+                                    <span>4.8 rating</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="publication-actions">
+                            <a href="article.html?id=quantum-ml-education" class="btn btn-primary">
+                                <i data-lucide="external-link"></i>
+                                Read Full Paper
+                            </a>
+                            <button class="btn btn-secondary collapsible-btn" data-target="abstract-1">
+                                <i data-lucide="eye"></i>
+                                View Abstract
+                            </button>
+                        </div>
+                        <div class="collapsible-content" id="abstract-1">
+                            <div class="abstract-content">
+                                <h4>Abstract</h4>
+                                <p>Educational data mining has emerged as a critical field for understanding and improving learning processes. This paper introduces quantum machine learning algorithms specifically designed for analyzing educational datasets. Our approach leverages quantum superposition and entanglement properties to process complex student interaction patterns more efficiently than classical methods. We demonstrate improvements in accuracy for predicting student performance, identifying learning difficulties, and personalizing educational content. The quantum algorithms show 23% better performance in pattern recognition compared to traditional machine learning approaches, with potential applications in adaptive learning systems, early intervention programs, and curriculum optimization.</p>
+                                <h5>Keywords:</h5>
+                                <p>Quantum computing, Machine learning, Educational data mining, Personalized learning, Student analytics</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-card" data-category="physics">
+                        <div class="publication-header">
+                            <div class="publication-category">Physics</div>
+                        </div>
+                        <div class="publication-content">
+                            <h3>Theoretical Analysis of Quantum Entanglement in Educational Modeling</h3>
+                            <p class="publication-authors">
+                                <span class="author">Maria Gonzalez</span>, 
+                                <span class="author">Dr. Elena Volkov</span>
+                            </p>
+                            <p class="publication-abstract">Investigation of quantum entanglement principles applied to modeling complex educational interactions and knowledge transfer processes.</p>
+                            <div class="publication-details">
+                                <span class="detail">
+                                    <i data-lucide="calendar"></i>
+                                    Published: Dec 10, 2024
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="file-text"></i>
+                                    22 pages
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="quote"></i>
+                                    8 citations
+                                </span>
+                            </div>
+                            <div class="publication-metrics">
+                                <div class="metric">
+                                    <i data-lucide="eye"></i>
+                                    <span>1.8K views</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="download"></i>
+                                    <span>340 downloads</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="star"></i>
+                                    <span>4.6 rating</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="publication-actions">
+                            <a href="article.html?id=quantum-entanglement-education" class="btn btn-primary">
+                                <i data-lucide="external-link"></i>
+                                Read Paper
+                            </a>
+                            <button class="btn btn-secondary collapsible-btn" data-target="abstract-2">
+                                <i data-lucide="eye"></i>
+                                Abstract
+                            </button>
+                        </div>
+                        <div class="collapsible-content" id="abstract-2">
+                            <div class="abstract-content">
+                                <h4>Abstract</h4>
+                                <p>This theoretical study explores the potential applications of quantum entanglement principles in educational modeling systems. We propose a novel framework where learning concepts are treated as quantum states that can become entangled, creating complex interdependencies that mirror real-world knowledge networks...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-card" data-category="biology">
+                        <div class="publication-header">
+                            <div class="publication-category">Biology</div>
+                        </div>
+                        <div class="publication-content">
+                            <h3>CRISPR Applications in Educational Biology Curricula</h3>
+                            <p class="publication-authors">
+                                <span class="author">Priya Patel</span>, 
+                                <span class="author">Dr. Lisa Thompson</span>
+                            </p>
+                            <p class="publication-abstract">Comprehensive review of integrating CRISPR gene editing technology into high school and undergraduate biology education programs.</p>
+                            <div class="publication-details">
+                                <span class="detail">
+                                    <i data-lucide="calendar"></i>
+                                    Published: Dec 5, 2024
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="file-text"></i>
+                                    18 pages
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="quote"></i>
+                                    15 citations
+                                </span>
+                            </div>
+                            <div class="publication-metrics">
+                                <div class="metric">
+                                    <i data-lucide="eye"></i>
+                                    <span>2.1K views</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="download"></i>
+                                    <span>620 downloads</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="star"></i>
+                                    <span>4.7 rating</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="publication-actions">
+                            <a href="article.html?id=crispr-education" class="btn btn-primary">
+                                <i data-lucide="external-link"></i>
+                                Read Paper
+                            </a>
+                            <button class="btn btn-secondary collapsible-btn" data-target="abstract-3">
+                                <i data-lucide="eye"></i>
+                                Abstract
+                            </button>
+                        </div>
+                        <div class="collapsible-content" id="abstract-3">
+                            <div class="abstract-content">
+                                <h4>Abstract</h4>
+                                <p>CRISPR-Cas9 gene editing technology has revolutionized biological research and holds tremendous educational value. This paper examines current approaches to teaching CRISPR technology in educational settings and proposes enhanced curriculum frameworks...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-card" data-category="mathematics">
+                        <div class="publication-header">
+                            <div class="publication-category">Mathematics</div>
+                        </div>
+                        <div class="publication-content">
+                            <h3>Topological Data Analysis in Educational Assessment</h3>
+                            <p class="publication-authors">
+                                <span class="author">James Wilson</span>, 
+                                <span class="author">Dr. Robert Kim</span>
+                            </p>
+                            <p class="publication-abstract">Novel application of topological data analysis methods for understanding complex patterns in student assessment data and learning trajectories.</p>
+                            <div class="publication-details">
+                                <span class="detail">
+                                    <i data-lucide="calendar"></i>
+                                    Published: Nov 28, 2024
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="file-text"></i>
+                                    20 pages
+                                </span>
+                                <span class="detail">
+                                    <i data-lucide="quote"></i>
+                                    7 citations
+                                </span>
+                            </div>
+                            <div class="publication-metrics">
+                                <div class="metric">
+                                    <i data-lucide="eye"></i>
+                                    <span>1.4K views</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="download"></i>
+                                    <span>280 downloads</span>
+                                </div>
+                                <div class="metric">
+                                    <i data-lucide="star"></i>
+                                    <span>4.5 rating</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="publication-actions">
+                            <a href="article.html?id=topology-assessment" class="btn btn-primary">
+                                <i data-lucide="external-link"></i>
+                                Read Paper
+                            </a>
+                            <button class="btn btn-secondary collapsible-btn" data-target="abstract-4">
+                                <i data-lucide="eye"></i>
+                                Abstract
+                            </button>
+                        </div>
+                        <div class="collapsible-content" id="abstract-4">
+                            <div class="abstract-content">
+                                <h4>Abstract</h4>
+                                <p>Traditional statistical methods for educational assessment often fail to capture the complex, non-linear relationships in student learning data. This paper introduces topological data analysis (TDA) as a powerful tool for understanding high-dimensional educational datasets...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="load-more-section">
+                    <button class="btn btn-secondary btn-large" id="loadMorePublications">
+                        <i data-lucide="plus"></i>
+                        Load More Publications
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Categories -->
+        <section class="categories-section" id="categories" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="folders"></i>
+                        <span>Research Categories</span>
+                    </div>
+                    <h2>Explore by Field</h2>
+                    <p>Browse our comprehensive collection of research papers organized by academic disciplines and research areas.</p>
+                </div>
+
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="cpu"></i>
+                        </div>
+                        <div class="category-content">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="cs-topics">
+                                    Computer Science & AI
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                            <div class="category-stats">
+                                <span>85 papers</span>
+                                <span>12K citations</span>
+                            </div>
+                        </div>
+                        <div class="collapsible-content category-content" id="cs-topics">
+                            <div class="topic-list">
+                                <div class="topic-item">
+                                    <h5>Machine Learning</h5>
+                                    <span class="topic-count">25 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Artificial Intelligence</h5>
+                                    <span class="topic-count">20 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Data Science</h5>
+                                    <span class="topic-count">15 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Quantum Computing</h5>
+                                    <span class="topic-count">12 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Computer Vision</h5>
+                                    <span class="topic-count">13 papers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="atom"></i>
+                        </div>
+                        <div class="category-content">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="physics-topics">
+                                    Physics & Astronomy
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                            <div class="category-stats">
+                                <span>62 papers</span>
+                                <span>8.5K citations</span>
+                            </div>
+                        </div>
+                        <div class="collapsible-content category-content" id="physics-topics">
+                            <div class="topic-list">
+                                <div class="topic-item">
+                                    <h5>Quantum Physics</h5>
+                                    <span class="topic-count">18 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Astrophysics</h5>
+                                    <span class="topic-count">15 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Particle Physics</h5>
+                                    <span class="topic-count">12 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Condensed Matter</h5>
+                                    <span class="topic-count">10 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Theoretical Physics</h5>
+                                    <span class="topic-count">7 papers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="dna"></i>
+                        </div>
+                        <div class="category-content">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="bio-topics">
+                                    Biology & Life Sciences
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                            <div class="category-stats">
+                                <span>75 papers</span>
+                                <span>9.2K citations</span>
+                            </div>
+                        </div>
+                        <div class="collapsible-content category-content" id="bio-topics">
+                            <div class="topic-list">
+                                <div class="topic-item">
+                                    <h5>Molecular Biology</h5>
+                                    <span class="topic-count">22 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Genetics</h5>
+                                    <span class="topic-count">18 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Biotechnology</h5>
+                                    <span class="topic-count">16 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Bioinformatics</h5>
+                                    <span class="topic-count">12 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Neuroscience</h5>
+                                    <span class="topic-count">7 papers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="calculator"></i>
+                        </div>
+                        <div class="category-content">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="math-topics">
+                                    Mathematics & Statistics
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                            <div class="category-stats">
+                                <span>45 papers</span>
+                                <span>6.8K citations</span>
+                            </div>
+                        </div>
+                        <div class="collapsible-content category-content" id="math-topics">
+                            <div class="topic-list">
+                                <div class="topic-item">
+                                    <h5>Applied Mathematics</h5>
+                                    <span class="topic-count">15 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Statistics</h5>
+                                    <span class="topic-count">12 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Pure Mathematics</h5>
+                                    <span class="topic-count">10 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Mathematical Modeling</h5>
+                                    <span class="topic-count">8 papers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="settings"></i>
+                        </div>
+                        <div class="category-content">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="eng-topics">
+                                    Engineering & Technology
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                            <div class="category-stats">
+                                <span>38 papers</span>
+                                <span>5.5K citations</span>
+                            </div>
+                        </div>
+                        <div class="collapsible-content category-content" id="eng-topics">
+                            <div class="topic-list">
+                                <div class="topic-item">
+                                    <h5>Robotics</h5>
+                                    <span class="topic-count">12 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Mechanical Engineering</h5>
+                                    <span class="topic-count">10 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Electrical Engineering</h5>
+                                    <span class="topic-count">8 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Materials Science</h5>
+                                    <span class="topic-count">8 papers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i data-lucide="beaker"></i>
+                        </div>
+                        <div class="category-content">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="chem-topics">
+                                    Chemistry & Materials
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                            <div class="category-stats">
+                                <span>28 papers</span>
+                                <span>4.2K citations</span>
+                            </div>
+                        </div>
+                        <div class="collapsible-content category-content" id="chem-topics">
+                            <div class="topic-list">
+                                <div class="topic-item">
+                                    <h5>Organic Chemistry</h5>
+                                    <span class="topic-count">10 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Physical Chemistry</h5>
+                                    <span class="topic-count">8 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Materials Science</h5>
+                                    <span class="topic-count">6 papers</span>
+                                </div>
+                                <div class="topic-item">
+                                    <h5>Nanotechnology</h5>
+                                    <span class="topic-count">4 papers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publication Process -->
+        <section class="process-section" id="process" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="workflow"></i>
+                        <span>Publication Process</span>
+                    </div>
+                    <h2>From Submission to Publication</h2>
+                    <p>Our rigorous peer-review process ensures high-quality research while supporting young researchers through every step.</p>
+                </div>
+
+                <div class="process-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-content">
+                            <h4>Initial Submission</h4>
+                            <p>Submit your research paper through our online portal with all required documentation.</p>
+                            <button class="collapsible-btn" data-target="submission-details">
+                                <i data-lucide="info"></i>
+                                Submission Requirements
+                            </button>
+                            <div class="collapsible-content" id="submission-details">
+                                <div class="process-details">
+                                    <ul>
+                                        <li>Complete manuscript in PDF format</li>
+                                        <li>Abstract (250 words maximum)</li>
+                                        <li>Keywords (5-10 relevant terms)</li>
+                                        <li>Author biography and affiliation</li>
+                                        <li>Conflict of interest disclosure</li>
+                                        <li>Supporting data and supplementary materials</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="timeline-duration">1-2 days</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-content">
+                            <h4>Initial Review</h4>
+                            <p>Editorial team conducts preliminary review for scope, originality, and technical quality.</p>
+                            <button class="collapsible-btn" data-target="review-criteria">
+                                <i data-lucide="info"></i>
+                                Review Criteria
+                            </button>
+                            <div class="collapsible-content" id="review-criteria">
+                                <div class="process-details">
+                                    <ul>
+                                        <li>Relevance to journal scope</li>
+                                        <li>Scientific rigor and methodology</li>
+                                        <li>Originality and novelty</li>
+                                        <li>Clarity of presentation</li>
+                                        <li>Ethical compliance</li>
+                                        <li>Data integrity and reproducibility</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="timeline-duration">1 week</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">3</div>
+                        <div class="timeline-content">
+                            <h4>Peer Review</h4>
+                            <p>Expert reviewers evaluate the paper and provide detailed feedback and recommendations.</p>
+                            <button class="collapsible-btn" data-target="peer-review-process">
+                                <i data-lucide="info"></i>
+                                Review Process
+                            </button>
+                            <div class="collapsible-content" id="peer-review-process">
+                                <div class="process-details">
+                                    <ul>
+                                        <li>Double-blind peer review system</li>
+                                        <li>Minimum 2 expert reviewers per paper</li>
+                                        <li>Detailed feedback on methodology and findings</li>
+                                        <li>Suggestions for improvement</li>
+                                        <li>Recommendation: Accept, Revise, or Reject</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="timeline-duration">2-4 weeks</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">4</div>
+                        <div class="timeline-content">
+                            <h4>Revision & Resubmission</h4>
+                            <p>Authors address reviewer comments and resubmit revised manuscripts with detailed response letters.</p>
+                            <button class="collapsible-btn" data-target="revision-guidelines">
+                                <i data-lucide="info"></i>
+                                Revision Guidelines
+                            </button>
+                            <div class="collapsible-content" id="revision-guidelines">
+                                <div class="process-details">
+                                    <ul>
+                                        <li>Address all reviewer comments systematically</li>
+                                        <li>Provide point-by-point response letter</li>
+                                        <li>Highlight changes in revised manuscript</li>
+                                        <li>Include additional experiments if requested</li>
+                                        <li>Maintain original research integrity</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="timeline-duration">2-6 weeks</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">5</div>
+                        <div class="timeline-content">
+                            <h4>Final Decision</h4>
+                            <p>Editorial board makes final publication decision based on revised manuscript and reviewer feedback.</p>
+                            <div class="timeline-duration">1 week</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">6</div>
+                        <div class="timeline-content">
+                            <h4>Publication</h4>
+                            <p>Accepted papers undergo final editing, formatting, and are published online with DOI assignment.</p>
+                            <div class="timeline-duration">2-3 weeks</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">85%</div>
+                        <div class="stat-label">Acceptance Rate</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">6-12</div>
+                        <div class="stat-label">Weeks Average</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2-3</div>
+                        <div class="stat-label">Peer Reviewers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Open Access</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Submission Form -->
+        <section class="submission-section" id="submit" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="upload"></i>
+                        <span>Submit Your Research</span>
+                    </div>
+                    <h2>Publish Your Research</h2>
+                    <p>Submit your original research paper to SMART Journal and contribute to the advancement of scientific knowledge.</p>
+                </div>
+
+                <div class="submission-content">
+                    <div class="submission-info">
+                        <h3>Why Publish with SMART Journal?</h3>
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <i data-lucide="globe"></i>
+                                <div>
+                                    <h5>Global Reach</h5>
+                                    <p>Your research reaches 50,000+ readers monthly</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="users"></i>
+                                <div>
+                                    <h5>Expert Review</h5>
+                                    <p>Rigorous peer review by leading researchers</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="unlock"></i>
+                                <div>
+                                    <h5>Open Access</h5>
+                                    <p>Free access for all readers worldwide</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="award"></i>
+                                <div>
+                                    <h5>Recognition</h5>
+                                    <p>Build your academic reputation early</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="submission-guidelines">
+                            <h4>
+                                <button class="collapsible-btn" data-target="guidelines-content">
+                                    <i data-lucide="file-text"></i>
+                                    Submission Guidelines
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h4>
+                            <div class="collapsible-content" id="guidelines-content">
+                                <div class="guidelines-details">
+                                    <h5>Manuscript Format</h5>
+                                    <ul>
+                                        <li>Use standard academic format (APA, IEEE, or field-specific)</li>
+                                        <li>Include title page with author information</li>
+                                        <li>Abstract: 250 words maximum</li>
+                                        <li>Main text: 3,000-8,000 words</li>
+                                        <li>References: Minimum 20 credible sources</li>
+                                        <li>Figures and tables properly labeled</li>
+                                    </ul>
+                                    <h5>Research Requirements</h5>
+                                    <ul>
+                                        <li>Original research not published elsewhere</li>
+                                        <li>Clear methodology and data analysis</li>
+                                        <li>Ethical approval for human/animal studies</li>
+                                        <li>Data availability statement</li>
+                                        <li>Conflict of interest disclosure</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="submission-form">
+                        <form class="journal-submission-form" id="journalForm">
+                            <div class="form-header">
+                                <h3>Submit Your Research Paper</h3>
+                                <p>Complete all fields to submit your research for peer review and publication consideration.</p>
+                            </div>
+
+                            <!-- Author Information -->
+                            <div class="form-section">
+                                <h4>
+                                    <button type="button" class="collapsible-btn section-toggle" data-target="author-section">
+                                        <i data-lucide="user"></i>
+                                        Author Information
+                                        <i data-lucide="chevron-down" class="chevron"></i>
+                                    </button>
+                                </h4>
+                                <div class="collapsible-content open" id="author-section">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="firstName">First Name *</label>
+                                            <input type="text" id="firstName" name="firstName" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="lastName">Last Name *</label>
+                                            <input type="text" id="lastName" name="lastName" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="email">Email Address *</label>
+                                            <input type="email" id="email" name="email" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="orcid">ORCID ID</label>
+                                            <input type="text" id="orcid" name="orcid" placeholder="0000-0000-0000-0000">
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="affiliation">Institution/Affiliation *</label>
+                                        <input type="text" id="affiliation" name="affiliation" placeholder="University, Department, Country" required>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="biography">Author Biography *</label>
+                                        <textarea id="biography" name="biography" rows="3" placeholder="Brief professional biography (100-200 words)..." required></textarea>
+                                    </div>
+
+                                    <div class="form-group checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="correspondingAuthor" value="yes">
+                                            <span class="checkmark"></span>
+                                            <span>I am the corresponding author for this submission</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Manuscript Details -->
+                            <div class="form-section">
+                                <h4>
+                                    <button type="button" class="collapsible-btn section-toggle" data-target="manuscript-section">
+                                        <i data-lucide="file-text"></i>
+                                        Manuscript Details
+                                        <i data-lucide="chevron-down" class="chevron"></i>
+                                    </button>
+                                </h4>
+                                <div class="collapsible-content" id="manuscript-section">
+                                    <div class="form-group">
+                                        <label for="paperTitle">Paper Title *</label>
+                                        <input type="text" id="paperTitle" name="paperTitle" required>
+                                    </div>
+
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="category">Research Category *</label>
+                                            <select id="category" name="category" required>
+                                                <option value="">Select category</option>
+                                                <option value="computer-science">Computer Science & AI</option>
+                                                <option value="physics">Physics & Astronomy</option>
+                                                <option value="biology">Biology & Life Sciences</option>
+                                                <option value="mathematics">Mathematics & Statistics</option>
+                                                <option value="engineering">Engineering & Technology</option>
+                                                <option value="chemistry">Chemistry & Materials</option>
+                                                <option value="interdisciplinary">Interdisciplinary</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="wordCount">Word Count *</label>
+                                            <input type="number" id="wordCount" name="wordCount" min="3000" max="8000" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="abstract">Abstract (250 words max) *</label>
+                                        <textarea id="abstract" name="abstract" rows="6" maxlength="250" required></textarea>
+                                        <div class="character-count">
+                                            <span id="abstractCount">0</span>/250 words
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="keywords">Keywords (5-10 keywords separated by commas) *</label>
+                                        <input type="text" id="keywords" name="keywords" placeholder="machine learning, education, data analysis, artificial intelligence" required>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="paperFile">Upload Manuscript (PDF) *</label>
+                                        <input type="file" id="paperFile" name="paperFile" accept=".pdf" required>
+                                        <div class="file-requirements">
+                                            <p>Requirements: PDF format, maximum 20MB, include all figures and tables</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="supplementaryFiles">Supplementary Materials (Optional)</label>
+                                        <input type="file" id="supplementaryFiles" name="supplementaryFiles" multiple accept=".pdf,.doc,.docx,.xlsx,.zip">
+                                        <div class="file-requirements">
+                                            <p>Optional: Data files, code, additional figures (max 50MB total)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Research Details -->
+                            <div class="form-section">
+                                <h4>
+                                    <button type="button" class="collapsible-btn section-toggle" data-target="research-section">
+                                        <i data-lucide="microscope"></i>
+                                        Research Details
+                                        <i data-lucide="chevron-down" class="chevron"></i>
+                                    </button>
+                                </h4>
+                                <div class="collapsible-content" id="research-section">
+                                    <div class="form-group">
+                                        <label for="methodology">Research Methodology *</label>
+                                        <select id="methodology" name="methodology" required>
+                                            <option value="">Select methodology</option>
+                                            <option value="experimental">Experimental Research</option>
+                                            <option value="theoretical">Theoretical Analysis</option>
+                                            <option value="computational">Computational Study</option>
+                                            <option value="observational">Observational Study</option>
+                                            <option value="review">Literature Review</option>
+                                            <option value="meta-analysis">Meta-Analysis</option>
+                                            <option value="case-study">Case Study</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="researchDuration">Research Duration</label>
+                                        <select id="researchDuration" name="researchDuration">
+                                            <option value="">Select duration</option>
+                                            <option value="1-3-months">1-3 months</option>
+                                            <option value="3-6-months">3-6 months</option>
+                                            <option value="6-12-months">6-12 months</option>
+                                            <option value="1-2-years">1-2 years</option>
+                                            <option value="2+-years">2+ years</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="fundingSource">Funding Source</label>
+                                        <input type="text" id="fundingSource" name="fundingSource" placeholder="Grant name, institution, or self-funded">
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="ethicsApproval">Ethics Approval</label>
+                                        <select id="ethicsApproval" name="ethicsApproval">
+                                            <option value="">Select ethics status</option>
+                                            <option value="not-required">Not required for this study</option>
+                                            <option value="approved">Approved by ethics committee</option>
+                                            <option value="pending">Ethics approval pending</option>
+                                            <option value="exempt">Study exempt from ethics review</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="dataAvailability">Data Availability Statement *</label>
+                                        <textarea id="dataAvailability" name="dataAvailability" rows="3" placeholder="Describe how readers can access the data supporting your conclusions..." required></textarea>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="conflictOfInterest">Conflict of Interest Declaration *</label>
+                                        <textarea id="conflictOfInterest" name="conflictOfInterest" rows="2" placeholder="Declare any potential conflicts of interest or state 'No conflicts of interest'" required></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Co-authors -->
+                            <div class="form-section">
+                                <h4>
+                                    <button type="button" class="collapsible-btn section-toggle" data-target="coauthors-section">
+                                        <i data-lucide="users"></i>
+                                        Co-authors (Optional)
+                                        <i data-lucide="chevron-down" class="chevron"></i>
+                                    </button>
+                                </h4>
+                                <div class="collapsible-content" id="coauthors-section">
+                                    <div id="coauthorsList">
+                                        <div class="coauthor-entry">
+                                            <div class="form-row">
+                                                <div class="form-group">
+                                                    <label for="coauthor1Name">Co-author Name</label>
+                                                    <input type="text" id="coauthor1Name" name="coauthor1Name" placeholder="Full name">
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="coauthor1Email">Email</label>
+                                                    <input type="email" id="coauthor1Email" name="coauthor1Email" placeholder="email@example.com">
+                                                </div>
+                                            </div>
+                                            <div class="form-group">
+                                                <label for="coauthor1Affiliation">Affiliation</label>
+                                                <input type="text" id="coauthor1Affiliation" name="coauthor1Affiliation" placeholder="Institution, Department, Country">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn btn-secondary" id="addCoauthor">
+                                        <i data-lucide="plus"></i>
+                                        Add Another Co-author
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Additional Information -->
+                            <div class="form-section">
+                                <h4>
+                                    <button type="button" class="collapsible-btn section-toggle" data-target="additional-section">
+                                        <i data-lucide="info"></i>
+                                        Additional Information
+                                        <i data-lucide="chevron-down" class="chevron"></i>
+                                    </button>
+                                </h4>
+                                <div class="collapsible-content" id="additional-section">
+                                    <div class="form-group">
+                                        <label for="previousSubmissions">Previous Submissions</label>
+                                        <textarea id="previousSubmissions" name="previousSubmissions" rows="2" placeholder="List any previous submissions of this work to other journals..."></textarea>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="suggestedReviewers">Suggested Reviewers (Optional)</label>
+                                        <textarea id="suggestedReviewers" name="suggestedReviewers" rows="3" placeholder="Suggest 3-5 potential reviewers with their affiliations and contact information..."></textarea>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="coverLetter">Cover Letter *</label>
+                                        <textarea id="coverLetter" name="coverLetter" rows="5" placeholder="Briefly explain the significance of your research, its contribution to the field, and why it's suitable for SMART Journal..." required></textarea>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Declarations -->
+                            <div class="form-section">
+                                <h4>Declarations & Agreements</h4>
+                                <div class="declarations">
+                                    <div class="form-group checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="originalWork" value="yes" required>
+                                            <span class="checkmark"></span>
+                                            <span>I confirm this is original work and has not been published elsewhere</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="form-group checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="authorRights" value="yes" required>
+                                            <span class="checkmark"></span>
+                                            <span>I have the right to publish this work and all co-authors have agreed to this submission</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="form-group checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="ethicalStandards" value="yes" required>
+                                            <span class="checkmark"></span>
+                                            <span>This research was conducted in accordance with ethical standards and institutional guidelines</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="form-group checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="openAccess" value="yes" required>
+                                            <span class="checkmark"></span>
+                                            <span>I agree to publish this work under open access terms</span>
+                                        </label>
+                                    </div>
+
+                                    <div class="form-group checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="newsletter" value="yes">
+                                            <span class="checkmark"></span>
+                                            <span>Send me updates about journal publications and research opportunities</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <i data-lucide="send"></i>
+                                Submit Research Paper
+                            </button>
+
+                            <p class="form-note">
+                                <i data-lucide="info"></i>
+                                Your submission will undergo initial editorial review within 5 business days. If accepted for peer review, you'll be notified with timeline details.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scholarship Application -->
+        <section class="scholarship-section" id="scholarship" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="graduation-cap"></i>
+                        <span>SMART Academy Scholarship</span>
+                    </div>
+                    <h2>Full Scholarship Application</h2>
+                    <p>Apply for our comprehensive scholarship program covering tuition, mentorship, research opportunities, and career support. Up to $50,000 in educational support.</p>
+                </div>
+
+                <div class="scholarship-info">
+                    <div class="scholarship-benefits">
+                        <div class="benefit-card">
+                            <i data-lucide="dollar-sign"></i>
+                            <h4>Full Tuition Coverage</h4>
+                            <p>Up to $50,000 for program tuition and fees</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i data-lucide="user-check"></i>
+                            <h4>Personal Mentorship</h4>
+                            <p>1:1 mentoring with industry leaders</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i data-lucide="briefcase"></i>
+                            <h4>Career Support</h4>
+                            <p>Internship placement and job assistance</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i data-lucide="globe"></i>
+                            <h4>Global Network</h4>
+                            <p>Access to international alumni network</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="massive-application">
+                    <form class="scholarship-form" id="scholarshipForm">
+                        <div class="form-progress">
+                            <div class="progress-steps">
+                                <div class="step active" data-step="1">Personal Info</div>
+                                <div class="step" data-step="2">Academic</div>
+                                <div class="step" data-step="3">Financial</div>
+                                <div class="step" data-step="4">Essays</div>
+                                <div class="step" data-step="5">Review</div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 20%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Step 1: Personal Information -->
+                        <div class="form-step active" id="step1">
+                            <h3>Personal Information</h3>
+                            <!-- [Comprehensive form fields would go here - similar structure to previous forms but much more detailed] -->
+                            <div class="form-navigation">
+                                <button type="button" class="btn btn-primary next-step" data-next="2">
+                                    Next: Academic Information
+                                    <i data-lucide="arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Additional steps would continue here -->
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">SMART</span>
+                        <span class="logo-subtitle">Education Ecosystem</span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering the next generation through Science, Mathematics, Academy, Research, and Technology.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i data-lucide="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Programs</h4>
+                        <ul>
+                            <li><a href="olympiad.html">Olympiad</a></li>
+                            <li><a href="academy.html">Academy</a></li>
+                            <li><a href="startup.html">Start-Up</a></li>
+                            <li><a href="essay.html">Essay Challenge</a></li>
+                            <li><a href="journal.html">Journal</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="partners.html">Partners</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">News</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Newsletter</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Community</a></li>
+                            <li><a href="#">Alumni</a></li>
+                            <li><a href="#">Mentorship</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 SMART Education Ecosystem. All rights reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Telegram Bot Integration
+        const TELEGRAM_BOT_TOKEN = '7618051696:AAEkGRf5A9fFoL-QTVCWgiqV7Hpf_OD6WVQ';
+        const TELEGRAM_CHAT_ID = '6325688361';
+
+        async function sendToTelegram(message, file = null) {
+            const baseUrl = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}`;
+            
+            try {
+                if (file) {
+                    const formData = new FormData();
+                    formData.append('chat_id', TELEGRAM_CHAT_ID);
+                    formData.append('document', file);
+                    formData.append('caption', message);
+                    formData.append('parse_mode', 'HTML');
+                    
+                    const response = await fetch(`${baseUrl}/sendDocument`, {
+                        method: 'POST',
+                        body: formData
+                    });
+                    return response.ok;
+                } else {
+                    const response = await fetch(`${baseUrl}/sendMessage`, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            chat_id: TELEGRAM_CHAT_ID,
+                            text: message,
+                            parse_mode: 'HTML'
+                        })
+                    });
+                    return response.ok;
+                }
+            } catch (error) {
+                console.error('Error sending to Telegram:', error);
+                return false;
+            }
+        }
+
+        // PDF Generation for Journal Submissions
+        function generateJournalPDF(formData) {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+            
+            // Header
+            doc.setFontSize(18);
+            doc.setTextColor(247, 165, 36);
+            doc.text('SMART Journal Submission', 20, 25);
+            
+            doc.setFontSize(12);
+            doc.setTextColor(0, 0, 0);
+            
+            let y = 45;
+            const lineHeight = 7;
+            
+            // Author Information
+            doc.setFont(undefined, 'bold');
+            doc.text('AUTHOR INFORMATION', 20, y);
+            y += lineHeight + 3;
+            
+            doc.setFont(undefined, 'normal');
+            const authorFields = [
+                ['Name', `${formData.firstName} ${formData.lastName}`],
+                ['Email', formData.email],
+                ['ORCID', formData.orcid || 'Not provided'],
+                ['Affiliation', formData.affiliation]
+            ];
+            
+            authorFields.forEach(([label, value]) => {
+                doc.setFont(undefined, 'bold');
+                doc.text(`${label}:`, 20, y);
+                doc.setFont(undefined, 'normal');
+                doc.text(String(value), 55, y);
+                y += lineHeight;
+            });
+            
+            // Manuscript Details
+            y += 10;
+            doc.setFont(undefined, 'bold');
+            doc.text('MANUSCRIPT DETAILS', 20, y);
+            y += lineHeight + 3;
+            
+            const manuscriptFields = [
+                ['Title', formData.paperTitle],
+                ['Category', formData.category],
+                ['Word Count', formData.wordCount],
+                ['Keywords', formData.keywords]
+            ];
+            
+            manuscriptFields.forEach(([label, value]) => {
+                doc.setFont(undefined, 'bold');
+                doc.text(`${label}:`, 20, y);
+                doc.setFont(undefined, 'normal');
+                const textLines = doc.splitTextToSize(String(value), 140);
+                doc.text(textLines, 20, y + lineHeight);
+                y += lineHeight + (textLines.length * lineHeight);
+            });
+            
+            // Abstract
+            y += 10;
+            doc.setFont(undefined, 'bold');
+            doc.text('ABSTRACT', 20, y);
+            y += lineHeight + 3;
+            doc.setFont(undefined, 'normal');
+            const abstractLines = doc.splitTextToSize(formData.abstract, 170);
+            doc.text(abstractLines, 20, y);
+            
+            return doc;
+        }
+
+        // Auto-scroll function
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Journal page specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Quick navigation
+            const quickNavBtns = document.querySelectorAll('.quick-nav-btn');
+            quickNavBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const target = btn.dataset.target;
+                    scrollToSection(target);
+                    
+                    quickNavBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                });
+            });
+
+            // Collapsible sections
+            const collapsibleBtns = document.querySelectorAll('.collapsible-btn');
+            collapsibleBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetId = btn.dataset.target;
+                    const content = document.getElementById(targetId);
+                    const chevron = btn.querySelector('.chevron');
+                    const isOpen = content.classList.contains('open');
+                    
+                    if (isOpen) {
+                        content.classList.remove('open');
+                        btn.classList.remove('active');
+                        if (chevron) chevron.style.transform = 'rotate(0deg)';
+                    } else {
+                        content.classList.add('open');
+                        btn.classList.add('active');
+                        if (chevron) chevron.style.transform = 'rotate(180deg)';
+                        
+                        setTimeout(() => {
+                            content.scrollIntoView({ 
+                                behavior: 'smooth', 
+                                block: 'nearest' 
+                            });
+                        }, 300);
+                    }
+                });
+            });
+
+            // Section toggles for form
+            const sectionToggles = document.querySelectorAll('.section-toggle');
+            sectionToggles.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetId = btn.dataset.target;
+                    const content = document.getElementById(targetId);
+                    const chevron = btn.querySelector('.chevron');
+                    const isOpen = content.classList.contains('open');
+                    
+                    if (isOpen) {
+                        content.classList.remove('open');
+                        if (chevron) chevron.style.transform = 'rotate(0deg)';
+                    } else {
+                        content.classList.add('open');
+                        if (chevron) chevron.style.transform = 'rotate(180deg)';
+                        
+                        setTimeout(() => {
+                            content.scrollIntoView({ 
+                                behavior: 'smooth', 
+                                block: 'nearest' 
+                            });
+                        }, 300);
+                    }
+                });
+            });
+
+            // Publication filtering
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const publicationCards = document.querySelectorAll('.publication-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.dataset.filter;
+                    
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    publicationCards.forEach(card => {
+                        if (filter === 'all' || card.dataset.category === filter) {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeInUp 0.5s ease-out';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Character counter for abstract
+            const abstractTextarea = document.getElementById('abstract');
+            const abstractCounter = document.getElementById('abstractCount');
+            
+            if (abstractTextarea && abstractCounter) {
+                abstractTextarea.addEventListener('input', () => {
+                    const wordCount = abstractTextarea.value.trim().split(/\s+/).length;
+                    abstractCounter.textContent = wordCount;
+                    
+                    if (wordCount > 250) {
+                        abstractCounter.style.color = 'var(--smart-error)';
+                    } else {
+                        abstractCounter.style.color = 'var(--muted-foreground)';
+                    }
+                });
+            }
+
+            // Add co-author functionality
+            let coauthorCount = 1;
+            const addCoauthorBtn = document.getElementById('addCoauthor');
+            if (addCoauthorBtn) {
+                addCoauthorBtn.addEventListener('click', () => {
+                    coauthorCount++;
+                    const coauthorsList = document.getElementById('coauthorsList');
+                    
+                    const coauthorEntry = document.createElement('div');
+                    coauthorEntry.className = 'coauthor-entry';
+                    coauthorEntry.innerHTML = `
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="coauthor${coauthorCount}Name">Co-author Name</label>
+                                <input type="text" id="coauthor${coauthorCount}Name" name="coauthor${coauthorCount}Name" placeholder="Full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="coauthor${coauthorCount}Email">Email</label>
+                                <input type="email" id="coauthor${coauthorCount}Email" name="coauthor${coauthorCount}Email" placeholder="email@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="coauthor${coauthorCount}Affiliation">Affiliation</label>
+                            <input type="text" id="coauthor${coauthorCount}Affiliation" name="coauthor${coauthorCount}Affiliation" placeholder="Institution, Department, Country">
+                        </div>
+                        <button type="button" class="btn btn-small btn-secondary remove-coauthor">
+                            <i data-lucide="minus"></i>
+                            Remove
+                        </button>
+                    `;
+                    
+                    coauthorsList.appendChild(coauthorEntry);
+                    
+                    // Add remove functionality
+                    const removeBtn = coauthorEntry.querySelector('.remove-coauthor');
+                    removeBtn.addEventListener('click', () => {
+                        coauthorEntry.remove();
+                    });
+                });
+            }
+
+            // Journal form submission
+            const journalForm = document.getElementById('journalForm');
+            if (journalForm) {
+                journalForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    
+                    const formData = new FormData(journalForm);
+                    const data = Object.fromEntries(formData);
+                    
+                    const submitBtn = journalForm.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = '<i data-lucide="loader"></i> Submitting...';
+                    submitBtn.disabled = true;
+
+                    try {
+                        // Generate PDF
+                        const pdf = generateJournalPDF(data);
+                        const pdfBlob = pdf.output('blob');
+                        const pdfFile = new File([pdfBlob], `journal-submission-${data.firstName}-${data.lastName}.pdf`, { type: 'application/pdf' });
+                        
+                        // Create message
+                        const message = `
+📄 <b>New Journal Submission</b>
+
+👤 <b>Author:</b>
+${data.firstName} ${data.lastName}
+${data.email}
+${data.affiliation}
+
+📚 <b>Manuscript:</b>
+Title: "${data.paperTitle}"
+Category: ${data.category}
+Word Count: ${data.wordCount}
+
+📝 <b>Abstract:</b>
+${data.abstract}
+
+🏷️ <b>Keywords:</b> ${data.keywords}
+
+⚗️ <b>Research:</b>
+Methodology: ${data.methodology}
+Ethics: ${data.ethicsApproval || 'Not specified'}
+
+⏰ Submitted: ${new Date().toLocaleString()}
+                        `;
+
+                        const success = await sendToTelegram(message, pdfFile);
+                        
+                        if (success) {
+                            alert('Research paper submitted successfully! Your submission will undergo initial editorial review within 5 business days.');
+                            journalForm.reset();
+                        } else {
+                            alert('There was an error submitting your paper. Please try again.');
+                        }
+                        
+                    } catch (error) {
+                        console.error('Submission error:', error);
+                        alert('Error processing submission. Please try again.');
+                    }
+
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    lucide.createIcons();
+                });
+            }
+        });
+    </script>
+
+    <style>
+        /* Journal page specific styles */
+        .journal-hero {
+            background: linear-gradient(135deg, #1e40af 0%, var(--primary) 50%, #059669 100%);
+            color: var(--primary-foreground);
+            padding: 8rem 0 6rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .journal-metrics {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .metric-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius-lg);
+            backdrop-filter: blur(10px);
+        }
+
+        .metric-item i {
+            font-size: var(--font-size-xl);
+        }
+
+        .metric-value {
+            display: block;
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-bold);
+            line-height: 1;
+        }
+
+        .metric-label {
+            display: block;
+            font-size: var(--font-size-sm);
+            opacity: 0.9;
+        }
+
+        .journal-preview {
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--smart-navy);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            min-width: 400px;
+        }
+
+        .journal-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .journal-title {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-bold);
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .journal-subtitle {
+            color: var(--smart-navy);
+            margin-bottom: 0.25rem;
+        }
+
+        .journal-issn {
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+        }
+
+        .article-preview {
+            margin-bottom: 1.5rem;
+        }
+
+        .article-category {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: 50px;
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-medium);
+            margin-bottom: 1rem;
+        }
+
+        .article-preview h4 {
+            color: var(--smart-navy);
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+
+        .article-authors {
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+            margin-bottom: 0.75rem;
+        }
+
+        .article-abstract {
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+            line-height: 1.5;
+            margin-bottom: 1rem;
+        }
+
+        .article-metrics {
+            display: flex;
+            gap: 1rem;
+            font-size: var(--font-size-xs);
+            color: var(--muted-foreground);
+        }
+
+        .article-metrics span {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .more-articles {
+            text-align: center;
+            color: var(--primary);
+            font-weight: var(--font-weight-medium);
+            font-size: var(--font-size-sm);
+        }
+
+        /* Quick navigation styles (reused from essay page) */
+        .quick-nav {
+            position: fixed;
+            right: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: var(--z-fixed);
+            display: none;
+        }
+
+        @media (min-width: 1200px) {
+            .quick-nav {
+                display: flex;
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+
+        .quick-nav-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius);
+            color: var(--foreground);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            min-width: 120px;
+            opacity: 0.8;
+        }
+
+        .quick-nav-btn:hover,
+        .quick-nav-btn.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+            opacity: 1;
+            transform: translateX(-5px);
+        }
+
+        .latest-publications {
+            padding: 6rem 0;
+            background: var(--muted);
+        }
+
+        .dark .latest-publications {
+            background: var(--smart-slate);
+        }
+
+        .publication-filter {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin: 3rem 0;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border: 1px solid var(--border);
+            background: var(--background);
+            color: var(--foreground);
+            border-radius: 50px;
+            font-weight: var(--font-weight-medium);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-color: var(--primary);
+        }
+
+        .publications-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .publications-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .publication-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            transition: all var(--transition-normal);
+        }
+
+        .publication-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .publication-card.featured {
+            grid-column: 1 / -1;
+            border: 2px solid var(--primary);
+            position: relative;
+        }
+
+        .publication-card.featured::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), #059669);
+        }
+
+        .publication-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .publication-category {
+            padding: 0.25rem 0.75rem;
+            background: rgba(30, 64, 175, 0.1);
+            color: #1e40af;
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .publication-badge {
+            padding: 0.25rem 0.75rem;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: 50px;
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-bold);
+        }
+
+        .publication-content h3 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .publication-authors {
+            margin-bottom: 1rem;
+            font-size: var(--font-size-sm);
+        }
+
+        .author {
+            color: var(--primary);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .publication-abstract {
+            color: var(--muted-foreground);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .publication-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+        }
+
+        .detail {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .detail i {
+            color: var(--primary);
+        }
+
+        .publication-metrics {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+        }
+
+        .metric {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .metric i {
+            color: var(--primary);
+        }
+
+        .publication-actions {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .abstract-content {
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+            margin-top: 1rem;
+        }
+
+        .abstract-content h4 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .abstract-content h5 {
+            color: var(--foreground);
+            margin: 1.5rem 0 0.5rem 0;
+        }
+
+        .abstract-content p {
+            color: var(--muted-foreground);
+            line-height: 1.6;
+        }
+
+        .load-more-section {
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .categories-section {
+            padding: 6rem 0;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .categories-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .categories-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .category-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            transition: all var(--transition-normal);
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .category-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), #059669);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius);
+            margin-bottom: 1.5rem;
+            font-size: var(--font-size-2xl);
+        }
+
+        .category-content h3 {
+            margin-bottom: 1rem;
+        }
+
+        .category-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            background: none;
+            border: none;
+            color: var(--foreground);
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .category-stats {
+            display: flex;
+            gap: 1rem;
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+        }
+
+        .category-content {
+            margin-top: 1rem;
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+        }
+
+        .topic-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .topic-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background: var(--card);
+            border-radius: var(--border-radius);
+        }
+
+        .topic-item h5 {
+            color: var(--foreground);
+            margin: 0;
+        }
+
+        .topic-count {
+            color: var(--primary);
+            font-weight: var(--font-weight-medium);
+            font-size: var(--font-size-sm);
+        }
+
+        .process-section {
+            padding: 6rem 0;
+            background: var(--muted);
+        }
+
+        .dark .process-section {
+            background: var(--smart-slate);
+        }
+
+        .process-timeline {
+            margin-top: 3rem;
+            position: relative;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--primary);
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .timeline-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: 50%;
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-bold);
+            flex-shrink: 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .timeline-content {
+            flex: 1;
+            padding-top: 0.5rem;
+        }
+
+        .timeline-content h4 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .timeline-content p {
+            color: var(--muted-foreground);
+            margin-bottom: 1.5rem;
+        }
+
+        .timeline-duration {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--primary);
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+            margin-top: 1rem;
+        }
+
+        .process-details {
+            padding: 1.5rem;
+            background: var(--card);
+            border-radius: var(--border-radius);
+            margin-top: 1rem;
+        }
+
+        .process-details ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .process-details li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--muted-foreground);
+        }
+
+        .process-details li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: var(--font-weight-bold);
+        }
+
+        .process-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, var(--primary), #059669);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius-lg);
+        }
+
+        .process-stats .stat-item {
+            text-align: center;
+        }
+
+        .process-stats .stat-number {
+            display: block;
+            font-size: var(--font-size-3xl);
+            font-weight: var(--font-weight-bold);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .process-stats .stat-label {
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-medium);
+            opacity: 0.9;
+        }
+
+        .submission-section {
+            padding: 6rem 0;
+        }
+
+        .submission-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: start;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 1024px) {
+            .submission-content {
+                grid-template-columns: 1fr 0.8fr;
+            }
+        }
+
+        .submission-info h3 {
+            color: var(--foreground);
+            margin-bottom: 2rem;
+        }
+
+        .benefits-list {
+            margin-bottom: 3rem;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .benefit-item i {
+            color: var(--primary);
+            font-size: var(--font-size-xl);
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+
+        .benefit-item h5 {
+            color: var(--foreground);
+            margin-bottom: 0.25rem;
+        }
+
+        .benefit-item p {
+            color: var(--muted-foreground);
+            margin: 0;
+        }
+
+        .submission-guidelines {
+            padding: 2rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+        }
+
+        .guidelines-details {
+            margin-top: 1rem;
+        }
+
+        .guidelines-details h5 {
+            color: var(--foreground);
+            margin: 1.5rem 0 0.75rem 0;
+        }
+
+        .guidelines-details h5:first-child {
+            margin-top: 0;
+        }
+
+        .guidelines-details ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .guidelines-details li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--muted-foreground);
+        }
+
+        .guidelines-details li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: var(--font-weight-bold);
+        }
+
+        .submission-form {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .form-header h3 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-header p {
+            color: var(--muted-foreground);
+        }
+
+        .form-section {
+            margin-bottom: 2rem;
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+
+        .form-section h4 {
+            margin: 0;
+        }
+
+        .section-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 1rem 1.5rem;
+            background: var(--muted);
+            border: none;
+            color: var(--foreground);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .section-toggle:hover {
+            background: rgba(247, 165, 36, 0.1);
+        }
+
+        .section-toggle i.chevron {
+            transition: transform var(--transition-fast);
+        }
+
+        .form-section .collapsible-content {
+            padding: 2rem 1.5rem;
+        }
+
+        .coauthor-entry {
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .remove-coauthor {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+        }
+
+        .declarations {
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+        }
+
+        /* Scholarship section styles */
+        .scholarship-section {
+            padding: 6rem 0;
+            background: linear-gradient(135deg, var(--primary), #059669);
+            color: var(--primary-foreground);
+        }
+
+        .scholarship-benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .benefit-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: var(--border-radius-lg);
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .benefit-card i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card h4 {
+            color: var(--primary-foreground);
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .massive-application {
+            background: var(--smart-white);
+            color: var(--smart-navy);
+            border-radius: var(--border-radius-lg);
+            padding: 3rem;
+            margin-top: 3rem;
+        }
+
+        .form-progress {
+            margin-bottom: 3rem;
+        }
+
+        .progress-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+        }
+
+        .step {
+            padding: 0.5rem 1rem;
+            background: var(--muted);
+            color: var(--muted-foreground);
+            border-radius: var(--border-radius);
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .step.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+        }
+
+        .form-progress .progress-bar {
+            width: 100%;
+            height: 4px;
+            background: var(--muted);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .form-progress .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .form-step {
+            display: none;
+        }
+
+        .form-step.active {
+            display: block;
+            animation: fadeInUp 0.5s ease-out;
+        }
+
+        .form-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+
+        /* Collapsible styles */
+        .collapsible-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-normal);
+        }
+
+        .collapsible-content.open {
+            max-height: 2000px;
+        }
+
+        .collapsible-btn {
+            position: relative;
+        }
+
+        .collapsible-btn.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+        }
+
+        /* Form styles (reused) */
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 640px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--foreground);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius);
+            background: var(--input-background);
+            color: var(--foreground);
+            font-family: inherit;
+            transition: border-color var(--transition-fast);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .character-count {
+            text-align: right;
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+            margin-top: 0.25rem;
+        }
+
+        .file-requirements {
+            margin-top: 0.5rem;
+        }
+
+        .file-requirements p {
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+            margin: 0;
+        }
+
+        .checkbox-group {
+            margin: 2rem 0;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            cursor: pointer;
+            font-weight: var(--font-weight-normal);
+        }
+
+        .checkmark {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--border);
+            border-radius: 4px;
+            background: var(--background);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .checkbox-label input[type="checkbox"]:checked + .checkmark {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .checkbox-label input[type="checkbox"]:checked + .checkmark::after {
+            content: '✓';
+            color: var(--primary-foreground);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            display: none;
+        }
+
+        .form-note {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            padding: 1rem;
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--muted-foreground);
+            border-radius: var(--border-radius);
+            font-size: var(--font-size-sm);
+        }
+
+        @media (max-width: 767px) {
+            .journal-hero {
+                padding: 6rem 0 4rem;
+            }
+
+            .journal-preview {
+                min-width: auto;
+                margin-top: 3rem;
+            }
+
+            .journal-metrics {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .publication-card.featured {
+                grid-column: 1;
+            }
+
+            .publication-actions {
+                flex-direction: column;
+            }
+
+            .process-timeline::before {
+                left: 20px;
+            }
+
+            .timeline-number {
+                width: 40px;
+                height: 40px;
+                font-size: var(--font-size-lg);
+            }
+
+            .timeline-item {
+                gap: 1rem;
+            }
+        }
+    </style>
+</body>
+</html>

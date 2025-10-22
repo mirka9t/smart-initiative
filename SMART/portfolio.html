@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <td style="border: 1px solid black; padding: 10px;">
+            <h1>1.Lamborghini</h1>
+            <ol>
+                <li>Model: Aventador</li>
+                <li>Year: 2020</li>
+                <li>Color: Red</li>
+                <li>Price: $400,000</li>
+            </ol>
+        </td>
+
+     <td style="border: 1px solid black; padding: 10px;">
+            <h1>1.Audi</h1>
+            <ol>
+                <li>Model: R8</li>
+                <li>Year: 2020</li>
+                <li>Color: Blue</li>
+                <li>Price: $200,000</li>
+            </ol>
+        </td>
+    </table>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            width: 50%;
+            vertical-align: top;
+        }
+        h1 {
+            font-size: 24px;
+            color: #333;
+        }
+        ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 16px;
+            color: #555;
+        }
+    </style>
+    <script>
+        // Add any JavaScript functionality if needed
+        const cars = [
+            {
+                brand: "Lamborghini",
+                model: "Aventador",
+                year: 2020,
+                color: "Red",
+                price: 400000
+            },
+            {
+                brand: "Audi",
+                model: "R8",
+                year: 2020,
+                color: "Blue",
+                price: 200000
+            }
+        ];
+        console.log(cars);
+        // You can add more JavaScript functionality here
+        cars.forEach(car => {
+            console.log(`${car.brand} ${car.model} is a ${car.color} ${car.year} model priced at $${car.price}.`);
+        });
+
+    </script>
+</body>
+</html>

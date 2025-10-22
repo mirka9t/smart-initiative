@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div">Hello, World!</div>
+    <style>
+        .div {
+            color: red;
+            font-size: 24px;
+            text-align: center;
+            margin-top: 20px;
+            border-radius: 12px;
+            border: 2px solid black;
+            padding: 10px;
+            background-color: lightgray;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+            font-family: Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: background-color 0.3s, color 0.3s;
+
+        }
+.div:hover {
+            background-color: darkgray;
+            color: white;
+            border-radius: 50px;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+            transform: scale(1.05);
+            animation: example 2s infinite;
+
+        }
+        @keyframes identifier {
+            0% { background-color: lightgray; color: red; }
+            50% { background-color: gray; color: white; }
+            100% { background-color: lightgray; color: red; }
+            
+        
+        }
+        @keyframes example {
+            0%   {background-color: red; left:0px; top:0px;}
+            25%  {background-color: yellow; left:200px; top:0px;}
+            50%  {background-color: blue; left:200px; top:200px;}
+            75%  {background-color: green; left:0px; top:200px;}
+            100% {background-color: red; left:0px; top:0px;}
+        }
+
+    </style>
+</body>
+</html>

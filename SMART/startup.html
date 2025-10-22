@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start-Up Program - SMART Education Ecosystem</title>
+    <meta name="description" content="Launch your entrepreneurial journey with SMART Start-Up Program. Learn business development, innovation, and startup strategies from industry experts.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">SMART</span>
+                    <span class="logo-subtitle">Education Ecosystem</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <div class="nav-links desktop-nav" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="olympiad.html" class="dropdown-item">Olympiad</a>
+                        <a href="academy.html" class="dropdown-item">Academy</a>
+                        <a href="startup.html" class="dropdown-item active">Start-Up</a>
+                        <a href="essay.html" class="dropdown-item">Essay Challenge</a>
+                        <a href="journal.html" class="dropdown-item">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="nav-link">Team</a>
+                <a href="partners.html" class="nav-link">Partners</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i data-lucide="sun"></i>
+                    </button>
+                    <div class="language-switcher">
+                        <button class="lang-toggle" id="langToggle">EN <i data-lucide="globe"></i></button>
+                        <div class="lang-menu" id="langMenu">
+                            <button data-lang="en">English</button>
+                            <button data-lang="uz">O'zbek</button>
+                            <button data-lang="ru">Русский</button>
+                        </div>
+                    </div>
+                    <a href="#apply" class="btn btn-primary">Join Program</a>
+                </div>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-content">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <div class="mobile-dropdown">
+                    <button class="mobile-dropdown-toggle">Programs <i data-lucide="chevron-down"></i></button>
+                    <div class="mobile-dropdown-menu">
+                        <a href="olympiad.html" class="mobile-nav-link">Olympiad</a>
+                        <a href="academy.html" class="mobile-nav-link">Academy</a>
+                        <a href="startup.html" class="mobile-nav-link active">Start-Up</a>
+                        <a href="essay.html" class="mobile-nav-link">Essay Challenge</a>
+                        <a href="journal.html" class="mobile-nav-link">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="mobile-nav-link">Team</a>
+                <a href="partners.html" class="mobile-nav-link">Partners</a>
+                <a href="blog.html" class="mobile-nav-link">Blog</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <div class="mobile-nav-actions">
+                    <button class="theme-toggle mobile" id="mobileThemeToggle">
+                        <i data-lucide="sun"></i> Toggle Theme
+                    </button>
+                    <div class="mobile-lang-switcher">
+                        <span>Language:</span>
+                        <button data-lang="en" class="active">EN</button>
+                        <button data-lang="uz">UZ</button>
+                        <button data-lang="ru">RU</button>
+                    </div>
+                    <a href="#apply" class="btn btn-primary mobile">Join Program</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="water-fill" id="waterFill"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-layout">
+        <!-- Hero Section -->
+        <section class="startup-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i data-lucide="lightbulb"></i>
+                        <span>Start-Up Program</span>
+                    </div>
+                    <h1>Build Your Dream Company</h1>
+                    <p class="hero-description">Transform your innovative ideas into successful businesses. Join our comprehensive entrepreneurship program featuring mentorship from industry leaders, funding opportunities, and hands-on experience in building startups.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Startups Launched</div>
+                            <div class="stat-sublabel">Student Companies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="500">0</div>
+                            <div class="stat-label">Total Funding</div>
+                            <div class="stat-sublabel">Million USD Raised</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="85">0</div>
+                            <div class="stat-label">Success Rate</div>
+                            <div class="stat-sublabel">Still Operating</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#apply" class="btn btn-primary btn-large">
+                            <i data-lucide="rocket"></i>
+                            Launch Your Startup
+                        </a>
+                        <a href="#program" class="btn btn-secondary btn-large">
+                            <i data-lucide="play"></i>
+                            Watch Demo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="startup-dashboard">
+                        <div class="dashboard-header">
+                            <h4>Your Startup Journey</h4>
+                            <div class="stage-indicator">
+                                <span class="stage active">Idea</span>
+                                <span class="stage active">Validate</span>
+                                <span class="stage active">Build</span>
+                                <span class="stage">Scale</span>
+                            </div>
+                        </div>
+                        <div class="metrics-grid">
+                            <div class="metric">
+                                <div class="metric-icon"><i data-lucide="users"></i></div>
+                                <div class="metric-info">
+                                    <span class="metric-value">2.5K</span>
+                                    <span class="metric-label">Users</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon"><i data-lucide="trending-up"></i></div>
+                                <div class="metric-info">
+                                    <span class="metric-value">$45K</span>
+                                    <span class="metric-label">Revenue</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon"><i data-lucide="target"></i></div>
+                                <div class="metric-info">
+                                    <span class="metric-value">15%</span>
+                                    <span class="metric-label">Growth</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="funding-progress">
+                            <h5>Funding Goal: $100K</h5>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                            <span class="progress-text">$45,000 raised</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Overview -->
+        <section class="program-overview" id="program">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="map"></i>
+                        <span>Program Overview</span>
+                    </div>
+                    <h2>Your Entrepreneurial Journey</h2>
+                    <p>Our comprehensive program takes you from idea to launch through proven methodologies and expert guidance.</p>
+                </div>
+
+                <div class="journey-stages">
+                    <div class="stage-card">
+                        <div class="stage-number">1</div>
+                        <div class="stage-content">
+                            <h3>Ideation & Validation</h3>
+                            <p>Learn to identify market opportunities, validate your business ideas, and understand customer needs through research and testing.</p>
+                            <div class="stage-features">
+                                <span class="feature">Market Research</span>
+                                <span class="feature">Customer Interviews</span>
+                                <span class="feature">MVP Development</span>
+                            </div>
+                            <div class="stage-duration">4 weeks</div>
+                        </div>
+                    </div>
+
+                    <div class="stage-card">
+                        <div class="stage-number">2</div>
+                        <div class="stage-content">
+                            <h3>Business Planning</h3>
+                            <p>Develop comprehensive business plans, financial models, and go-to-market strategies with guidance from experienced entrepreneurs.</p>
+                            <div class="stage-features">
+                                <span class="feature">Business Model Canvas</span>
+                                <span class="feature">Financial Projections</span>
+                                <span class="feature">Marketing Strategy</span>
+                            </div>
+                            <div class="stage-duration">6 weeks</div>
+                        </div>
+                    </div>
+
+                    <div class="stage-card">
+                        <div class="stage-number">3</div>
+                        <div class="stage-content">
+                            <h3>Product Development</h3>
+                            <p>Build your minimum viable product (MVP) using modern development methodologies and design thinking principles.</p>
+                            <div class="stage-features">
+                                <span class="feature">Agile Development</span>
+                                <span class="feature">User Experience Design</span>
+                                <span class="feature">Technical Architecture</span>
+                            </div>
+                            <div class="stage-duration">8 weeks</div>
+                        </div>
+                    </div>
+
+                    <div class="stage-card">
+                        <div class="stage-number">4</div>
+                        <div class="stage-content">
+                            <h3>Launch & Growth</h3>
+                            <p>Launch your startup, acquire customers, and scale your business with ongoing mentorship and funding support.</p>
+                            <div class="stage-features">
+                                <span class="feature">Launch Strategy</span>
+                                <span class="feature">Customer Acquisition</span>
+                                <span class="feature">Fundraising</span>
+                            </div>
+                            <div class="stage-duration">12 weeks</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories -->
+        <section class="success-stories">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="trophy"></i>
+                        <span>Success Stories</span>
+                    </div>
+                    <h2>Alumni Startup Achievements</h2>
+                    <p>Meet some of our outstanding entrepreneurs who have built successful companies through our program.</p>
+                </div>
+
+                <div class="startup-showcase">
+                    <div class="startup-card featured">
+                        <div class="startup-logo">
+                            <div class="logo-placeholder">
+                                <i data-lucide="zap"></i>
+                                <span>EduTech Pro</span>
+                            </div>
+                        </div>
+                        <div class="startup-info">
+                            <h3>EduTech Pro</h3>
+                            <p class="startup-description">AI-powered learning platform that personalizes education for K-12 students. Now serving 100,000+ students across 500 schools.</p>
+                            <div class="startup-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">$5M</span>
+                                    <span class="metric-label">Series A Funding</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">100K+</span>
+                                    <span class="metric-label">Active Users</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">25</span>
+                                    <span class="metric-label">Team Members</span>
+                                </div>
+                            </div>
+                            <div class="founder-info">
+                                <div class="founder-avatar">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="founder-details">
+                                    <span class="founder-name">Sarah Chen</span>
+                                    <span class="founder-title">CEO & Founder</span>
+                                    <span class="founder-class">Class of 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="startup-card">
+                        <div class="startup-logo">
+                            <div class="logo-placeholder">
+                                <i data-lucide="leaf"></i>
+                                <span>GreenTech</span>
+                            </div>
+                        </div>
+                        <div class="startup-info">
+                            <h3>GreenTech Solutions</h3>
+                            <p class="startup-description">Sustainable technology platform for smart energy management in commercial buildings.</p>
+                            <div class="startup-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">$2M</span>
+                                    <span class="metric-label">Seed Funding</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">50+</span>
+                                    <span class="metric-label">Clients</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">12</span>
+                                    <span class="metric-label">Team Members</span>
+                                </div>
+                            </div>
+                            <div class="founder-info">
+                                <div class="founder-avatar">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="founder-details">
+                                    <span class="founder-name">Alex Rodriguez</span>
+                                    <span class="founder-title">CEO & Founder</span>
+                                    <span class="founder-class">Class of 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="startup-card">
+                        <div class="startup-logo">
+                            <div class="logo-placeholder">
+                                <i data-lucide="heart"></i>
+                                <span>HealthAI</span>
+                            </div>
+                        </div>
+                        <div class="startup-info">
+                            <h3>HealthAI Diagnostics</h3>
+                            <p class="startup-description">Machine learning platform for early disease detection and medical imaging analysis.</p>
+                            <div class="startup-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">$3M</span>
+                                    <span class="metric-label">Series A</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">15</span>
+                                    <span class="metric-label">Hospitals</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">18</span>
+                                    <span class="metric-label">Team Members</span>
+                                </div>
+                            </div>
+                            <div class="founder-info">
+                                <div class="founder-avatar">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="founder-details">
+                                    <span class="founder-name">Priya Patel</span>
+                                    <span class="founder-title">CEO & Founder</span>
+                                    <span class="founder-class">Class of 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="startup-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-label">Companies Founded</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-label">Million USD Raised</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="1200">0</div>
+                        <div class="stat-label">Jobs Created</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="15">0</div>
+                        <div class="stat-label">Exits & Acquisitions</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mentorship -->
+        <section class="mentorship-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="users"></i>
+                        <span>Expert Mentorship</span>
+                    </div>
+                    <h2>Learn from Industry Leaders</h2>
+                    <p>Get guidance from successful entrepreneurs, investors, and industry experts who have built and scaled companies.</p>
+                </div>
+
+                <div class="mentors-grid">
+                    <div class="mentor-card">
+                        <div class="mentor-avatar">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <div class="mentor-info">
+                            <h4>Maria Gonzalez</h4>
+                            <p class="mentor-title">Serial Entrepreneur</p>
+                            <p class="mentor-company">Former Y Combinator Partner</p>
+                            <div class="mentor-achievements">
+                                <span class="achievement">3 Successful Exits</span>
+                                <span class="achievement">$100M+ Portfolio</span>
+                            </div>
+                            <p class="mentor-bio">Expert in SaaS, marketplace, and fintech startups. Mentored 50+ companies with combined valuation of $500M+.</p>
+                        </div>
+                    </div>
+
+                    <div class="mentor-card">
+                        <div class="mentor-avatar">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <div class="mentor-info">
+                            <h4>David Kim</h4>
+                            <p class="mentor-title">Venture Capitalist</p>
+                            <p class="mentor-company">Managing Partner at TechVC</p>
+                            <div class="mentor-achievements">
+                                <span class="achievement">$500M Fund</span>
+                                <span class="achievement">200+ Investments</span>
+                            </div>
+                            <p class="mentor-bio">20+ years in venture capital, specializing in early-stage tech companies. Former founder of 2 unicorn startups.</p>
+                        </div>
+                    </div>
+
+                    <div class="mentor-card">
+                        <div class="mentor-avatar">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <div class="mentor-info">
+                            <h4>Jennifer Zhang</h4>
+                            <p class="mentor-title">Tech Executive</p>
+                            <p class="mentor-company">Former VP at Google</p>
+                            <div class="mentor-achievements">
+                                <span class="achievement">15 Years at Google</span>
+                                <span class="achievement">Product Leader</span>
+                            </div>
+                            <p class="mentor-bio">Led product teams for Google Search and YouTube. Expert in product strategy, user growth, and scaling technology.</p>
+                        </div>
+                    </div>
+
+                    <div class="mentor-card">
+                        <div class="mentor-avatar">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <div class="mentor-info">
+                            <h4>Robert Singh</h4>
+                            <p class="mentor-title">Marketing Expert</p>
+                            <p class="mentor-company">Growth Consultant</p>
+                            <div class="mentor-achievements">
+                                <span class="achievement">10x Growth</span>
+                                <span class="achievement">50+ Companies</span>
+                            </div>
+                            <p class="mentor-bio">Helped startups achieve 10x growth through data-driven marketing strategies. Expert in digital marketing and customer acquisition.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mentorship-benefits">
+                    <h3>What You Get</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <i data-lucide="calendar"></i>
+                            <div>
+                                <h5>Weekly 1:1 Sessions</h5>
+                                <p>Regular meetings with your assigned mentor</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="users"></i>
+                            <div>
+                                <h5>Group Workshops</h5>
+                                <p>Interactive sessions with multiple mentors</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="network"></i>
+                            <div>
+                                <h5>Network Access</h5>
+                                <p>Connect with investors and potential partners</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="trending-up"></i>
+                            <div>
+                                <h5>Growth Support</h5>
+                                <p>Ongoing guidance as your startup scales</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Process -->
+        <section class="application-section" id="apply">
+            <div class="container">
+                <div class="application-content">
+                    <div class="application-info">
+                        <h2>Ready to Build Your Startup?</h2>
+                        <p>Join our next cohort and transform your idea into a successful business with expert guidance and resources.</p>
+                        
+                        <div class="program-highlights">
+                            <div class="highlight-item">
+                                <i data-lucide="clock"></i>
+                                <div>
+                                    <h5>6-Month Program</h5>
+                                    <p>Intensive hands-on experience</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i data-lucide="dollar-sign"></i>
+                                <div>
+                                    <h5>Funding Opportunities</h5>
+                                    <p>Access to seed funding and investors</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i data-lucide="users"></i>
+                                <div>
+                                    <h5>Expert Mentorship</h5>
+                                    <p>1:1 guidance from successful entrepreneurs</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i data-lucide="globe"></i>
+                                <div>
+                                    <h5>Global Network</h5>
+                                    <p>Connect with entrepreneurs worldwide</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="next-cohort">
+                            <div class="cohort-info">
+                                <h4>Next Cohort Starts</h4>
+                                <div class="start-date">March 15, 2025</div>
+                                <div class="application-deadline">Application Deadline: February 15, 2025</div>
+                            </div>
+                            <div class="cohort-stats">
+                                <div class="stat">
+                                    <span class="number">20</span>
+                                    <span class="label">Spots Available</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="number">5%</span>
+                                    <span class="label">Acceptance Rate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="application-form">
+                        <div class="form-header">
+                            <h3>Apply to Start-Up Program</h3>
+                            <p>Complete your application to join our next entrepreneurship cohort.</p>
+                        </div>
+
+                        <form class="startup-application-form" id="startupForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="age">Age *</label>
+                                    <input type="number" id="age" name="age" min="16" max="65" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="location">Location *</label>
+                                    <input type="text" id="location" name="location" placeholder="City, Country" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="education">Education Background *</label>
+                                <select id="education" name="education" required>
+                                    <option value="">Select education level</option>
+                                    <option value="high-school">High School</option>
+                                    <option value="undergraduate">Undergraduate</option>
+                                    <option value="graduate">Graduate</option>
+                                    <option value="professional">Working Professional</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experience">Entrepreneurial Experience</label>
+                                <select id="experience" name="experience">
+                                    <option value="">Select experience level</option>
+                                    <option value="first-time">First-time entrepreneur</option>
+                                    <option value="some-experience">Some startup experience</option>
+                                    <option value="serial">Serial entrepreneur</option>
+                                    <option value="corporate">Corporate background</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="startupIdea">Startup Idea/Concept *</label>
+                                <textarea id="startupIdea" name="startupIdea" rows="4" placeholder="Describe your startup idea, the problem it solves, and your target market..." required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="industry">Industry Focus *</label>
+                                <select id="industry" name="industry" required>
+                                    <option value="">Select industry</option>
+                                    <option value="edtech">Education Technology</option>
+                                    <option value="healthtech">Health Technology</option>
+                                    <option value="fintech">Financial Technology</option>
+                                    <option value="ai-ml">AI/Machine Learning</option>
+                                    <option value="sustainability">Sustainability/CleanTech</option>
+                                    <option value="saas">Software as a Service</option>
+                                    <option value="ecommerce">E-commerce</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="teamStatus">Team Status</label>
+                                <select id="teamStatus" name="teamStatus">
+                                    <option value="">Select team status</option>
+                                    <option value="solo">Solo founder</option>
+                                    <option value="co-founder">Have co-founder(s)</option>
+                                    <option value="looking">Looking for co-founder</option>
+                                    <option value="team">Have full team</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="stage">Current Stage</label>
+                                <select id="stage" name="stage">
+                                    <option value="">Select current stage</option>
+                                    <option value="idea">Idea stage</option>
+                                    <option value="prototype">Prototype/MVP</option>
+                                    <option value="launched">Launched product</option>
+                                    <option value="customers">Have paying customers</option>
+                                    <option value="scaling">Scaling business</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="motivation">Why SMART Start-Up Program? *</label>
+                                <textarea id="motivation" name="motivation" rows="4" placeholder="What do you hope to achieve through our program? What specific help do you need?" required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="commitment">Time Commitment *</label>
+                                <select id="commitment" name="commitment" required>
+                                    <option value="">Select commitment level</option>
+                                    <option value="part-time">Part-time (10-20 hrs/week)</option>
+                                    <option value="full-time">Full-time (40+ hrs/week)</option>
+                                    <option value="flexible">Flexible schedule</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="fundingInterest" value="yes">
+                                    <span class="checkmark"></span>
+                                    <span>I am interested in seeking external funding for my startup</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" value="yes">
+                                    <span class="checkmark"></span>
+                                    <span>Send me startup resources, events, and program updates</span>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <i data-lucide="rocket"></i>
+                                Submit Application
+                            </button>
+
+                            <p class="form-note">
+                                <i data-lucide="info"></i>
+                                Applications are reviewed by our selection committee. You'll hear back within 2 weeks with interview details if selected.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">SMART</span>
+                        <span class="logo-subtitle">Education Ecosystem</span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering the next generation through Science, Mathematics, Academy, Research, and Technology.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i data-lucide="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Programs</h4>
+                        <ul>
+                            <li><a href="olympiad.html">Olympiad</a></li>
+                            <li><a href="academy.html">Academy</a></li>
+                            <li><a href="startup.html">Start-Up</a></li>
+                            <li><a href="essay.html">Essay Challenge</a></li>
+                            <li><a href="journal.html">Journal</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="partners.html">Partners</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">News</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Newsletter</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Community</a></li>
+                            <li><a href="#">Alumni</a></li>
+                            <li><a href="#">Mentorship</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 SMART Education Ecosystem. All rights reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Telegram Bot Integration
+        const TELEGRAM_BOT_TOKEN = '7618051696:AAEkGRf5A9fFoL-QTVCWgiqV7Hpf_OD6WVQ';
+        const TELEGRAM_CHAT_ID = '6325688361';
+
+        async function sendToTelegram(message) {
+            const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`;
+            
+            try {
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        chat_id: TELEGRAM_CHAT_ID,
+                        text: message,
+                        parse_mode: 'HTML'
+                    })
+                });
+                
+                return response.ok;
+            } catch (error) {
+                console.error('Error sending to Telegram:', error);
+                return false;
+            }
+        }
+
+        // Startup page specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Form submission with Telegram integration
+            const startupForm = document.getElementById('startupForm');
+            startupForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                const formData = new FormData(startupForm);
+                const data = Object.fromEntries(formData);
+                
+                // Create Telegram message
+                const message = `
+🚀 <b>New Start-Up Program Application</b>
+
+👤 <b>Applicant Information:</b>
+Name: ${data.firstName} ${data.lastName}
+Email: ${data.email}
+Phone: ${data.phone || 'Not provided'}
+Age: ${data.age}
+Location: ${data.location}
+
+📚 <b>Background:</b>
+Education: ${data.education}
+Experience Level: ${data.experience || 'Not specified'}
+Time Commitment: ${data.commitment}
+
+💡 <b>Startup Details:</b>
+Industry: ${data.industry}
+Current Stage: ${data.stage || 'Not specified'}
+Team Status: ${data.teamStatus || 'Not specified'}
+
+📝 <b>Startup Idea:</b>
+${data.startupIdea}
+
+🎯 <b>Motivation:</b>
+${data.motivation}
+
+💰 <b>Funding Interest:</b> ${data.fundingInterest ? 'Yes' : 'No'}
+📧 <b>Newsletter:</b> ${data.newsletter ? 'Yes' : 'No'}
+
+⏰ Applied: ${new Date().toLocaleString()}
+                `;
+
+                // Show loading state
+                const submitBtn = startupForm.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i data-lucide="loader"></i> Submitting...';
+                submitBtn.disabled = true;
+
+                // Send to Telegram
+                const success = await sendToTelegram(message);
+                
+                if (success) {
+                    alert('Application submitted successfully! Our selection committee will review your application and contact you within 2 weeks if selected for an interview.');
+                    startupForm.reset();
+                } else {
+                    alert('There was an error submitting your application. Please try again or contact us directly.');
+                }
+
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                lucide.createIcons();
+            });
+        });
+    </script>
+
+    <style>
+        /* Startup page specific styles */
+        .startup-hero {
+            background: linear-gradient(135deg, #6366f1 0%, var(--primary) 50%, #ec4899 100%);
+            color: var(--primary-foreground);
+            padding: 8rem 0 6rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .startup-dashboard {
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--smart-navy);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            min-width: 350px;
+        }
+
+        .dashboard-header {
+            margin-bottom: 2rem;
+        }
+
+        .dashboard-header h4 {
+            margin: 0 0 1rem 0;
+            color: var(--smart-navy);
+        }
+
+        .stage-indicator {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .stage {
+            padding: 0.25rem 0.75rem;
+            background: var(--muted);
+            color: var(--muted-foreground);
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+        }
+
+        .stage.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .metric {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+        }
+
+        .metric-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius);
+        }
+
+        .metric-value {
+            display: block;
+            font-weight: var(--font-weight-bold);
+            color: var(--smart-navy);
+        }
+
+        .metric-label {
+            display: block;
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+        }
+
+        .funding-progress {
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+        }
+
+        .funding-progress h5 {
+            margin: 0 0 1rem 0;
+            color: var(--smart-navy);
+        }
+
+        .funding-progress .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: rgba(247, 165, 36, 0.2);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 0.5rem;
+        }
+
+        .funding-progress .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            transition: width 1s ease-out;
+        }
+
+        .progress-text {
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+        }
+
+        .program-overview {
+            padding: 6rem 0;
+            background: var(--muted);
+        }
+
+        .dark .program-overview {
+            background: var(--smart-slate);
+        }
+
+        .journey-stages {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .journey-stages {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .journey-stages {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .stage-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            text-align: center;
+            transition: all var(--transition-normal);
+            position: relative;
+        }
+
+        .stage-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .stage-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), #ec4899);
+            color: var(--primary-foreground);
+            border-radius: 50%;
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-bold);
+            margin: 0 auto 1.5rem;
+        }
+
+        .stage-content h3 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .stage-content p {
+            color: var(--muted-foreground);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .stage-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature {
+            padding: 0.25rem 0.75rem;
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--primary);
+            border-radius: 50px;
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .stage-duration {
+            color: var(--primary);
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-sm);
+        }
+
+        .success-stories {
+            padding: 6rem 0;
+        }
+
+        .startup-showcase {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        @media (min-width: 768px) {
+            .startup-showcase {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .startup-showcase {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .startup-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            transition: all var(--transition-normal);
+        }
+
+        .startup-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .startup-card.featured {
+            border: 2px solid var(--primary);
+            position: relative;
+        }
+
+        .startup-card.featured::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), #ec4899);
+        }
+
+        .startup-logo {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .logo-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--primary), #ec4899);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius);
+            min-width: 100px;
+        }
+
+        .logo-placeholder i {
+            font-size: var(--font-size-2xl);
+        }
+
+        .logo-placeholder span {
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-sm);
+        }
+
+        .startup-info h3 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .startup-description {
+            color: var(--muted-foreground);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        .startup-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding: 1rem 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .startup-metrics .metric {
+            text-align: center;
+            background: none;
+            padding: 0;
+        }
+
+        .startup-metrics .metric-value {
+            display: block;
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-bold);
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 0.25rem;
+        }
+
+        .startup-metrics .metric-label {
+            font-size: var(--font-size-xs);
+            color: var(--muted-foreground);
+        }
+
+        .founder-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .founder-avatar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: 50%;
+        }
+
+        .founder-name {
+            font-weight: var(--font-weight-semibold);
+            color: var(--foreground);
+            display: block;
+        }
+
+        .founder-title {
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+            display: block;
+        }
+
+        .founder-class {
+            font-size: var(--font-size-xs);
+            color: var(--primary);
+            display: block;
+        }
+
+        .startup-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, var(--primary), #ec4899);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius-lg);
+        }
+
+        .startup-stats .stat-item {
+            text-align: center;
+        }
+
+        .startup-stats .stat-number {
+            display: block;
+            font-size: var(--font-size-3xl);
+            font-weight: var(--font-weight-bold);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .startup-stats .stat-label {
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-medium);
+            opacity: 0.9;
+        }
+
+        .mentorship-section {
+            padding: 6rem 0;
+            background: var(--muted);
+        }
+
+        .dark .mentorship-section {
+            background: var(--smart-slate);
+        }
+
+        .mentors-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        @media (min-width: 768px) {
+            .mentors-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .mentors-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .mentor-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            text-align: center;
+            transition: all var(--transition-normal);
+        }
+
+        .mentor-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .mentor-avatar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), #ec4899);
+            color: var(--primary-foreground);
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            font-size: var(--font-size-2xl);
+        }
+
+        .mentor-info h4 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .mentor-title {
+            color: var(--primary);
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: 0.25rem;
+        }
+
+        .mentor-company {
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+            margin-bottom: 1rem;
+        }
+
+        .mentor-achievements {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+
+        .achievement {
+            padding: 0.25rem 0.75rem;
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--primary);
+            border-radius: 50px;
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .mentor-bio {
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+            line-height: 1.6;
+        }
+
+        .mentorship-benefits {
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        .mentorship-benefits h3 {
+            color: var(--foreground);
+            margin-bottom: 2rem;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .benefits-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .benefits-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            text-align: left;
+            transition: all var(--transition-normal);
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .benefit-item i {
+            color: var(--primary);
+            font-size: var(--font-size-xl);
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+
+        .benefit-item h5 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .benefit-item p {
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+            margin: 0;
+        }
+
+        .application-section {
+            padding: 6rem 0;
+        }
+
+        .application-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (min-width: 1024px) {
+            .application-content {
+                grid-template-columns: 1fr 0.8fr;
+            }
+        }
+
+        .application-info h2 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .application-info p {
+            color: var(--muted-foreground);
+            font-size: var(--font-size-lg);
+            margin-bottom: 2rem;
+        }
+
+        .program-highlights {
+            margin-bottom: 3rem;
+        }
+
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight-item i {
+            color: var(--primary);
+            font-size: var(--font-size-xl);
+        }
+
+        .highlight-item h5 {
+            color: var(--foreground);
+            margin-bottom: 0.25rem;
+        }
+
+        .highlight-item p {
+            color: var(--muted-foreground);
+            margin: 0;
+            font-size: var(--font-size-sm);
+        }
+
+        .next-cohort {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, var(--primary), #ec4899);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius-lg);
+        }
+
+        .cohort-info h4 {
+            color: var(--primary-foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .start-date {
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-bold);
+            margin-bottom: 0.5rem;
+        }
+
+        .application-deadline {
+            font-size: var(--font-size-sm);
+            opacity: 0.9;
+        }
+
+        .cohort-stats {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .cohort-stats .stat {
+            text-align: center;
+        }
+
+        .cohort-stats .number {
+            display: block;
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-bold);
+            line-height: 1;
+        }
+
+        .cohort-stats .label {
+            font-size: var(--font-size-sm);
+            opacity: 0.9;
+        }
+
+        .application-form {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .form-header h3 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-header p {
+            color: var(--muted-foreground);
+        }
+
+        /* Reuse form styles from previous pages */
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 640px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--foreground);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius);
+            background: var(--input-background);
+            color: var(--foreground);
+            font-family: inherit;
+            transition: border-color var(--transition-fast);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .checkbox-group {
+            margin: 2rem 0;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            cursor: pointer;
+            font-weight: var(--font-weight-normal);
+        }
+
+        .checkmark {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--border);
+            border-radius: 4px;
+            background: var(--background);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .checkbox-label input[type="checkbox"]:checked + .checkmark {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .checkbox-label input[type="checkbox"]:checked + .checkmark::after {
+            content: '✓';
+            color: var(--primary-foreground);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            display: none;
+        }
+
+        .form-note {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            padding: 1rem;
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--muted-foreground);
+            border-radius: var(--border-radius);
+            font-size: var(--font-size-sm);
+        }
+
+        @media (max-width: 767px) {
+            .startup-hero {
+                padding: 6rem 0 4rem;
+            }
+
+            .startup-dashboard {
+                min-width: auto;
+                margin-top: 3rem;
+            }
+
+            .metrics-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .next-cohort {
+                flex-direction: column;
+                gap: 1.5rem;
+                text-align: center;
+            }
+
+            .cohort-stats {
+                justify-content: center;
+            }
+        }
+    </style>
+</body>
+</html>

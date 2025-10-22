@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacker Vibe Animation</title>
+    <style>
+        body {
+            margin: 0;
+            background: #0f0f0f;
+            overflow: hidden;
+        }
+        canvas {
+            display: block;
+            position: absolute;
+            top: 0; left: 0;
+            width: 100vw; height: 100vh;
+        }
+        .overlay {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: #00ff00;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 2em;
+            opacity: 0.8;
+            pointer-events: none;
+            user-select: none;
+            display: flex;
+            gap: 20px;
+        }
+        .icon {
+            width: 1em;
+            height: 1em;
+            vertical-align: middle;
+            fill: #00ff00;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+    <div class="overlay">
+        <!-- SVG icons for scareful vibe -->
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C7 2 2 7 2 12c0 5 5 10 10 10s10-5 10-10C22 7 17 2 12 2zm0 18c-4.41 0-8-3.59-8-8 0-4.41 3.59-8 8-8s8 3.59 8 8c0 4.41-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 17c-4.418 0-8-3.582-8-8 0-4.418 3.582-8 8-8s8 3.582 8 8c0 4.418-3.582 8-8 8zm0-14c-3.314 0-6 2.686-6 6 0 3.314 2.686 6 6 6s6-2.686 6-6c0-3.314-2.686-6-6-6zm-1 9h2v2h-2zm0-8h2v6h-2z"/></svg>
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 5.523 4.477 10 10 10s10-4.477 10-10c0-5.523-4.477-10-10-10zm0 18c-4.418 0-8-3.582-8-8 0-4.418 3.582-8 8-8s8 3.582 8 8c0 4.418-3.582 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C7.03 2 2.5 6.53 2.5 12.5c0 5.97 4.53 10.5 9.5 10.5s9.5-4.53 9.5-10.5C21.5 6.53 16.97 2 12 2zm0 18c-4.97 0-9-4.03-9-9s4.03-9 9-9 9 4.03 9 9-4.03 9-9 9zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+    </div>
+    <script>
+        const canvas = document.getElementById('matrix');
+        const ctx = canvas.getContext('2d');
+
+        // Set canvas size
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+
+        // Characters for falling effect (no emojis, more scareful)
+        const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*';
+        const scareful = ['☠', '⚠', '✖', '☢', '☣', '⛔', '█', '▓', '░'];
+        const chars = letters.split('').concat(scareful);
+
+        const fontSize = 24;
+        const columns = Math.floor(canvas.width / fontSize);
+        const drops = Array(columns).fill(1);
+
+        function drawMatrix() {
+            ctx.fillStyle = 'rgba(15, 15, 15, 0.15)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.font = fontSize + "px Courier New";
+            ctx.fillStyle = "#00ff00";
+            for(let i = 0; i < drops.length; i++) {
+                // Pick random scareful char
+                const text = chars[Math.floor(Math.random() * chars.length)];
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if(drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                drops[i]++;
+            }
+        }
+
+        setInterval(drawMatrix, 50);
+    </script>
+</body>
+</html>

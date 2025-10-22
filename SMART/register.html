@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; background: #f0f2f5;">
+        <div style="background: #fff; padding: 32px 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width: 350px;">
+            <h2 style="text-align: center; color: #1877f2; margin-bottom: 24px;">Sign Up</h2>
+            <form>
+                <input type="text" placeholder="Full Name" style="width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                <input type="email" placeholder="Email" style="width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                <input type="password" placeholder="Password" style="width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                <button type="button" id="signupBtn" style="width: 100%; background: #42b72a; color: #fff; border: none; padding: 12px; border-radius: 4px; font-size: 16px; margin-bottom: 8px;">Sign Up</button>
+            </form>
+            <div style="text-align: center; margin-top: 16px;">
+                <span>Already have an account? <a href="#" id="loginLink" style="color: #1877f2;">Log In</a></span>
+            </div>
+        </div>
+        <div style="margin-top: 24px; background: #fff; padding: 24px 18px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width: 350px;">
+            <h2 style="text-align: center; color: #1877f2; margin-bottom: 24px;">Log In</h2>
+            <form>
+                <input type="email" placeholder="Email" style="width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                <input type="password" placeholder="Password" style="width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                <button type="button" id="loginBtn" style="width: 100%; background: #1877f2; color: #fff; border: none; padding: 12px; border-radius: 4px; font-size: 16px; margin-bottom: 8px;">Log In</button>
+            </form>
+            <div style="text-align: center; margin-top: 16px;">
+                <span>Don't have an account? <a href="#" id="signupLink" style="color: #42b72a;">Sign Up</a></span>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.getElementById('loginLink').onclick = function(e) {
+            e.preventDefault();
+            window.location.href = 'login.html';
+        };
+        document.getElementById('signupLink').onclick = function(e) {
+            e.preventDefault();
+            window.location.href = 'signup.html';
+        };
+        document.getElementById('signupBtn').onclick = function() {
+            window.location.href = 'signup.html';
+        };
+        document.getElementById('loginBtn').onclick = function() {
+            window.location.href = 'login.html';
+        };
+    </script>
+</body>
+</html>

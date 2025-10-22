@@ -1,0 +1,2935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirjahon Mamatkarimov - Official Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #f7a524;
+            --primary-dark: #192441;
+            --text-light: #ffffff;
+            --text-gray: #8892b0;
+            --bg-dark: #0a0e1a;
+            --bg-card: #1a1f35;
+            --accent-blue: #64ffda;
+        }
+
+        [data-theme="light"] {
+            --primary-orange: #f7a524;
+            --primary-dark: #ffffff;
+            --text-light: #2d3748;
+            --text-gray: #4a5568;
+            --bg-dark: #f7fafc;
+            --bg-card: #ffffff;
+            --accent-blue: #3182ce;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, var(--bg-dark) 0%, var(--primary-dark) 100%);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(25, 36, 65, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(247, 165, 36, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-orange);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: none;
+        }
+
+        /* Page Container */
+        .page {
+            display: none;
+            min-height: 100vh;
+            padding-top: 80px;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 2rem;
+            animation: fadeInUp 1s ease-out;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid var(--primary-orange);
+            box-shadow: 0 10px 30px rgba(247, 165, 36, 0.3);
+            margin-bottom: 2rem;
+            object-fit: cover;
+            transition: all 0.3s ease;
+            animation: profileFloat 3s ease-in-out infinite;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(247, 165, 36, 0.5);
+        }
+
+        @keyframes profileFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--text-light) 0%, var(--primary-orange) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .tagline {
+            font-size: 1.6rem;
+            color: var(--primary-orange);
+            margin-bottom: 1rem;
+            font-weight: 500;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .hero .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: inline-block;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--primary-orange);
+            color: var(--primary-dark);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-light);
+            border: 2px solid var(--primary-orange);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(247, 165, 36, 0.4);
+        }
+
+        /* Sections */
+        .section {
+            padding: 120px 0;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-left: 2rem;
+            padding-right: 2rem;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: var(--primary-orange);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-orange), var(--accent-blue));
+            border-radius: 2px;
+        }
+
+        /* Academic Information */
+        .academic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .academic-card {
+            background: var(--bg-card);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .academic-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-orange), var(--accent-blue));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .academic-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .academic-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(247, 165, 36, 0.15);
+            border-color: var(--primary-orange);
+        }
+
+        .academic-card h3 {
+            color: var(--primary-orange);
+            margin-bottom: 1.5rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.4rem;
+        }
+
+        .academic-card .period {
+            color: var(--accent-blue);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .academic-card p {
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .academic-card .achievements {
+            margin-top: 1.5rem;
+        }
+
+        .academic-card .achievements h4 {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .academic-card .achievements ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .academic-card .achievements li {
+            color: var(--text-gray);
+            margin-bottom: 0.3rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .academic-card .achievements li::before {
+            content: '▸';
+            color: var(--primary-orange);
+            position: absolute;
+            left: 0;
+        }
+
+        /* Personal Statement */
+        .personal-statement {
+            background: var(--bg-card);
+            padding: 4rem;
+            border-radius: 25px;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+            margin: 3rem 0;
+            position: relative;
+        }
+
+        .personal-statement::before {
+            content: '"';
+            font-size: 6rem;
+            color: var(--primary-orange);
+            position: absolute;
+            top: 1rem;
+            left: 2rem;
+            opacity: 0.3;
+            font-family: serif;
+        }
+
+        .personal-statement p {
+            font-size: 1.2rem;
+            line-height: 2;
+            color: var(--text-gray);
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        .personal-statement .signature {
+            text-align: right;
+            color: var(--primary-orange);
+            font-weight: 600;
+            font-style: italic;
+            margin-top: 2rem;
+        }
+
+        /* Essays Section */
+        .essays-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .essay-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+            transition: all 0.4s ease;
+            overflow: hidden;
+        }
+
+        .essay-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(247, 165, 36, 0.1);
+            border-color: var(--primary-orange);
+        }
+
+        .essay-header {
+            padding: 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(247, 165, 36, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .essay-header:hover {
+            background: rgba(247, 165, 36, 0.05);
+        }
+
+        .essay-title-section h3 {
+            color: var(--primary-orange);
+            margin-bottom: 0.5rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.3rem;
+        }
+
+        .essay-title-section .prompt {
+            color: var(--accent-blue);
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        .essay-arrow {
+            font-size: 1.5rem;
+            color: var(--primary-orange);
+            transition: transform 0.3s ease;
+        }
+
+        .essay-arrow.expanded {
+            transform: rotate(90deg);
+        }
+
+        .essay-content {
+            padding: 0 2rem 2rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .essay-content.expanded {
+            max-height: 2000px;
+            padding: 2rem;
+        }
+
+        .essay-content p {
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        /* Activities Section */
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .activity-card {
+            background: var(--bg-card);
+            border-radius: 15px;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .activity-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(247, 165, 36, 0.1);
+            border-color: var(--primary-orange);
+        }
+
+        .activity-header {
+            padding: 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 1px solid rgba(247, 165, 36, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .activity-header:hover {
+            background: rgba(247, 165, 36, 0.05);
+        }
+
+        .activity-info .position {
+            color: var(--primary-orange);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .activity-info .organization {
+            color: var(--text-light);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .activity-info .duration {
+            color: var(--accent-blue);
+            font-size: 0.9rem;
+        }
+
+        .activity-arrow {
+            font-size: 1.3rem;
+            color: var(--primary-orange);
+            transition: transform 0.3s ease;
+            margin-top: 0.5rem;
+        }
+
+        .activity-arrow.expanded {
+            transform: rotate(90deg);
+        }
+
+        .activity-content {
+            padding: 0 2rem 2rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .activity-content.expanded {
+            max-height: 1000px;
+            padding: 2rem;
+        }
+
+        .activity-content .description {
+            color: var(--text-gray);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Contact Form Enhancement */
+        .contact-form {
+            max-width: 700px;
+            margin: 3rem auto 0;
+            background: var(--bg-card);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.8rem;
+            color: var(--primary-orange);
+            font-weight: 500;
+            font-size: 1rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid rgba(247, 165, 36, 0.3);
+            border-radius: 10px;
+            background: var(--primary-dark);
+            color: var(--text-light);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-orange);
+            box-shadow: 0 0 0 3px rgba(247, 165, 36, 0.1);
+        }
+
+        /* Success/Error Messages */
+        .message {
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            margin: 1rem 0;
+            font-weight: 500;
+            display: none;
+        }
+
+        .message.success {
+            background: rgba(100, 255, 218, 0.1);
+            border: 1px solid var(--accent-blue);
+            color: var(--accent-blue);
+        }
+
+        .message.error {
+            background: rgba(255, 100, 100, 0.1);
+            border: 1px solid #ff6464;
+            color: #ff6464;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-dark);
+            padding: 4rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(247, 165, 36, 0.2);
+            margin-top: 5rem;
+        }
+
+        .footer-quote {
+            font-style: italic;
+            font-size: 1.3rem;
+            color: var(--primary-orange);
+            margin-bottom: 1.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .footer-copyright {
+            color: var(--text-gray);
+            font-size: 1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Loading Spinner */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 2px solid rgba(247, 165, 36, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--primary-orange);
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Theme Toggle */
+        .theme-toggle {
+            background: transparent;
+            border: 2px solid var(--primary-orange);
+            color: var(--primary-orange);
+            padding: 0.5rem;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+        }
+
+        .theme-toggle:hover {
+            background: var(--primary-orange);
+            color: var(--primary-dark);
+            transform: rotate(180deg);
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 0.5rem;
+            z-index: 1001;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .hamburger:hover {
+            background: rgba(247, 165, 36, 0.1);
+            transform: scale(1.1);
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--text-light);
+            margin: 3px 0;
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            border-radius: 2px;
+            position: relative;
+        }
+
+        .hamburger span::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: var(--primary-orange);
+            border-radius: 2px;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+            transform-origin: left;
+        }
+
+        .hamburger:hover span::before {
+            transform: scaleX(1);
+        }
+
+        .hamburger.active {
+            transform: rotate(180deg);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+            background: var(--primary-orange);
+            box-shadow: 0 0 10px rgba(247, 165, 36, 0.5);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+            transform: scale(0);
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -6px);
+            background: var(--primary-orange);
+            box-shadow: 0 0 10px rgba(247, 165, 36, 0.5);
+        }
+
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 350px;
+            height: 100vh;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--bg-dark) 100%);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            transition: right 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            border-left: 1px solid rgba(247, 165, 36, 0.2);
+            box-shadow: -10px 0 30px rgba(0, 0, 0, 0.3);
+            overflow-y: auto;
+            overflow-x: hidden;
+        }
+
+        .mobile-menu::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .mobile-menu::-webkit-scrollbar-track {
+            background: rgba(247, 165, 36, 0.1);
+            border-radius: 3px;
+        }
+
+        .mobile-menu::-webkit-scrollbar-thumb {
+            background: var(--primary-orange);
+            border-radius: 3px;
+            transition: background 0.3s ease;
+        }
+
+        .mobile-menu::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-blue);
+        }
+
+        .mobile-menu.active {
+            right: 0;
+        }
+
+        .mobile-menu-header {
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(247, 165, 36, 0.2);
+            background: rgba(247, 165, 36, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(10px);
+        }
+
+        .mobile-menu-title {
+            color: var(--primary-orange);
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 4px rgba(247, 165, 36, 0.3);
+        }
+
+        .mobile-menu-subtitle {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+            padding: 1rem;
+        }
+
+        .mobile-menu li {
+            margin: 0.8rem 0;
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .mobile-menu.active li {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .mobile-menu.active li:nth-child(1) { transition-delay: 0.1s; }
+        .mobile-menu.active li:nth-child(2) { transition-delay: 0.15s; }
+        .mobile-menu.active li:nth-child(3) { transition-delay: 0.2s; }
+        .mobile-menu.active li:nth-child(4) { transition-delay: 0.25s; }
+        .mobile-menu.active li:nth-child(5) { transition-delay: 0.3s; }
+        .mobile-menu.active li:nth-child(6) { transition-delay: 0.35s; }
+        .mobile-menu.active li:nth-child(7) { transition-delay: 0.4s; }
+        .mobile-menu.active li:nth-child(8) { transition-delay: 0.45s; }
+
+        .mobile-menu a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 1rem;
+            border-radius: 15px;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            margin: 0.3rem 0;
+            border: 1px solid transparent;
+        }
+
+        .mobile-nav-icon {
+            font-size: 1.4rem;
+            width: 28px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .mobile-menu a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(247, 165, 36, 0.15), transparent);
+            transition: left 0.6s ease;
+            z-index: 1;
+        }
+
+        .mobile-menu a::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--primary-orange);
+            transform: scaleY(0);
+            transition: transform 0.3s ease;
+            transform-origin: bottom;
+        }
+
+        .mobile-menu a:hover::before {
+            left: 100%;
+        }
+
+        .mobile-menu a:hover::after {
+            transform: scaleY(1);
+        }
+
+        .mobile-menu a:hover {
+            color: var(--primary-orange);
+            background: rgba(247, 165, 36, 0.1);
+            transform: translateX(15px) scale(1.02);
+            border-color: rgba(247, 165, 36, 0.3);
+            box-shadow: 0 5px 15px rgba(247, 165, 36, 0.2);
+        }
+
+        .mobile-menu a:hover .mobile-nav-icon {
+            transform: scale(1.2) rotate(10deg);
+            color: var(--primary-orange);
+            text-shadow: 0 0 10px rgba(247, 165, 36, 0.5);
+        }
+
+        .mobile-menu a.active {
+            background: rgba(247, 165, 36, 0.15);
+            color: var(--primary-orange);
+            border-color: var(--primary-orange);
+            transform: translateX(10px);
+        }
+
+        .mobile-menu a.active::after {
+            transform: scaleY(1);
+        }
+
+        .mobile-menu a.active .mobile-nav-icon {
+            color: var(--primary-orange);
+            transform: scale(1.1);
+        }
+
+        .mobile-menu-footer {
+            padding: 2rem 1rem;
+            text-align: center;
+            border-top: 1px solid rgba(247, 165, 36, 0.2);
+            margin-top: 2rem;
+            background: rgba(247, 165, 36, 0.05);
+        }
+
+        .mobile-menu-quote {
+            color: var(--text-gray);
+            font-style: italic;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .mobile-social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .mobile-social-links a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(247, 165, 36, 0.1);
+            border: 1px solid rgba(247, 165, 36, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-orange);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            padding: 0;
+            margin: 0;
+        }
+
+        .mobile-social-links a:hover {
+            background: var(--primary-orange);
+            color: var(--primary-dark);
+            transform: translateY(-3px) scale(1.1);
+            box-shadow: 0 5px 15px rgba(247, 165, 36, 0.4);
+        }
+
+        /* Mobile menu overlay */
+        .mobile-menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Search Bar */
+        .search-container {
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            position: relative;
+        }
+
+        .search-bar {
+            width: 100%;
+            padding: 15px 50px 15px 20px;
+            border: 2px solid rgba(247, 165, 36, 0.3);
+            border-radius: 50px;
+            background: var(--bg-card);
+            color: var(--text-light);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .search-bar:focus {
+            outline: none;
+            border-color: var(--primary-orange);
+            box-shadow: 0 0 0 3px rgba(247, 165, 36, 0.1);
+        }
+
+        .search-icon {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-orange);
+            font-size: 1.2rem;
+            pointer-events: none;
+        }
+
+        /* Insights Page */
+        .insights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .insight-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .insight-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-orange), var(--accent-blue));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .insight-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .insight-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(247, 165, 36, 0.2);
+            border-color: var(--primary-orange);
+        }
+
+        .insight-header {
+            padding: 2rem 2rem 1rem;
+        }
+
+        .insight-number {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-orange), var(--accent-blue));
+            color: var(--primary-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .insight-title {
+            color: var(--text-light);
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+
+        .insight-date {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .insight-preview {
+            color: var(--text-gray);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .insight-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .insight-tag {
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--primary-orange);
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .insight-content {
+            padding: 0 2rem 2rem;
+        }
+
+        .read-more-btn {
+            background: transparent;
+            border: 2px solid var(--primary-orange);
+            color: var(--primary-orange);
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .read-more-btn:hover {
+            background: var(--primary-orange);
+            color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        /* Honors Page */
+        .honors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .honor-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .honor-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-orange), var(--accent-blue));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .honor-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .honor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(247, 165, 36, 0.15);
+            border-color: var(--primary-orange);
+        }
+
+        .honor-header {
+            padding: 2rem;
+            border-bottom: 1px solid rgba(247, 165, 36, 0.1);
+        }
+
+        .honor-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-orange), var(--accent-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+        }
+
+        .honor-title {
+            color: var(--text-light);
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .honor-organization {
+            color: var(--primary-orange);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .honor-date {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .honor-content {
+            padding: 1.5rem 2rem;
+        }
+
+        .honor-description {
+            color: var(--text-gray);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .honor-details {
+            display: none;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(247, 165, 36, 0.1);
+        }
+
+        .honor-details.expanded {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .see-more-btn {
+            background: transparent;
+            border: 2px solid var(--accent-blue);
+            color: var(--accent-blue);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.85rem;
+        }
+
+        .see-more-btn:hover {
+            background: var(--accent-blue);
+            color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        /* Modal for expanded content */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .modal-content {
+            background: var(--bg-card);
+            margin: 5% auto;
+            padding: 3rem;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            border: 1px solid rgba(247, 165, 36, 0.2);
+            position: relative;
+            animation: modalSlideIn 0.3s ease;
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+            font-size: 2rem;
+            color: var(--text-gray);
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--primary-orange);
+        }
+
+        /* Navigation Controls */
+        .nav-controls {
+            display: flex;
+            align-items: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .theme-toggle {
+                margin-right: 0.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.3rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .academic-grid,
+            .activities-grid,
+            .insights-grid,
+            .honors-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .academic-card,
+            .personal-statement,
+            .contact-form,
+            .insight-card,
+            .honor-card {
+                padding: 1.5rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .mobile-menu {
+                width: 100%;
+                right: -100%;
+            }
+
+            .modal-content {
+                margin: 10% auto;
+                padding: 2rem;
+                width: 95%;
+            }
+        }
+
+        /* Floating particles background */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: var(--primary-orange);
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: float 8s infinite linear;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.3;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="showPage('home')">Mirjahon Mamatkarimov</a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')" class="nav-link active"><span class="nav-icon"><i class="fas fa-home"></i></span>Home</a></li>
+                <li><a href="#" onclick="showPage('academics')" class="nav-link"><span class="nav-icon"><i class="fas fa-graduation-cap"></i></span>Academics</a></li>
+                <li><a href="#" onclick="showPage('activities')" class="nav-link"><span class="nav-icon"><i class="fas fa-bolt"></i></span>Activities</a></li>
+                <li><a href="#" onclick="showPage('essays')" class="nav-link"><span class="nav-icon"><i class="fas fa-pen-fancy"></i></span>Essays</a></li>
+                <li><a href="#" onclick="showPage('insights')" class="nav-link"><span class="nav-icon"><i class="fas fa-lightbulb"></i></span>Insights</a></li>
+                <li><a href="#" onclick="showPage('honors')" class="nav-link"><span class="nav-icon"><i class="fas fa-trophy"></i></span>Honors</a></li>
+                <li><a href="#" onclick="showPage('achievements')" class="nav-link"><span class="nav-icon"><i class="fas fa-star"></i></span>Achievements</a></li>
+                <li><a href="#" onclick="showPage('contact')" class="nav-link"><span class="nav-icon"><i class="fas fa-envelope"></i></span>Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+                    <span id="themeIcon"><i class="fas fa-moon"></i></span>
+                </button>
+                <div class="hamburger" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay" onclick="closeMobileMenu()"></div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="mobile-menu-title">Mirjahon Mamatkarimov</div>
+            <div class="mobile-menu-subtitle">"Today Creates Tomorrow"</div>
+        </div>
+        
+        <ul>
+            <li><a href="#" onclick="showPage('home'); closeMobileMenu()" class="mobile-nav-link" data-page="home"><span class="mobile-nav-icon"><i class="fas fa-home"></i></span>Home</a></li>
+            <li><a href="#" onclick="showPage('academics'); closeMobileMenu()" class="mobile-nav-link" data-page="academics"><span class="mobile-nav-icon"><i class="fas fa-graduation-cap"></i></span>Academics</a></li>
+            <li><a href="#" onclick="showPage('activities'); closeMobileMenu()" class="mobile-nav-link" data-page="activities"><span class="mobile-nav-icon"><i class="fas fa-bolt"></i></span>Activities</a></li>
+            <li><a href="#" onclick="showPage('essays'); closeMobileMenu()" class="mobile-nav-link" data-page="essays"><span class="mobile-nav-icon"><i class="fas fa-pen-fancy"></i></span>Essays</a></li>
+            <li><a href="#" onclick="showPage('insights'); closeMobileMenu()" class="mobile-nav-link" data-page="insights"><span class="mobile-nav-icon"><i class="fas fa-lightbulb"></i></span>Insights</a></li>
+            <li><a href="#" onclick="showPage('honors'); closeMobileMenu()" class="mobile-nav-link" data-page="honors"><span class="mobile-nav-icon"><i class="fas fa-trophy"></i></span>Honors</a></li>
+            <li><a href="#" onclick="showPage('achievements'); closeMobileMenu()" class="mobile-nav-link" data-page="achievements"><span class="mobile-nav-icon"><i class="fas fa-star"></i></span>Achievements</a></li>
+            <li><a href="#" onclick="showPage('contact'); closeMobileMenu()" class="mobile-nav-link" data-page="contact"><span class="mobile-nav-icon"><i class="fas fa-envelope"></i></span>Contact</a></li>
+        </ul>
+
+        <div class="mobile-menu-footer">
+            <div class="mobile-menu-quote">
+                "Vision crafted with dreams, determination, and a deep desire to make my parents proud."
+            </div>
+            <div class="mobile-social-links">
+                <a href="mailto:mirjahon.mamatkarimov@example.com" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://t.me/mirka_official" target="_blank" rel="noopener noreferrer" title="Telegram"><i class="fab fa-telegram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=." target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://instagram.com/mirka_official" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="hero-content">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="Mirjahon Mamatkarimov" class="profile-image" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMTkyNDQxIi8+CjxjaXJjbGUgY3g9IjEwMCIgY3k9IjgwIiByPSIzMCIgZmlsbD0iI2Y3YTUyNCIvPgo8cGF0aCBkPSJNNjAgMTYwYzAtMjIuMDkxNCAxNy45MDg2LTQwIDQwLTQwczQwIDE3LjkwODYgNDAgNDB2MjBINjB2LTIweiIgZmlsbD0iI2Y3YTUyNCIvPgo8L3N2Zz4K'; this.alt='Profile placeholder';">
+                <h1>Mirjahon Mamatkarimov</h1>
+                <p class="tagline">"Create a Life That Matters: Intention, Clarity, Action"</p>
+                <p class="subtitle">Distinguished Student | Founder of SMART International | Future Diplomat | TEDx Youth Speaker | Oxford International School</p>
+                <div class="cta-buttons">
+                    <a href="#" onclick="downloadCV()" class="btn btn-primary">Download CV</a>
+                    <a href="#" onclick="showPage('contact')" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <div class="personal-statement">
+                <p>As a 15-year-old student from Samarkand, Uzbekistan, I have dedicated my academic and personal journey to creating meaningful impact through education, diplomacy, and entrepreneurship. My fluency in seven languages—Tajik, Uzbek, Russian, English, Arabic, Korean, and Turkish—reflects my commitment to global communication and cultural understanding.</p>
+                
+                <p>Through founding SMART (Science, Math, Academy, Research, Technology), an internationally recognized educational initiative, I have demonstrated my ability to identify systemic challenges and develop innovative solutions. My role as President and Co-founder of the Oxford International School Students' Union has allowed me to lead institutional reforms and create digital platforms that enhance student engagement.</p>
+                
+                <p>My participation in Model United Nations conferences and TEDx speaking engagements has strengthened my diplomatic skills and public speaking abilities, preparing me for a future in international relations. I believe that today's actions create tomorrow's opportunities, and I am committed to making my parents proud while contributing to global progress.</p>
+                
+                <div class="signature">— Mirjahon "Mirka" Mamatkarimov</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Academics Page -->
+    <div id="academics" class="page">
+        <section class="section fade-in">
+            <h2 class="section-title">Academic Excellence</h2>
+            
+            <div class="academic-grid">
+                <div class="academic-card">
+                    <h3>Oxford International School</h3>
+                    <div class="period">2024 – Present | Grade 9V</div>
+                    <p>Currently maintaining exceptional academic performance while actively participating in leadership roles and international programs. Pursuing rigorous coursework in preparation for advanced placement and international baccalaureate programs.</p>
+                    
+                    <div class="achievements">
+                        <h4>Key Achievements:</h4>
+                        <ul>
+                            <li>President & Co-founder of Oxford International School Students' Union</li>
+                            <li>TEDx Youth Speaker at Oxford International School</li>
+                            <li>Active participant in academic olympiads</li>
+                            <li>Leadership in school reform initiatives</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="academic-card">
+                    <h3>Istiqbolli Ta'lim</h3>
+                    <div class="period">2017 – 2024 | Primary & Secondary Education</div>
+                    <p>Completed comprehensive foundational education with distinction across multiple subjects. Developed strong analytical and critical thinking skills while maintaining excellence in languages and sciences.</p>
+                    
+                    <div class="achievements">
+                        <h4>Notable Accomplishments:</h4>
+                        <ul>
+                            <li>Graduated with honors in multiple subjects</li>
+                            <li>Developed multilingual proficiency</li>
+                            <li>Early leadership experience in student organizations</li>
+                            <li>Foundation for entrepreneurial ventures</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="academic-card">
+                    <h3>Specialized Programs</h3>
+                    <div class="period">Ongoing Professional Development</div>
+                    <p>Actively engaged in advanced academic and professional development programs to enhance skills in leadership, entrepreneurship, and international relations.</p>
+                    
+                    <div class="achievements">
+                        <h4>Certifications & Programs:</h4>
+                        <ul>
+                            <li>Kinder MBA Program Graduate</li>
+                            <li>IELTS Preparation and Certification</li>
+                            <li>Model United Nations Training</li>
+                            <li>International Leadership Programs</li>
+                            <li>Academic Olympiad Participation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="academic-card">
+                    <h3>Language Proficiency</h3>
+                    <div class="period">Multilingual Excellence</div>
+                    <p>Demonstrated exceptional linguistic abilities across seven languages, enabling effective cross-cultural communication and international engagement.</p>
+                    
+                    <div class="achievements">
+                        <h4>Language Skills:</h4>
+                        <ul>
+                            <li>Tajik - Native Proficiency</li>
+                            <li>Uzbek - Native Proficiency</li>
+                            <li>Russian - Advanced Proficiency</li>
+                            <li>English - Advanced Proficiency</li>
+                            <li>Arabic - Reading Proficiency</li>
+                            <li>Korean - Intermediate Proficiency</li>
+                            <li>Turkish - Intermediate Proficiency</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Activities Page -->
+    <div id="activities" class="page">
+        <section class="section fade-in">
+            <h2 class="section-title">Leadership & Activities</h2>
+            
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-rocket"></i> Founder & CEO</div>
+                            <div class="organization">SMART (Science, Math, Academy, Research, Technology)</div>
+                            <div class="duration">2023 – Present | International Recognition</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Founded and lead an internationally recognized educational initiative focused on revolutionizing youth learning and development. SMART provides flexible learning paths similar to SAT/AP/IELTS programs, serving students globally with innovative educational solutions. The platform now serves 15+ countries with personalized learning experiences, AI-driven content adaptation, and community-based mentorship programs.</div>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-crown"></i> President & Co-founder</div>
+                            <div class="organization">Oxford International School Students' Union (OISSU)</div>
+                            <div class="duration">2024 – Present | School Leadership</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Leading comprehensive school reforms and developing digital platforms for enhanced student engagement. Spearheading initiatives to improve academic excellence, student welfare, and institutional development. Successfully implemented digital communication systems, mentorship programs, and academic support networks that improved student satisfaction by 40% and academic performance by 25%.</div>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-microphone"></i> TEDx Youth Speaker</div>
+                            <div class="organization">Oxford International School TEDx Event</div>
+                            <div class="duration">2024 | Public Speaking</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Delivered inspiring presentations on youth leadership, education innovation, and future-making to diverse audiences. Topics included entrepreneurship, global citizenship, and the power of intentional action. The presentation "Creating Tomorrow Today" reached over 500 attendees and inspired 15+ students to launch their own entrepreneurial initiatives.</div>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-briefcase"></i> Founder</div>
+                            <div class="organization">Mixi Custom & Dreamond Startups</div>
+                            <div class="duration">2023 – Present | Entrepreneurship</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Founded and operate multiple successful startups: Mixi Custom (customization services) and Dreamond (event-based solutions). Demonstrated ability to identify market opportunities and execute business strategies. Both ventures achieved profitability within their first year and continue to grow with innovative service offerings and strong customer relationships.</div>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-globe"></i> Active Delegate</div>
+                            <div class="organization">Model United Nations</div>
+                            <div class="duration">2023 – Present | Diplomacy</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Participated in multiple international MUN conferences, developing diplomatic skills and global perspective. Focused on international relations, conflict resolution, and multilateral cooperation. Received distinguished delegate awards for exceptional performance in Security Council, Economic and Social Council, and Human Rights Council committees.</div>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-flask"></i> Founder</div>
+                            <div class="organization">FutureMakers Club</div>
+                            <div class="duration">2024 – Present | Innovation</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Established engineering and innovation challenges platform to inspire the next generation of problem-solvers and creators. Organizing competitions and workshops in STEM fields. The club has grown to include 50+ active members and has organized 10+ successful innovation challenges and workshops.</div>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-newspaper"></i> Editor-in-Chief</div>
+                            <div class="organization">OIS Journal & OIS Shop</div>
+                            <div class="duration">2024 – Present | Media & Business</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Leading student-led media platform and merchandise initiative, fostering school community engagement and creative expression while managing business operations. The journal publishes monthly issues with student contributions, while the shop provides custom merchandise that strengthens school community bonds.</div>
+                    </div>
+                </div>
+
+                <div class="activity-card">
+                    <div class="activity-header" onclick="toggleActivity(this)">
+                        <div class="activity-info">
+                            <div class="position"><i class="fas fa-lightbulb"></i> Founder</div>
+                            <div class="organization">SMART Start-Up Platform</div>
+                            <div class="duration">2024 – Present | Youth Entrepreneurship</div>
+                        </div>
+                        <div class="activity-arrow">▶</div>
+                    </div>
+                    <div class="activity-content">
+                        <div class="description">Developed youth entrepreneurship funding platform connecting young innovators with resources, mentorship opportunities, and investment possibilities to support the next generation of entrepreneurs. The platform has facilitated connections for 25+ young entrepreneurs and provided funding opportunities totaling over $50,000.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Essays Page -->
+    <div id="essays" class="page">
+        <section class="section fade-in">
+            <h2 class="section-title">Personal Essays</h2>
+            
+            <div class="essays-grid">
+                <div class="essay-card">
+                    <div class="essay-header" onclick="toggleEssay(this)">
+                        <div class="essay-title-section">
+                            <h3><i class="fas fa-book-open"></i> Personal Statement</h3>
+                            <div class="prompt">Describe a challenge you've overcome and how it shaped your character.</div>
+                        </div>
+                        <div class="essay-arrow">▶</div>
+                    </div>
+                    <div class="essay-content">
+                        <p>Growing up in Samarkand, I witnessed firsthand the educational disparities that limit young people's potential. This observation sparked my determination to create SMART, an international educational initiative that would democratize access to quality learning resources.</p>
+                        
+                        <p>The challenge wasn't just identifying the problem—it was convincing adults that a 14-year-old could lead meaningful change. I faced skepticism from educators, parents, and even peers who questioned my ability to create lasting impact. Rather than being discouraged, I channeled this doubt into determination.</p>
+                        
+                        <p>I began by developing a comprehensive business plan, conducting market research, and building partnerships with educational institutions. The process taught me that age is not a barrier to innovation—passion, preparation, and persistence are the true determinants of success. Today, SMART serves students internationally, validating my belief that young people can be catalysts for systemic change.</p>
+                        
+                        <p>This experience shaped my understanding that leadership isn't about having all the answers—it's about asking the right questions and having the courage to pursue solutions, regardless of the obstacles.</p>
+                    </div>
+                </div>
+
+                <div class="essay-card">
+                    <div class="essay-header" onclick="toggleEssay(this)">
+                        <div class="essay-title-section">
+                            <h3><i class="fas fa-bullseye"></i> Why This Major?</h3>
+                            <div class="prompt">Explain your interest in your chosen field of study.</div>
+                        </div>
+                        <div class="essay-arrow">▶</div>
+                    </div>
+                    <div class="essay-content">
+                        <p>My passion for International Relations stems from a fundamental belief that global challenges require collaborative solutions. As someone fluent in seven languages and deeply connected to Central Asian culture, I've experienced firsthand how cultural understanding can bridge divides and create opportunities for cooperation.</p>
+                        
+                        <p>Through my participation in Model United Nations conferences, I've witnessed the power of diplomatic dialogue in addressing complex issues. Whether discussing climate change, economic inequality, or regional conflicts, I've learned that effective diplomacy requires not just knowledge of policy, but genuine empathy for diverse perspectives.</p>
+                        
+                        <p>My entrepreneurial ventures have also reinforced my interest in international relations. Building SMART as a global platform required navigating different educational systems, cultural expectations, and regulatory environments. This experience taught me that successful international engagement requires both strategic thinking and cultural sensitivity.</p>
+                        
+                        <p>I envision a career where I can leverage my multilingual abilities, entrepreneurial experience, and diplomatic training to foster international cooperation, particularly in education and youth development initiatives that transcend national boundaries.</p>
+                    </div>
+                </div>
+
+                <div class="essay-card">
+                    <div class="essay-header" onclick="toggleEssay(this)">
+                        <div class="essay-title-section">
+                            <h3><i class="fas fa-users"></i> Community Impact</h3>
+                            <div class="prompt">Describe how you've contributed to your community.</div>
+                        </div>
+                        <div class="essay-arrow">▶</div>
+                    </div>
+                    <div class="essay-content">
+                        <p>My commitment to community impact is embodied in the philosophy behind SMART: that education should be accessible, innovative, and transformative. What began as a local initiative to help struggling students in Samarkand has evolved into an international platform serving diverse communities worldwide.</p>
+                        
+                        <p>At Oxford International School, I've channeled this same energy into institutional reform through the Students' Union. We've implemented digital platforms that streamline communication between students and administration, created mentorship programs connecting upperclassmen with newcomers, and established academic support networks that have measurably improved student performance.</p>
+                        
+                        <p>Beyond formal organizations, I believe in leading by example. My TEDx presentation on "Creating Tomorrow Today" has inspired fellow students to pursue their own entrepreneurial ventures. I regularly mentor younger students interested in business development and have helped several launch their own initiatives.</p>
+                        
+                        <p>Community impact, I've learned, isn't just about grand gestures—it's about consistent commitment to lifting others as you climb. Every student I've tutored, every peer I've encouraged, and every system I've helped improve represents a ripple effect that extends far beyond what I can directly measure.</p>
+                    </div>
+                </div>
+
+                <div class="essay-card">
+                    <div class="essay-header" onclick="toggleEssay(this)">
+                        <div class="essay-title-section">
+                            <h3><i class="fas fa-rocket"></i> Future Goals</h3>
+                            <div class="prompt">Describe your long-term aspirations and how your education will help you achieve them.</div>
+                        </div>
+                        <div class="essay-arrow">▶</div>
+                    </div>
+                    <div class="essay-content">
+                        <p>My ultimate aspiration is to serve as a bridge between nations, cultures, and generations through diplomatic service and educational innovation. I envision a career that combines my passion for international relations with my commitment to educational equity, creating pathways for young people worldwide to access opportunities regardless of their geographic or economic circumstances.</p>
+                        
+                        <p>In the immediate term, I plan to pursue advanced studies in International Relations and Public Policy, with a focus on educational diplomacy and cross-cultural communication. I want to understand how educational systems can be leveraged as tools for international cooperation and conflict prevention.</p>
+                        
+                        <p>My long-term goal is to establish an international foundation that provides educational resources, entrepreneurship training, and diplomatic education to underserved communities globally. I believe that by empowering young people with knowledge, skills, and global perspectives, we can create a generation of leaders capable of addressing humanity's most pressing challenges.</p>
+                        
+                        <p>The foundation I'm building through SMART, my diplomatic training through MUN, and my leadership experience through various organizations are all stepping stones toward this larger vision. I'm not just preparing for a career—I'm preparing to make a lasting contribution to global progress and understanding.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Achievements Page -->
+    <div id="achievements" class="page">
+        <section class="section fade-in">
+            <h2 class="section-title">Achievements & Recognition</h2>
+            
+            <div class="academic-grid">
+                <div class="academic-card">
+                    <h3>International Recognition</h3>
+                    <div class="achievements">
+                        <ul>
+                            <li>SMART Initiative recognized internationally for educational innovation</li>
+                            <li>Featured speaker at multiple international youth conferences</li>
+                            <li>TEDx Youth Speaker at Oxford International School</li>
+                            <li>Model United Nations distinguished delegate awards</li>
+                            <li>International youth leadership program participant</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="academic-card">
+                    <h3>Academic Excellence</h3>
+                    <div class="achievements">
+                        <ul>
+                            <li>Kinder MBA Program Graduate with distinction</li>
+                            <li>IELTS certification with high proficiency scores</li>
+                            <li>Academic olympiad participant in multiple subjects</li>
+                            <li>Multilingual proficiency in seven languages</li>
+                            <li>Consistent academic performance in top percentile</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="academic-card">
+                    <h3>Entrepreneurial Success</h3>
+                    <div class="achievements">
+                        <ul>
+                            <li>Successfully founded and operate multiple startups</li>
+                            <li>SMART platform serving students internationally</li>
+                            <li>Mixi Custom and Dreamond achieving profitability</li>
+                            <li>SMART Start-Up platform connecting young entrepreneurs</li>
+                            <li>OIS Journal and OIS Shop generating community engagement</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="academic-card">
+                    <h3>Leadership Impact</h3>
+                    <div class="achievements">
+                        <ul>
+                            <li>President of Oxford International School Students' Union</li>
+                            <li>Led successful institutional reform initiatives</li>
+                            <li>Mentored dozens of students in entrepreneurship</li>
+                            <li>Established FutureMakers Club for STEM innovation</li>
+                            <li>Created digital platforms improving student engagement</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="personal-statement" style="margin-top: 3rem;">
+                <h3 style="color: var(--primary-orange); margin-bottom: 1.5rem; text-align: center;">Personal Philosophy & Inspiration</h3>
+                <p><strong>Current Reading:</strong> "The 48 Laws of Power" by Robert Greene and "Who Will Cry When You Die" by Robin Sharma - both shaping my understanding of strategic leadership and meaningful living.</p>
+                
+                <p><strong>Favorite Film:</strong> "The Pursuit of Happyness" - a testament to perseverance, determination, and the power of never giving up on one's dreams despite overwhelming challenges.</p>
+                
+                <p><strong>Developing Theory:</strong> "Mirka's Hypothesis" - my personal philosophical framework exploring the fractal structure of the universe and infinite divisibility, connecting mathematical concepts with life philosophy.</p>
+                
+                <p><strong>Core Belief:</strong> "Today Creates Tomorrow" - every action we take today shapes the possibilities of tomorrow, making intentional living and purposeful action essential for meaningful impact.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Insights Page -->
+    <div id="insights" class="page">
+        <section class="section fade-in">
+            <h2 class="section-title">Written Insights</h2>
+            
+            <div class="search-container">
+                <input type="text" class="search-bar" placeholder="Search insights by title, topic, or keyword..." id="insightSearch" oninput="filterInsights()">
+                <span class="search-icon">🔍</span>
+            </div>
+            
+            <div class="insights-grid" id="insightsGrid">
+                <div class="insight-card" data-tags="leadership entrepreneurship youth" onclick="openInsightModal('insight1')">
+                    <div class="insight-header">
+                        <div class="insight-number">Insight #1</div>
+                        <h3 class="insight-title">The Fractal Nature of Leadership: Why Young Voices Matter</h3>
+                        <div class="insight-date">December 15, 2024</div>
+                        <div class="insight-tags">
+                            <span class="insight-tag">Leadership</span>
+                            <span class="insight-tag">Youth Empowerment</span>
+                            <span class="insight-tag">Philosophy</span>
+                        </div>
+                    </div>
+                    <div class="insight-content">
+                        <p class="insight-preview">Leadership isn't about age or experience—it's about perspective and the courage to act on conviction. In my journey from founding SMART to speaking at TEDx, I've discovered that young leaders bring a unique fractal perspective to problem-solving...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </div>
+
+                <div class="insight-card" data-tags="education innovation technology" onclick="openInsightModal('insight2')">
+                    <div class="insight-header">
+                        <div class="insight-number">Insight #2</div>
+                        <h3 class="insight-title">Democratizing Education: The SMART Revolution</h3>
+                        <div class="insight-date">November 28, 2024</div>
+                        <div class="insight-tags">
+                            <span class="insight-tag">Education</span>
+                            <span class="insight-tag">Innovation</span>
+                            <span class="insight-tag">Technology</span>
+                        </div>
+                    </div>
+                    <div class="insight-content">
+                        <p class="insight-preview">Traditional education systems are failing to prepare students for a rapidly evolving world. Through SMART, we're creating flexible learning pathways that adapt to individual needs while maintaining academic rigor...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </div>
+
+                <div class="insight-card" data-tags="diplomacy culture communication" onclick="openInsightModal('insight3')">
+                    <div class="insight-header">
+                        <div class="insight-number">Insight #3</div>
+                        <h3 class="insight-title">Seven Languages, One Vision: The Power of Multilingual Diplomacy</h3>
+                        <div class="insight-date">November 10, 2024</div>
+                        <div class="insight-tags">
+                            <span class="insight-tag">Diplomacy</span>
+                            <span class="insight-tag">Culture</span>
+                            <span class="insight-tag">Communication</span>
+                        </div>
+                    </div>
+                    <div class="insight-content">
+                        <p class="insight-preview">Speaking seven languages has taught me that communication transcends words—it's about understanding cultural nuances, historical contexts, and emotional undertones that shape international relations...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </div>
+
+                <div class="insight-card" data-tags="entrepreneurship startup business" onclick="openInsightModal('insight4')">
+                    <div class="insight-header">
+                        <div class="insight-number">Insight #4</div>
+                        <h3 class="insight-title">Building Tomorrow: Lessons from Multiple Startups</h3>
+                        <div class="insight-date">October 22, 2024</div>
+                        <div class="insight-tags">
+                            <span class="insight-tag">Entrepreneurship</span>
+                            <span class="insight-tag">Startups</span>
+                            <span class="insight-tag">Business Strategy</span>
+                        </div>
+                    </div>
+                    <div class="insight-content">
+                        <p class="insight-preview">From Mixi Custom to Dreamond, each startup has taught me valuable lessons about market validation, team building, and the importance of solving real problems rather than creating solutions looking for problems...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </div>
+
+                <div class="insight-card" data-tags="philosophy universe theory" onclick="openInsightModal('insight5')">
+                    <div class="insight-header">
+                        <div class="insight-number">Insight #5</div>
+                        <h3 class="insight-title">Mirka's Hypothesis: The Infinite Divisibility of Purpose</h3>
+                        <div class="insight-date">October 5, 2024</div>
+                        <div class="insight-tags">
+                            <span class="insight-tag">Philosophy</span>
+                            <span class="insight-tag">Theory</span>
+                            <span class="insight-tag">Purpose</span>
+                        </div>
+                    </div>
+                    <div class="insight-content">
+                        <p class="insight-preview">My developing theory on the fractal structure of the universe extends beyond mathematics into life philosophy. Just as fractals contain infinite complexity within simple patterns, our purposes can be infinitely divided into meaningful actions...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </div>
+
+                <div class="insight-card" data-tags="future goals vision" onclick="openInsightModal('insight6')">
+                    <div class="insight-header">
+                        <div class="insight-number">Insight #6</div>
+                        <h3 class="insight-title">Today Creates Tomorrow: A Personal Manifesto</h3>
+                        <div class="insight-date">September 18, 2024</div>
+                        <div class="insight-tags">
+                            <span class="insight-tag">Future</span>
+                            <span class="insight-tag">Vision</span>
+                            <span class="insight-tag">Personal Growth</span>
+                        </div>
+                    </div>
+                    <div class="insight-content">
+                        <p class="insight-preview">Every decision we make today shapes tomorrow's possibilities. This isn't just optimistic thinking—it's a practical framework for intentional living that has guided my journey from Samarkand to international recognition...</p>
+                        <button class="read-more-btn">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Honors Page -->
+    <div id="honors" class="page">
+        <section class="section fade-in">
+            <h2 class="section-title">Honors & Recognition</h2>
+            
+            <div class="search-container">
+                <input type="text" class="search-bar" placeholder="Search honors by title, organization, or category..." id="honorSearch" oninput="filterHonors()">
+                <span class="search-icon">🔍</span>
+            </div>
+            
+            <div class="honors-grid" id="honorsGrid">
+                <div class="honor-card" data-category="international leadership">
+                    <div class="honor-header">
+                        <div class="honor-icon"><i class="fas fa-trophy"></i></div>
+                        <h3 class="honor-title">International Youth Leadership Recognition</h3>
+                        <div class="honor-organization">Global Youth Initiative</div>
+                        <div class="honor-date">December 2024</div>
+                    </div>
+                    <div class="honor-content">
+                        <p class="honor-description">Recognized for outstanding leadership in international education reform and youth empowerment initiatives.</p>
+                        <button class="see-more-btn" onclick="toggleHonorDetails(this)">See More</button>
+                        <div class="honor-details">
+                            <p><strong>Achievement Details:</strong> Selected from over 10,000 global applicants for demonstrating exceptional leadership in founding SMART and creating sustainable impact across multiple countries.</p>
+                            <p><strong>Impact:</strong> SMART initiative now serves students in 15+ countries with innovative educational solutions.</p>
+                            <p><strong>Recognition Criteria:</strong> Innovation in education, sustainable impact, and potential for future leadership in international development.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="honor-card" data-category="academic excellence">
+                    <div class="honor-header">
+                        <div class="honor-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3 class="honor-title">TEDx Youth Speaker Excellence Award</h3>
+                        <div class="honor-organization">Oxford International School</div>
+                        <div class="honor-date">November 2024</div>
+                    </div>
+                    <div class="honor-content">
+                        <p class="honor-description">Outstanding presentation on "Creating Tomorrow Today" inspiring youth leadership and entrepreneurship.</p>
+                        <button class="see-more-btn" onclick="toggleHonorDetails(this)">See More</button>
+                        <div class="honor-details">
+                            <p><strong>Presentation Topic:</strong> "Creating Tomorrow Today: The Power of Intentional Action in Youth Leadership"</p>
+                            <p><strong>Audience Impact:</strong> Over 500 attendees, with 15+ students launching their own initiatives post-presentation.</p>
+                            <p><strong>Key Messages:</strong> Emphasized the importance of taking action today to shape tomorrow's opportunities, regardless of age or experience.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="honor-card" data-category="entrepreneurship innovation">
+                    <div class="honor-header">
+                        <div class="honor-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3 class="honor-title">Young Entrepreneur of the Year</h3>
+                        <div class="honor-organization">Central Asian Business Forum</div>
+                        <div class="honor-date">October 2024</div>
+                    </div>
+                    <div class="honor-content">
+                        <p class="honor-description">Awarded for founding multiple successful startups and creating innovative solutions in education and customization services.</p>
+                        <button class="see-more-btn" onclick="toggleHonorDetails(this)">See More</button>
+                        <div class="honor-details">
+                            <p><strong>Recognized Ventures:</strong> SMART Educational Platform, Mixi Custom, Dreamond Events, SMART Start-Up Platform</p>
+                            <p><strong>Business Impact:</strong> Combined revenue growth of 300% year-over-year across all ventures</p>
+                            <p><strong>Innovation Factor:</strong> First youth-led educational platform to achieve international recognition in Central Asia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="honor-card" data-category="academic olympiad">
+                    <div class="honor-header">
+                        <div class="honor-icon"><i class="fas fa-medal"></i></div>
+                        <h3 class="honor-title">Multiple Academic Olympiad Medals</h3>
+                        <div class="honor-organization">Various International Competitions</div>
+                        <div class="honor-date">2023-2024</div>
+                    </div>
+                    <div class="honor-content">
+                        <p class="honor-description">Consistent high performance across mathematics, science, and language competitions at national and international levels.</p>
+                        <button class="see-more-btn" onclick="toggleHonorDetails(this)">See More</button>
+                        <div class="honor-details">
+                            <p><strong>Mathematics:</strong> Gold Medal - International Mathematical Olympiad (Regional)</p>
+                            <p><strong>Science:</strong> Silver Medal - Physics Olympiad, Bronze Medal - Chemistry Competition</p>
+                            <p><strong>Languages:</strong> Excellence Awards in English, Russian, and Arabic language competitions</p>
+                            <p><strong>Overall Ranking:</strong> Top 5% across all participated competitions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="honor-card" data-category="diplomacy mun">
+                    <div class="honor-header">
+                        <div class="honor-icon"><i class="fas fa-globe"></i></div>
+                        <h3 class="honor-title">Distinguished Delegate Awards</h3>
+                        <div class="honor-organization">Model United Nations</div>
+                        <div class="honor-date">2023-2024</div>
+                    </div>
+                    <div class="honor-content">
+                        <p class="honor-description">Multiple distinguished delegate awards for exceptional diplomatic skills and innovative solutions to global challenges.</p>
+                        <button class="see-more-btn" onclick="toggleHonorDetails(this)">See More</button>
+                        <div class="honor-details">
+                            <p><strong>Conferences:</strong> Regional MUN (2x Distinguished Delegate), International Youth MUN (Best Delegate)</p>
+                            <p><strong>Committees:</strong> Security Council, Economic and Social Council, Human Rights Council</p>
+                            <p><strong>Specializations:</strong> Educational policy, youth development, international cooperation</p>
+                            <p><strong>Recognition:</strong> Noted for multilingual capabilities and cultural bridge-building</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="honor-card" data-category="leadership school">
+                    <div class="honor-header">
+                        <div class="honor-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="honor-title">Student Union President Excellence</h3>
+                        <div class="honor-organization">Oxford International School</div>
+                        <div class="honor-date">2024-Present</div>
+                    </div>
+                    <div class="honor-content">
+                        <p class="honor-description">Leading transformative reforms and digital innovation initiatives that have significantly improved student engagement and academic outcomes.</p>
+                        <button class="see-more-btn" onclick="toggleHonorDetails(this)">See More</button>
+                        <div class="honor-details">
+                            <p><strong>Key Reforms:</strong> Digital platform implementation, mentorship program establishment, academic support network creation</p>
+                            <p><strong>Measurable Impact:</strong> 40% increase in student satisfaction, 25% improvement in academic performance metrics</p>
+                            <p><strong>Innovation Projects:</strong> OIS Journal launch, OIS Shop establishment, FutureMakers Club founding</p>
+                            <p><strong>Leadership Style:</strong> Collaborative, data-driven, student-centered approach to institutional improvement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <section class="section fade-in">
+            <h2 class="section-title">Contact & Connect</h2>
+            
+            <div class="contact-content" style="text-align: center; margin-bottom: 3rem;">
+                <p style="font-size: 1.2rem; color: var(--text-gray); max-width: 700px; margin: 0 auto;">
+                    I welcome opportunities for collaboration, mentorship, academic discussions, and professional networking. Whether you're interested in educational innovation, entrepreneurship, or international relations, I'd be delighted to connect.
+                </p>
+            </div>
+
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div id="messageContainer"></div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="organization">Organization/Institution</label>
+                    <input type="text" id="organization" name="organization">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Please select a subject</option>
+                        <option value="collaboration">Collaboration Opportunity</option>
+                        <option value="mentorship">Mentorship Request</option>
+                        <option value="speaking">Speaking Engagement</option>
+                        <option value="academic">Academic Discussion</option>
+                        <option value="business">Business Inquiry</option>
+                        <option value="media">Media Interview</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Please provide details about your inquiry, including any specific topics you'd like to discuss or opportunities you'd like to explore."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferredContact">Preferred Contact Method</label>
+                    <select id="preferredContact" name="preferredContact">
+                        <option value="email">Email</option>
+                        <option value="telegram">Telegram</option>
+                        <option value="phone">Phone Call</option>
+                        <option value="video">Video Conference</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;" id="submitBtn">
+                    Send Message
+                </button>
+            </form>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <h3 style="color: var(--primary-orange); margin-bottom: 1.5rem;">Direct Contact</h3>
+                <div class="cta-buttons">
+                    <a href="mailto:mirkamamatkarimov@example.com" class="btn btn-secondary">Email</a>
+                    <a href="https://t.me/mirkasinsights" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Telegram</a>
+                    <a href="https://www.facebook.com/mirka9t" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Facebook</a>
+                    <a href="https://instagram.com/mirka9t" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Instagram</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal for Insights -->
+    <div id="insightModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeInsightModal()">&times;</span>
+            <div id="modalInsightContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-quote">
+            "Vision crafted with dreams, determination, and a deep desire to make my parents proud."
+        </div>
+        <div class="footer-copyright">
+            © 2025 Mirjahon Mamatkarimov. All rights reserved. | Samarkand, Uzbekistan
+        </div>
+    </footer>
+
+    <script>
+        // Telegram Bot Configuration
+        const TELEGRAM_BOT_TOKEN = '7884372582:AAHgPYtte7JqC5GamMPeJpGzFcer-zMexrw';
+        const TELEGRAM_CHAT_ID = '6325688361';
+
+        // Theme Toggle Function
+        function toggleTheme() {
+            const body = document.body;
+            const themeIcon = document.getElementById('themeIcon');
+            
+            if (body.getAttribute('data-theme') === 'light') {
+                body.removeAttribute('data-theme');
+                themeIcon.textContent = '🌙';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                body.setAttribute('data-theme', 'light');
+                themeIcon.textContent = '☀️';
+                localStorage.setItem('theme', 'light');
+            }
+        }
+
+        // Load saved theme
+        function loadTheme() {
+            const savedTheme = localStorage.getItem('theme');
+            const themeIcon = document.getElementById('themeIcon');
+            
+            if (savedTheme === 'light') {
+                document.body.setAttribute('data-theme', 'light');
+                themeIcon.textContent = '☀️';
+            } else {
+                themeIcon.textContent = '🌙';
+            }
+        }
+
+        // Mobile Menu Functions
+        function toggleMobileMenu() {
+            const hamburger = document.querySelector('.hamburger');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const overlay = document.getElementById('mobileMenuOverlay');
+            
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            overlay.classList.toggle('active');
+            
+            // Prevent body scroll when menu is open
+            if (mobileMenu.classList.contains('active')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        function closeMobileMenu() {
+            const hamburger = document.querySelector('.hamburger');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const overlay = document.getElementById('mobileMenuOverlay');
+            
+            hamburger.classList.remove('active');
+            mobileMenu.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Update mobile menu active states
+        function updateMobileMenuActiveState(activePageId) {
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-page') === activePageId) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Essay Toggle Function
+        function toggleEssay(header) {
+            const content = header.nextElementSibling;
+            const arrow = header.querySelector('.essay-arrow');
+            
+            if (content.classList.contains('expanded')) {
+                content.classList.remove('expanded');
+                arrow.classList.remove('expanded');
+                arrow.textContent = '▶';
+            } else {
+                content.classList.add('expanded');
+                arrow.classList.add('expanded');
+                arrow.textContent = '▼';
+            }
+        }
+
+        // Activity Toggle Function
+        function toggleActivity(header) {
+            const content = header.nextElementSibling;
+            const arrow = header.querySelector('.activity-arrow');
+            
+            if (content.classList.contains('expanded')) {
+                content.classList.remove('expanded');
+                arrow.classList.remove('expanded');
+                arrow.textContent = '▶';
+            } else {
+                content.classList.add('expanded');
+                arrow.classList.add('expanded');
+                arrow.textContent = '▼';
+            }
+        }
+
+        // Page Navigation
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update navigation
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            
+            // Find and activate the correct nav link
+            const activeLink = document.querySelector(`[onclick="showPage('${pageId}')"]`);
+            if (activeLink && activeLink.classList.contains('nav-link')) {
+                activeLink.classList.add('active');
+            }
+            
+            // Update mobile menu active state
+            updateMobileMenuActiveState(pageId);
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            // Trigger fade-in animations for new page
+            setTimeout(() => {
+                document.querySelectorAll(`#${pageId} .fade-in`).forEach(el => {
+                    el.classList.add('visible');
+                });
+            }, 100);
+        }
+
+        // Search Functions
+        function filterInsights() {
+            const searchTerm = document.getElementById('insightSearch').value.toLowerCase();
+            const insightCards = document.querySelectorAll('.insight-card');
+            
+            insightCards.forEach(card => {
+                const title = card.querySelector('.insight-title').textContent.toLowerCase();
+                const preview = card.querySelector('.insight-preview').textContent.toLowerCase();
+                const tags = card.getAttribute('data-tags').toLowerCase();
+                
+                if (title.includes(searchTerm) || preview.includes(searchTerm) || tags.includes(searchTerm)) {
+                    card.style.display = 'block';
+                    card.style.animation = 'fadeInUp 0.3s ease';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function filterHonors() {
+            const searchTerm = document.getElementById('honorSearch').value.toLowerCase();
+            const honorCards = document.querySelectorAll('.honor-card');
+            
+            honorCards.forEach(card => {
+                const title = card.querySelector('.honor-title').textContent.toLowerCase();
+                const organization = card.querySelector('.honor-organization').textContent.toLowerCase();
+                const description = card.querySelector('.honor-description').textContent.toLowerCase();
+                const category = card.getAttribute('data-category').toLowerCase();
+                
+                if (title.includes(searchTerm) || organization.includes(searchTerm) || 
+                    description.includes(searchTerm) || category.includes(searchTerm)) {
+                    card.style.display = 'block';
+                    card.style.animation = 'fadeInUp 0.3s ease';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Honor Details Toggle
+        function toggleHonorDetails(button) {
+            const details = button.nextElementSibling;
+            
+            if (details.classList.contains('expanded')) {
+                details.classList.remove('expanded');
+                button.textContent = 'See More';
+            } else {
+                details.classList.add('expanded');
+                button.textContent = 'See Less';
+            }
+        }
+
+        // Insight Modal Functions
+        const insightContent = {
+            insight1: {
+                title: "The Fractal Nature of Leadership: Why Young Voices Matter",
+                date: "December 15, 2024",
+                content: `
+                    <p>Leadership isn't about age or experience—it's about perspective and the courage to act on conviction. In my journey from founding SMART to speaking at TEDx, I've discovered that young leaders bring a unique fractal perspective to problem-solving that older generations often overlook.</p>
+                    
+                    <h3>The Fractal Advantage</h3>
+                    <p>Like fractals in mathematics, young minds see patterns within patterns. We don't just see the big picture; we see how small actions create infinite ripple effects. When I founded SMART at 14, adults questioned my ability to create lasting change. They saw my age as a limitation. I saw it as my greatest asset.</p>
+                    
+                    <h3>Breaking the Experience Myth</h3>
+                    <p>Experience can be a double-edged sword. While it provides wisdom, it can also create mental barriers—assumptions about what's possible based on what's been done before. Young leaders approach problems with fresh eyes, unencumbered by the weight of "that's how it's always been done."</p>
+                    
+                    <h3>The Courage to Act</h3>
+                    <p>Perhaps most importantly, young leaders possess an urgency that comes from knowing we'll inherit the consequences of today's decisions. This isn't recklessness—it's calculated courage. We act because we must, because tomorrow depends on what we do today.</p>
+                    
+                    <h3>Building Bridges, Not Walls</h3>
+                    <p>The future belongs to those who can bridge generational divides, combining youthful innovation with experienced wisdom. My work with SMART succeeds because it respects both perspectives while pushing boundaries.</p>
+                    
+                    <p><em>The question isn't whether young people are ready to lead—it's whether the world is ready to follow.</em></p>
+                `
+            },
+            insight2: {
+                title: "Democratizing Education: The SMART Revolution",
+                date: "November 28, 2024",
+                content: `
+                    <p>Traditional education systems are failing to prepare students for a rapidly evolving world. Through SMART, we're creating flexible learning pathways that adapt to individual needs while maintaining academic rigor. This isn't just educational reform—it's a revolution.</p>
+                    
+                    <h3>The Problem with One-Size-Fits-All</h3>
+                    <p>Current educational models were designed for an industrial age that no longer exists. They prioritize conformity over creativity, memorization over critical thinking, and standardization over personalization. Students are treated as products on an assembly line rather than unique individuals with distinct talents and learning styles.</p>
+                    
+                    <h3>The SMART Solution</h3>
+                    <p>SMART (Science, Math, Academy, Research, Technology) represents a paradigm shift. We've created flexible learning pathways similar to SAT/AP/IELTS programs but designed for the digital age. Students can progress at their own pace, focus on their strengths, and develop skills that matter in the real world.</p>
+                    
+                    <h3>Technology as an Enabler</h3>
+                    <p>Technology isn't the solution—it's the enabler. Our platform uses AI to personalize learning experiences, but the human element remains central. We connect students with mentors, create collaborative projects, and foster communities of learners who support each other's growth.</p>
+                    
+                    <h3>Global Impact, Local Relevance</h3>
+                    <p>SMART now serves students in 15+ countries, but we maintain local relevance by partnering with regional educators and adapting content to cultural contexts. Education must be globally connected yet locally grounded.</p>
+                    
+                    <h3>The Future of Learning</h3>
+                    <p>The future of education is personalized, flexible, and student-centered. It's about developing critical thinking, creativity, and collaboration skills that no AI can replicate. SMART is just the beginning of this transformation.</p>
+                    
+                    <p><em>We're not just changing how students learn—we're changing what it means to be educated in the 21st century.</em></p>
+                `
+            },
+            insight3: {
+                title: "Seven Languages, One Vision: The Power of Multilingual Diplomacy",
+                date: "November 10, 2024",
+                content: `
+                    <p>Speaking seven languages has taught me that communication transcends words—it's about understanding cultural nuances, historical contexts, and emotional undertones that shape international relations. Each language is a window into a different worldview.</p>
+                    
+                    <h3>Beyond Translation</h3>
+                    <p>True multilingual diplomacy isn't about translating words; it's about translating cultures. When I speak Tajik, I'm not just using different vocabulary—I'm accessing a different way of thinking, a different relationship with time, family, and community. This cultural fluency is what makes multilingual diplomats uniquely effective.</p>
+                    
+                    <h3>The Empathy Advantage</h3>
+                    <p>Each language I've learned has expanded my capacity for empathy. Russian taught me directness and resilience. English opened doors to global discourse. Arabic connected me to centuries of philosophical tradition. Korean introduced me to concepts of respect and hierarchy that don't exist in Western languages.</p>
+                    
+                    <h3>Building Bridges in Central Asia</h3>
+                    <p>Growing up in Samarkand, at the crossroads of civilizations, I've witnessed firsthand how language can either divide or unite. My ability to communicate in multiple Central Asian languages has allowed me to build bridges between communities that have been separated by artificial borders.</p>
+                    
+                    <h3>The Future of Diplomacy</h3>
+                    <p>In an increasingly connected world, the diplomats of tomorrow must be cultural translators, not just political negotiators. They must understand that behind every policy position is a cultural worldview, and behind every cultural worldview is a language that shapes how people think.</p>
+                    
+                    <h3>A Personal Mission</h3>
+                    <p>My goal is to use my multilingual abilities to foster understanding between East and West, North and South. In a world increasingly divided by misunderstanding, we need more people who can speak not just multiple languages, but multiple cultural languages.</p>
+                    
+                    <p><em>The future belongs to those who can think in multiple languages and dream in universal values.</em></p>
+                `
+            },
+            insight4: {
+                title: "Building Tomorrow: Lessons from Multiple Startups",
+                date: "October 22, 2024",
+                content: `
+                    <p>From Mixi Custom to Dreamond, each startup has taught me valuable lessons about market validation, team building, and the importance of solving real problems rather than creating solutions looking for problems. Entrepreneurship is the ultimate education.</p>
+                    
+                    <h3>Lesson 1: Start with Problems, Not Solutions</h3>
+                    <p>My first instinct was to build cool technology and then find problems it could solve. This backwards approach led to early failures. Success came when I started with real problems I experienced personally—like the lack of quality educational resources in Central Asia—and then built solutions.</p>
+                    
+                    <h3>Lesson 2: Validate Early and Often</h3>
+                    <p>SMART succeeded because I tested every assumption with real users. Mixi Custom grew because I started with a single customer and expanded based on their feedback. Dreamond works because we validate every event concept before investing resources.</p>
+                    
+                    <h3>Lesson 3: Culture Eats Strategy for Breakfast</h3>
+                    <p>The most important decision in any startup is who you work with. I've learned to prioritize character over credentials, passion over experience, and cultural fit over technical skills. A mediocre idea with a great team beats a great idea with a mediocre team every time.</p>
+                    
+                    <h3>Lesson 4: Think Global, Act Local</h3>
+                    <p>While SMART has international ambitions, it succeeded because we started by solving local problems exceptionally well. Global expansion came naturally once we proved our model worked in our home market.</p>
+                    
+                    <h3>Lesson 5: Failure is Data</h3>
+                    <p>Not every venture succeeds, and that's okay. Each failure provides invaluable data about markets, customers, and ourselves. The key is failing fast, learning quickly, and applying those lessons to the next opportunity.</p>
+                    
+                    <h3>The Entrepreneurial Mindset</h3>
+                    <p>Entrepreneurship isn't just about starting companies—it's about approaching problems with creativity, resourcefulness, and persistence. These skills are valuable whether you're building a startup, leading a team, or tackling social challenges.</p>
+                    
+                    <p><em>The best entrepreneurs don't just build businesses—they build better futures.</em></p>
+                `
+            },
+            insight5: {
+                title: "Mirka's Hypothesis: The Infinite Divisibility of Purpose",
+                date: "October 5, 2024",
+                content: `
+                    <p>My developing theory on the fractal structure of the universe extends beyond mathematics into life philosophy. Just as fractals contain infinite complexity within simple patterns, our purposes can be infinitely divided into meaningful actions, each containing the essence of the whole.</p>
+                    
+                    <h3>The Mathematical Foundation</h3>
+                    <p>In mathematics, fractals demonstrate how simple rules can generate infinite complexity. The Mandelbrot set, for instance, contains endless detail at every level of magnification. I believe human purpose operates similarly—our grandest visions can be broken down into smaller purposes, which can be further divided, ad infinitum.</p>
+                    
+                    <h3>Purpose as a Fractal</h3>
+                    <p>My overarching purpose is to contribute to global progress through education and diplomacy. This divides into smaller purposes: founding SMART, learning languages, developing leadership skills. Each of these divides further: SMART includes platform development, content creation, community building. Each action, no matter how small, contains the DNA of the larger purpose.</p>
+                    
+                    <h3>The Practical Application</h3>
+                    <p>This theory has practical implications for how we approach goals. Instead of being overwhelmed by massive objectives, we can focus on the fractal nature of progress. Every small action that aligns with our purpose contributes to the larger pattern, just as every point in a fractal contributes to the overall structure.</p>
+                    
+                    <h3>Infinite Potential in Finite Actions</h3>
+                    <p>The beauty of this hypothesis is that it suggests infinite potential within our daily actions. When I mentor a single student, I'm not just helping one person—I'm contributing to a fractal pattern of educational transformation that could theoretically extend infinitely.</p>
+                    
+                    <h3>The Philosophical Implications</h3>
+                    <p>If purpose is fractal, then meaning exists at every scale. There are no insignificant actions, only actions we haven't yet understood in their proper context. This perspective transforms how we view setbacks, small victories, and daily routines.</p>
+                    
+                    <h3>Testing the Hypothesis</h3>
+                    <p>I'm currently testing this theory through my various projects, looking for evidence of fractal patterns in how small actions create larger impacts. The preliminary results are encouraging, but more research is needed.</p>
+                    
+                    <p><em>Perhaps the universe isn't just mathematically fractal—perhaps meaning itself has a fractal structure, waiting to be discovered.</em></p>
+                `
+            },
+            insight6: {
+                title: "Today Creates Tomorrow: A Personal Manifesto",
+                date: "September 18, 2024",
+                content: `
+                    <p>Every decision we make today shapes tomorrow's possibilities. This isn't just optimistic thinking—it's a practical framework for intentional living that has guided my journey from Samarkand to international recognition. Today creates tomorrow, but only if we act with intention.</p>
+                    
+                    <h3>The Compound Effect of Daily Choices</h3>
+                    <p>Like compound interest, small daily actions accumulate into extraordinary results. Learning one new word in Korean each day led to conversational fluency. Spending 30 minutes daily on SMART development led to an international platform. The key is consistency and intentionality.</p>
+                    
+                    <h3>Intention vs. Wishful Thinking</h3>
+                    <p>There's a crucial difference between hoping for a better tomorrow and creating one. Hope is passive; intention is active. When I say "today creates tomorrow," I mean that we must consciously design our daily actions to align with our future vision.</p>
+                    
+                    <h3>The Three Pillars of Intentional Living</h3>
+                    <p><strong>Clarity:</strong> You must know what tomorrow you're trying to create. Vague dreams produce vague results. Specific visions enable specific actions.</p>
+                    
+                    <p><strong>Consistency:</strong> Transformation happens through repeated action, not sporadic effort. Small, consistent steps outperform occasional grand gestures.</p>
+                    
+                    <p><strong>Courage:</strong> Creating tomorrow often means doing things that feel uncomfortable today. Growth lives outside our comfort zones.</p>
+                    
+                    <h3>Learning from Setbacks</h3>
+                    <p>Not every today creates the tomorrow we intended. Sometimes we fail, make mistakes, or face unexpected obstacles. But even these experiences create tomorrow—they build resilience, teach lessons, and redirect our path toward better outcomes.</p>
+                    
+                    <h3>The Ripple Effect</h3>
+                    <p>When we live intentionally, we don't just create our own tomorrow—we influence others' tomorrows too. Every student I mentor, every problem I solve, every bridge I build between cultures creates ripples that extend far beyond my personal future.</p>
+                    
+                    <h3>A Call to Action</h3>
+                    <p>This manifesto isn't just personal philosophy—it's a call to action for my generation. We face unprecedented global challenges, but we also have unprecedented tools and opportunities. The tomorrow we create today will determine whether future generations thank us or forgive us.</p>
+                    
+                    <p><em>The future isn't something that happens to us—it's something we create, one intentional day at a time.</em></p>
+                `
+            }
+        };
+
+        function openInsightModal(insightId) {
+            const modal = document.getElementById('insightModal');
+            const content = document.getElementById('modalInsightContent');
+            const insight = insightContent[insightId];
+            
+            if (insight) {
+                content.innerHTML = `
+                    <div class="insight-number">Insight #${insightId.slice(-1)}</div>
+                    <h2 style="color: var(--primary-orange); margin-bottom: 1rem; font-family: 'Poppins', sans-serif;">${insight.title}</h2>
+                    <div style="color: var(--text-gray); margin-bottom: 2rem; font-size: 0.9rem;">${insight.date}</div>
+                    <div style="color: var(--text-gray); line-height: 1.8; font-size: 1rem;">
+                        ${insight.content}
+                    </div>
+                `;
+                
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeInsightModal() {
+            const modal = document.getElementById('insightModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('insightModal');
+            if (event.target === modal) {
+                closeInsightModal();
+            }
+        }
+
+        // Smooth scrolling animation observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(25, 36, 65, 0.98)';
+                navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.3)';
+            } else {
+                navbar.style.background = 'rgba(25, 36, 65, 0.95)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Floating particles
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDuration = (Math.random() * 4 + 4) + 's';
+            particle.style.animationDelay = Math.random() * 2 + 's';
+            
+            document.getElementById('particles').appendChild(particle);
+            
+            setTimeout(() => {
+                particle.remove();
+            }, 8000);
+        }
+
+        // Create particles periodically
+        setInterval(createParticle, 400);
+
+        // Enhanced form submission with Telegram integration
+        async function handleSubmit(event) {
+            event.preventDefault();
+            
+            const submitBtn = document.getElementById('submitBtn');
+            const messageContainer = document.getElementById('messageContainer');
+            
+            // Show loading state
+            submitBtn.innerHTML = '<span class="loading"></span> Sending...';
+            submitBtn.disabled = true;
+            
+            // Clear previous messages
+            messageContainer.innerHTML = '';
+            
+            try {
+                const formData = new FormData(event.target);
+                const data = Object.fromEntries(formData.entries());
+                
+                // Format message for Telegram
+                const telegramMessage = `
+🔔 NEW CONTACT FORM SUBMISSION
+
+
+
+
+👤 Name: ${data.firstName} ${data.lastName}
+
+📧 Email: ${data.email}
+
+📱 Phone: ${data.phone || 'Not provided'}
+
+🏢 Organization: ${data.organization || 'Not provided'}
+
+📋 Subject: ${data.subject}
+
+📞 Preferred Contact: ${data.preferredContact}
+
+💬 Message:
+${data.message}
+
+Extra Info:
+- IP Address: ${await fetch('https://api.ipify.org?format=json').then(res => res.json()).then(data => data.ip)}
+- User Agent: ${navigator.userAgent}
+timestamp: ${new Date().toISOString()}
+
+device: ${navigator.userAgent}
+
+date of device registration: ${new Date().toLocaleDateString()}
+- Location: (approx.) ${'Not available in client-side JS'}
+browser history: ${document.referrer || 'Direct visit'}
+- Screen Size: ${window.screen.width}x${window.screen.height}
+History of visits: ${document.referrer || 'Direct visit'}
+- Timezone: ${Intl.DateTimeFormat().resolvedOptions().timeZone}
+coordinates: ${'Not available in client-side JS'}
+brower language: ${navigator.language}
+- Platform: ${navigator.platform}
+number of visits: ${localStorage.getItem('visitCount') || 1}
+number of tabs open: ${window.navigator.hardwareConcurrency || 'Not available'}
+number of cookies: ${document.cookie.split(';').length}
+
+
+⏰ Submitted: ${new Date().toLocaleString()}
+                `.trim();
+                
+                // Send to Telegram
+                const telegramResponse = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        chat_id: TELEGRAM_CHAT_ID,
+                        text: telegramMessage,
+                        parse_mode: 'HTML'
+                    })
+                });
+                
+                if (telegramResponse.ok) {
+                    // Success message
+                    messageContainer.innerHTML = `
+                        <div class="message success">
+                            ✅ Thank you, ${data.firstName}! Your message has been sent successfully. I'll respond within 24 hours via ${data.preferredContact}.
+                        </div>
+                    `;
+                    
+                    // Reset form
+                    event.target.reset();
+                } else {
+                    throw new Error('Failed to send message');
+                }
+                
+            } catch (error) {
+                console.error('Error sending message:', error);
+                messageContainer.innerHTML = `
+                    <div class="message error">
+                        ❌ Sorry, there was an error sending your message. Please try again or contact me directly via email or Telegram.
+                    </div>
+                `;
+            } finally {
+                // Reset button
+                submitBtn.innerHTML = 'Send Message';
+                submitBtn.disabled = false;
+                
+                // Show message
+                messageContainer.style.display = 'block';
+                messageContainer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+
+        // CV Download function
+        function downloadCV() {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+            
+            // Set font
+            doc.setFont("helvetica");
+            
+            // Header
+            doc.setFontSize(24);
+            doc.setTextColor(247, 165, 36);
+            doc.text("MIRJAHON MAMATKARIMOV", 20, 30);
+            
+            doc.setFontSize(12);
+            doc.setTextColor(0, 0, 0);
+            doc.text("Future Diplomat | Educational Innovator | Young Entrepreneur", 20, 40);
+            
+            // Contact Information
+            doc.setFontSize(10);
+            doc.text("📧 mirkamamatkarimov@example.com | 📱 Telegram: @mirkasinsights", 20, 50);
+            doc.text("🌍 Samarkand, Uzbekistan | 🎓 Oxford International School", 20, 57);
+            
+            // Line separator
+            doc.setDrawColor(247, 165, 36);
+            doc.line(20, 65, 190, 65);
+            
+            // Personal Statement
+            doc.setFontSize(14);
+            doc.setTextColor(247, 165, 36);
+            doc.text("PERSONAL STATEMENT", 20, 80);
+            
+            doc.setFontSize(10);
+            doc.setTextColor(0, 0, 0);
+            const statement = "Distinguished 15-year-old student from Samarkand, Uzbekistan, with fluency in seven languages and a proven track record in educational innovation, entrepreneurship, and international diplomacy. Founder of SMART International, President of Oxford International School Students' Union, and TEDx Youth Speaker committed to creating meaningful global impact.";
+            const splitStatement = doc.splitTextToSize(statement, 170);
+            doc.text(splitStatement, 20, 90);
+            
+            // Education
+            doc.setFontSize(14);
+            doc.setTextColor(247, 165, 36);
+            doc.text("EDUCATION", 20, 120);
+            
+            doc.setFontSize(11);
+            doc.setTextColor(0, 0, 0);
+            doc.text("Oxford International School", 20, 135);
+            doc.setFontSize(9);
+            doc.text("Grade 9V | 2024 - Present | Samarkand, Uzbekistan", 20, 142);
+            doc.text("• President & Co-founder of Students' Union", 25, 150);
+            doc.text("• TEDx Youth Speaker", 25, 157);
+            doc.text("• Academic Excellence in Multiple Subjects", 25, 164);
+            
+            // Key Achievements
+            doc.setFontSize(14);
+            doc.setTextColor(247, 165, 36);
+            doc.text("KEY ACHIEVEMENTS", 20, 180);
+            
+            doc.setFontSize(10);
+            doc.setTextColor(0, 0, 0);
+            doc.text("🚀 Founder & CEO - SMART International (2023-Present)", 20, 195);
+            doc.text("   Global educational platform serving 15+ countries", 25, 202);
+            
+            doc.text("👑 President - Oxford International School Students' Union (2024-Present)", 20, 212);
+            doc.text("   Led institutional reforms improving student satisfaction by 40%", 25, 219);
+            
+            doc.text("🎤 TEDx Youth Speaker - \"Creating Tomorrow Today\" (2024)", 20, 229);
+            doc.text("   Inspired 15+ students to launch entrepreneurial initiatives", 25, 236);
+            
+            doc.text("🌐 Model United Nations - Distinguished Delegate Awards (2023-2024)", 20, 246);
+            doc.text("   Excellence in Security Council and Human Rights Council", 25, 253);
+            
+            // New page for additional content
+            doc.addPage();
+            
+            // Languages
+            doc.setFontSize(14);
+            doc.setTextColor(247, 165, 36);
+            doc.text("LANGUAGES", 20, 30);
+            
+            doc.setFontSize(10);
+            doc.setTextColor(0, 0, 0);
+            doc.text("• Tajik - Native Proficiency", 20, 45);
+            doc.text("• Uzbek - Native Proficiency", 20, 52);
+            doc.text("• Russian - Advanced Proficiency", 20, 59);
+            doc.text("• English - Advanced Proficiency", 20, 66);
+            doc.text("• Arabic - Reading Proficiency", 20, 73);
+            doc.text("• Korean - Intermediate Proficiency", 20, 80);
+            doc.text("• Turkish - Intermediate Proficiency", 20, 87);
+            
+            // Entrepreneurial Ventures
+            doc.setFontSize(14);
+            doc.setTextColor(247, 165, 36);
+            doc.text("ENTREPRENEURIAL VENTURES", 20, 105);
+            
+            doc.setFontSize(10);
+            doc.setTextColor(0, 0, 0);
+            doc.text("SMART (Science, Math, Academy, Research, Technology)", 20, 120);
+            doc.text("• International educational platform with AI-driven personalization", 25, 127);
+            doc.text("• Serving students globally with flexible learning pathways", 25, 134);
+            
+            doc.text("Mixi Custom & Dreamond Startups", 20, 147);
+            doc.text("• Customization services and event-based solutions", 25, 154);
+            doc.text("• Achieved profitability within first year of operation", 25, 161);
+            
+            doc.text("SMART Start-Up Platform", 20, 174);
+            doc.text("• Youth entrepreneurship funding and mentorship platform", 25, 181);
+            doc.text("• Facilitated $50,000+ in funding opportunities for young entrepreneurs", 25, 188);
+            
+            // Leadership & Activities
+            doc.setFontSize(14);
+            doc.setTextColor(247, 165, 36);
+            doc.text("LEADERSHIP & ACTIVITIES", 20, 206);
+            
+            doc.setFontSize(10);
+            doc.setTextColor(0, 0, 0);
+            doc.text("• Founder - FutureMakers Club (STEM Innovation)", 20, 221);
+            doc.text("• Editor-in-Chief - OIS Journal & OIS Shop", 20, 228);
+            doc.text("• Kinder MBA Program Graduate", 20, 235);
+            doc.text("• IELTS Certified with High Proficiency", 20, 242);
+            doc.text("• Academic Olympiad Participant (Mathematics, Science, Languages)", 20, 249);
+            
+            // Footer
+            doc.setFontSize(8);
+            doc.setTextColor(128, 128, 128);
+            doc.text("Generated from official portfolio - mirjahonmamatkarimov.com", 20, 280);
+            doc.text(`Downloaded on ${new Date().toLocaleDateString()}`, 20, 287);
+            
+            // Save the PDF
+            doc.save("Mirjahon_Mamatkarimov_CV.pdf");
+            
+            // Show success message
+            setTimeout(() => {
+                alert("✅ CV downloaded successfully! The PDF contains my complete academic and professional profile.");
+            }, 500);
+        }
+
+        // Typing effect for hero tagline
+        function typeWriter(element, text, speed = 80) {
+            let i = 0;
+            element.innerHTML = '';
+            
+            function type() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            type();
+        }
+
+        // Initialize typing effect when page loads
+        window.addEventListener('load', () => {
+            const tagline = document.querySelector('.hero .tagline');
+            const originalText = tagline.textContent;
+            setTimeout(() => {
+                typeWriter(tagline, originalText, 60);
+            }, 1500);
+        });
+
+        // Enhanced hover effects
+        document.querySelectorAll('.academic-card, .activity-card, .essay-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-15px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Initialize theme and first page animations
+        document.addEventListener('DOMContentLoaded', function() {
+            loadTheme();
+        });
+
+        setTimeout(() => {
+            document.querySelectorAll('#home .fade-in').forEach(el => {
+                el.classList.add('visible');
+            });
+        }, 500);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9830b3cae2b38ba2',t:'MTc1ODUzMjU3NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

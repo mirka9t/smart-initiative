@@ -1,0 +1,2528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essay Challenge - SMART Education Ecosystem</title>
+    <meta name="description" content="Join SMART Essay Challenge. Develop critical thinking and writing skills through structured competitions and expert feedback from renowned writers and educators.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">SMART</span>
+                    <span class="logo-subtitle">Education Ecosystem</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <div class="nav-links desktop-nav" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="olympiad.html" class="dropdown-item">Olympiad</a>
+                        <a href="academy.html" class="dropdown-item">Academy</a>
+                        <a href="startup.html" class="dropdown-item">Start-Up</a>
+                        <a href="essay.html" class="dropdown-item active">Essay Challenge</a>
+                        <a href="journal.html" class="dropdown-item">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="nav-link">Team</a>
+                <a href="partners.html" class="nav-link">Partners</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i data-lucide="sun"></i>
+                    </button>
+                    <div class="language-switcher">
+                        <button class="lang-toggle" id="langToggle">EN <i data-lucide="globe"></i></button>
+                        <div class="lang-menu" id="langMenu">
+                            <button data-lang="en">English</button>
+                            <button data-lang="uz">O'zbek</button>
+                            <button data-lang="ru">Русский</button>
+                        </div>
+                    </div>
+                    <a href="#participate" class="btn btn-primary">Join Challenge</a>
+                </div>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-content">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <div class="mobile-dropdown">
+                    <button class="mobile-dropdown-toggle">Programs <i data-lucide="chevron-down"></i></button>
+                    <div class="mobile-dropdown-menu">
+                        <a href="olympiad.html" class="mobile-nav-link">Olympiad</a>
+                        <a href="academy.html" class="mobile-nav-link">Academy</a>
+                        <a href="startup.html" class="mobile-nav-link">Start-Up</a>
+                        <a href="essay.html" class="mobile-nav-link active">Essay Challenge</a>
+                        <a href="journal.html" class="mobile-nav-link">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="mobile-nav-link">Team</a>
+                <a href="partners.html" class="mobile-nav-link">Partners</a>
+                <a href="blog.html" class="mobile-nav-link">Blog</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <div class="mobile-nav-actions">
+                    <button class="theme-toggle mobile" id="mobileThemeToggle">
+                        <i data-lucide="sun"></i> Toggle Theme
+                    </button>
+                    <div class="mobile-lang-switcher">
+                        <span>Language:</span>
+                        <button data-lang="en" class="active">EN</button>
+                        <button data-lang="uz">UZ</button>
+                        <button data-lang="ru">RU</button>
+                    </div>
+                    <a href="#participate" class="btn btn-primary mobile">Join Challenge</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="water-fill" id="waterFill"></div>
+    </div>
+
+    <!-- Quick Navigation -->
+    <div class="quick-nav" id="quickNav">
+        <button class="quick-nav-btn" data-target="hero">
+            <i data-lucide="home"></i>
+            <span>Home</span>
+        </button>
+        <button class="quick-nav-btn" data-target="challenges">
+            <i data-lucide="trophy"></i>
+            <span>Challenges</span>
+        </button>
+        <button class="quick-nav-btn" data-target="winners">
+            <i data-lucide="award"></i>
+            <span>Winners</span>
+        </button>
+        <button class="quick-nav-btn" data-target="resources">
+            <i data-lucide="book"></i>
+            <span>Resources</span>
+        </button>
+        <button class="quick-nav-btn" data-target="participate">
+            <i data-lucide="pen-tool"></i>
+            <span>Participate</span>
+        </button>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-layout">
+        <!-- Hero Section -->
+        <section class="essay-hero" id="hero" data-section>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i data-lucide="pen-tool"></i>
+                        <span>Essay Challenge</span>
+                    </div>
+                    <h1>Master the Art of Writing</h1>
+                    <p class="hero-description">Join our prestigious essay competition where critical thinking meets eloquent expression. Compete with the brightest minds, receive expert feedback, and develop the writing skills that will set you apart in academics and beyond.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="1000">0</div>
+                            <div class="stat-label">Essays Submitted</div>
+                            <div class="stat-sublabel">This Year</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Winners</div>
+                            <div class="stat-sublabel">Annual Awards</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="25">0</div>
+                            <div class="stat-label">Countries</div>
+                            <div class="stat-sublabel">Participants</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#participate" class="btn btn-primary btn-large">
+                            <i data-lucide="edit"></i>
+                            Submit Your Essay
+                        </a>
+                        <a href="#challenges" class="btn btn-secondary btn-large">
+                            <i data-lucide="eye"></i>
+                            View Challenges
+                        </a>
+                    </div>
+
+                    <div class="next-deadline">
+                        <div class="deadline-info">
+                            <i data-lucide="calendar"></i>
+                            <div>
+                                <span class="deadline-label">Next Deadline</span>
+                                <span class="deadline-date">March 15, 2025</span>
+                            </div>
+                        </div>
+                        <div class="countdown" id="countdown">
+                            <div class="countdown-item">
+                                <span class="number" id="days">75</span>
+                                <span class="label">Days</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="number" id="hours">12</span>
+                                <span class="label">Hours</span>
+                            </div>
+                            <div class="countdown-item">
+                                <span class="number" id="minutes">34</span>
+                                <span class="label">Minutes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="writing-workspace">
+                        <div class="workspace-header">
+                            <div class="editor-tabs">
+                                <div class="tab active">Essay Draft</div>
+                                <div class="tab">Research Notes</div>
+                                <div class="tab">Outline</div>
+                            </div>
+                            <div class="word-count">1,247 words</div>
+                        </div>
+                        <div class="editor-content">
+                            <div class="editor-line">
+                                <span class="line-number">1</span>
+                                <span class="text">The Impact of Technology on Modern Education</span>
+                            </div>
+                            <div class="editor-line">
+                                <span class="line-number">2</span>
+                                <span class="text"></span>
+                            </div>
+                            <div class="editor-line">
+                                <span class="line-number">3</span>
+                                <span class="text">In the digital age, educational paradigms have...</span>
+                            </div>
+                            <div class="editor-line">
+                                <span class="line-number">4</span>
+                                <span class="text">undergone unprecedented transformation. The</span>
+                            </div>
+                            <div class="editor-line">
+                                <span class="line-number">5</span>
+                                <span class="text">integration of artificial intelligence and...</span>
+                            </div>
+                            <div class="cursor"></div>
+                        </div>
+                        <div class="writing-tools">
+                            <button class="tool-btn"><i data-lucide="bold"></i></button>
+                            <button class="tool-btn"><i data-lucide="italic"></i></button>
+                            <button class="tool-btn"><i data-lucide="underline"></i></button>
+                            <button class="tool-btn"><i data-lucide="link"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Challenges -->
+        <section class="challenges-section" id="challenges" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="trophy"></i>
+                        <span>Current Challenges</span>
+                    </div>
+                    <h2>Open Essay Competitions</h2>
+                    <p>Choose from our diverse range of essay challenges, each designed to develop different aspects of critical thinking and writing excellence.</p>
+                </div>
+
+                <div class="challenges-grid">
+                    <div class="challenge-card featured">
+                        <div class="challenge-header">
+                            <div class="challenge-category">Featured Challenge</div>
+                            <div class="challenge-prize">$5,000 Prize</div>
+                        </div>
+                        <div class="challenge-content">
+                            <h3>The Future of Artificial Intelligence in Education</h3>
+                            <p>Explore how AI will reshape learning, teaching methodologies, and educational accessibility in the next decade. Consider both opportunities and challenges.</p>
+                            <div class="challenge-details">
+                                <div class="detail-item">
+                                    <i data-lucide="calendar"></i>
+                                    <span>Deadline: March 15, 2025</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="file-text"></i>
+                                    <span>Word Limit: 1,500-2,000 words</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="users"></i>
+                                    <span>Age Group: 16-25 years</span>
+                                </div>
+                            </div>
+                            <div class="challenge-prizes">
+                                <div class="prize">
+                                    <span class="position">1st</span>
+                                    <span class="amount">$5,000</span>
+                                </div>
+                                <div class="prize">
+                                    <span class="position">2nd</span>
+                                    <span class="amount">$3,000</span>
+                                </div>
+                                <div class="prize">
+                                    <span class="position">3rd</span>
+                                    <span class="amount">$1,500</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="challenge-actions">
+                            <button class="btn btn-primary" onclick="scrollToSection('participate')">
+                                <i data-lucide="edit"></i>
+                                Submit Essay
+                            </button>
+                            <button class="btn btn-secondary collapsible-btn" data-target="guidelines-1">
+                                <i data-lucide="info"></i>
+                                View Guidelines
+                            </button>
+                        </div>
+                        <div class="collapsible-content" id="guidelines-1">
+                            <div class="guidelines">
+                                <h4>Submission Guidelines</h4>
+                                <ul>
+                                    <li>Original work only - plagiarism will result in disqualification</li>
+                                    <li>Essays must be submitted in PDF format</li>
+                                    <li>Include a bibliography with at least 5 credible sources</li>
+                                    <li>Use APA citation style throughout</li>
+                                    <li>Include your name, age, and institution on the cover page</li>
+                                    <li>Essays will be judged on originality, critical thinking, clarity, and argument structure</li>
+                                </ul>
+                                <h4>Evaluation Criteria</h4>
+                                <ul>
+                                    <li><strong>Content & Ideas (40%):</strong> Originality, depth of analysis, relevance</li>
+                                    <li><strong>Structure & Organization (25%):</strong> Logical flow, clear thesis, coherent arguments</li>
+                                    <li><strong>Writing Quality (20%):</strong> Grammar, style, clarity of expression</li>
+                                    <li><strong>Research & Citations (15%):</strong> Use of credible sources, proper citations</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="challenge-card">
+                        <div class="challenge-header">
+                            <div class="challenge-category">Social Impact</div>
+                            <div class="challenge-prize">$3,000 Prize</div>
+                        </div>
+                        <div class="challenge-content">
+                            <h3>Climate Change: Youth Leadership in Environmental Action</h3>
+                            <p>Discuss the role of young people in addressing climate change and propose innovative solutions for environmental sustainability.</p>
+                            <div class="challenge-details">
+                                <div class="detail-item">
+                                    <i data-lucide="calendar"></i>
+                                    <span>Deadline: April 20, 2025</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="file-text"></i>
+                                    <span>Word Limit: 1,200-1,800 words</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="users"></i>
+                                    <span>Age Group: 14-22 years</span>
+                                </div>
+                            </div>
+                            <div class="challenge-prizes">
+                                <div class="prize">
+                                    <span class="position">1st</span>
+                                    <span class="amount">$3,000</span>
+                                </div>
+                                <div class="prize">
+                                    <span class="position">2nd</span>
+                                    <span class="amount">$2,000</span>
+                                </div>
+                                <div class="prize">
+                                    <span class="position">3rd</span>
+                                    <span class="amount">$1,000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="challenge-actions">
+                            <button class="btn btn-primary" onclick="scrollToSection('participate')">
+                                <i data-lucide="edit"></i>
+                                Submit Essay
+                            </button>
+                            <button class="btn btn-secondary collapsible-btn" data-target="guidelines-2">
+                                <i data-lucide="info"></i>
+                                View Guidelines
+                            </button>
+                        </div>
+                        <div class="collapsible-content" id="guidelines-2">
+                            <div class="guidelines">
+                                <h4>Special Requirements</h4>
+                                <ul>
+                                    <li>Include at least one case study of successful youth environmental action</li>
+                                    <li>Propose at least two innovative solutions with implementation plans</li>
+                                    <li>Consider local and global perspectives on environmental challenges</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="challenge-card">
+                        <div class="challenge-header">
+                            <div class="challenge-category">Philosophy</div>
+                            <div class="challenge-prize">$2,500 Prize</div>
+                        </div>
+                        <div class="challenge-content">
+                            <h3>Ethics in the Age of Artificial Intelligence</h3>
+                            <p>Examine the ethical implications of AI development and propose frameworks for responsible AI implementation in society.</p>
+                            <div class="challenge-details">
+                                <div class="detail-item">
+                                    <i data-lucide="calendar"></i>
+                                    <span>Deadline: May 10, 2025</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="file-text"></i>
+                                    <span>Word Limit: 1,800-2,500 words</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="users"></i>
+                                    <span>Age Group: 18-28 years</span>
+                                </div>
+                            </div>
+                            <div class="challenge-prizes">
+                                <div class="prize">
+                                    <span class="position">1st</span>
+                                    <span class="amount">$2,500</span>
+                                </div>
+                                <div class="prize">
+                                    <span class="position">2nd</span>
+                                    <span class="amount">$1,500</span>
+                                </div>
+                                <div class="prize">
+                                    <span class="position">3rd</span>
+                                    <span class="amount">$800</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="challenge-actions">
+                            <button class="btn btn-primary" onclick="scrollToSection('participate')">
+                                <i data-lucide="edit"></i>
+                                Submit Essay
+                            </button>
+                            <button class="btn btn-secondary collapsible-btn" data-target="guidelines-3">
+                                <i data-lucide="info"></i>
+                                View Guidelines
+                            </button>
+                        </div>
+                        <div class="collapsible-content" id="guidelines-3">
+                            <div class="guidelines">
+                                <h4>Philosophical Requirements</h4>
+                                <ul>
+                                    <li>Engage with classical ethical theories (Utilitarianism, Deontology, Virtue Ethics)</li>
+                                    <li>Address contemporary AI ethics discussions</li>
+                                    <li>Provide clear philosophical argumentation with logical structure</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Past Winners -->
+        <section class="winners-section" id="winners" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="award"></i>
+                        <span>Hall of Fame</span>
+                    </div>
+                    <h2>Previous Winners</h2>
+                    <p>Celebrate the exceptional writers who have excelled in our essay challenges and see their winning essays.</p>
+                </div>
+
+                <div class="winners-showcase">
+                    <div class="winner-card featured">
+                        <div class="winner-medal">
+                            <i data-lucide="crown"></i>
+                        </div>
+                        <div class="winner-content">
+                            <h3>Sarah Chen - Grand Prize Winner 2024</h3>
+                            <p class="winning-essay">"The Digital Divide: Bridging Educational Inequities Through Technology"</p>
+                            <p class="winner-bio">A compelling analysis of how technology can both create and solve educational disparities, proposing innovative solutions for global education equity.</p>
+                            <div class="winner-details">
+                                <div class="detail">
+                                    <i data-lucide="map-pin"></i>
+                                    <span>Stanford University, USA</span>
+                                </div>
+                                <div class="detail">
+                                    <i data-lucide="trophy"></i>
+                                    <span>$10,000 Grand Prize</span>
+                                </div>
+                                <div class="detail">
+                                    <i data-lucide="eye"></i>
+                                    <span>50K+ readers</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-secondary collapsible-btn" data-target="essay-excerpt-1">
+                                <i data-lucide="book-open"></i>
+                                Read Excerpt
+                            </button>
+                            <div class="collapsible-content" id="essay-excerpt-1">
+                                <div class="essay-excerpt">
+                                    <h4>Essay Excerpt</h4>
+                                    <blockquote>
+                                        "In our interconnected world, technology serves as both a bridge and a barrier to educational opportunity. While digital platforms have democratized access to knowledge, they have simultaneously created new forms of exclusion for those without reliable internet access or digital literacy skills. The challenge before us is not simply to distribute technology more widely, but to fundamentally reimagine how we design educational systems that are truly inclusive..."
+                                    </blockquote>
+                                    <p><a href="article.html?id=sarah-chen-2024" class="read-full-link">Read Full Essay</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="winners-grid">
+                        <div class="winner-card">
+                            <div class="winner-rank">2nd</div>
+                            <h4>Alex Rodriguez</h4>
+                            <p class="winning-essay">"Quantum Computing and the Future of Cryptography"</p>
+                            <p class="winner-school">MIT, USA</p>
+                            <button class="btn btn-small collapsible-btn" data-target="essay-excerpt-2">Read Excerpt</button>
+                            <div class="collapsible-content" id="essay-excerpt-2">
+                                <div class="essay-excerpt">
+                                    <blockquote>"The advent of quantum computing represents both the greatest opportunity and the most significant threat to digital security in the 21st century..."</blockquote>
+                                    <p><a href="article.html?id=alex-rodriguez-2024" class="read-full-link">Read Full Essay</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="winner-card">
+                            <div class="winner-rank">3rd</div>
+                            <h4>Priya Patel</h4>
+                            <p class="winning-essay">"Mental Health in Academic Environments"</p>
+                            <p class="winner-school">Oxford University, UK</p>
+                            <button class="btn btn-small collapsible-btn" data-target="essay-excerpt-3">Read Excerpt</button>
+                            <div class="collapsible-content" id="essay-excerpt-3">
+                                <div class="essay-excerpt">
+                                    <blockquote>"The pressure to excel academically has created a mental health crisis among students worldwide. Addressing this requires a fundamental shift in how we define and measure success..."</blockquote>
+                                    <p><a href="article.html?id=priya-patel-2024" class="read-full-link">Read Full Essay</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="winner-card">
+                            <div class="winner-rank">Winner</div>
+                            <h4>Maria Gonzalez</h4>
+                            <p class="winning-essay">"Social Media's Impact on Democratic Discourse"</p>
+                            <p class="winner-school">Harvard University, USA</p>
+                            <button class="btn btn-small collapsible-btn" data-target="essay-excerpt-4">Read Excerpt</button>
+                            <div class="collapsible-content" id="essay-excerpt-4">
+                                <div class="essay-excerpt">
+                                    <blockquote>"Social media platforms have fundamentally altered the landscape of democratic discourse, creating echo chambers that challenge the very foundations of informed debate..."</blockquote>
+                                    <p><a href="article.html?id=maria-gonzalez-2024" class="read-full-link">Read Full Essay</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="winners-archive">
+                    <h3>Winner Archives</h3>
+                    <div class="archive-years">
+                        <button class="year-btn active" data-year="2024">2024</button>
+                        <button class="year-btn" data-year="2023">2023</button>
+                        <button class="year-btn" data-year="2022">2022</button>
+                        <button class="year-btn" data-year="2021">2021</button>
+                    </div>
+                    <div class="archive-content" id="archiveContent">
+                        <p>Explore essays from previous years by selecting a year above.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Writing Resources -->
+        <section class="resources-section" id="resources" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="book"></i>
+                        <span>Writing Resources</span>
+                    </div>
+                    <h2>Master Your Craft</h2>
+                    <p>Access our comprehensive collection of writing guides, tools, and resources to enhance your essay writing skills.</p>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="writing-guides">
+                                    <i data-lucide="book-open"></i>
+                                    Writing Guides
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                        </div>
+                        <div class="collapsible-content category-content" id="writing-guides">
+                            <div class="resource-grid">
+                                <div class="resource-item">
+                                    <div class="resource-icon">
+                                        <i data-lucide="edit"></i>
+                                    </div>
+                                    <h4>Essay Structure Mastery</h4>
+                                    <p>Learn the fundamentals of crafting compelling introductions, developing strong arguments, and creating memorable conclusions.</p>
+                                    <a href="#" class="resource-link">Download Guide</a>
+                                </div>
+                                <div class="resource-item">
+                                    <div class="resource-icon">
+                                        <i data-lucide="search"></i>
+                                    </div>
+                                    <h4>Research Techniques</h4>
+                                    <p>Master the art of finding credible sources, evaluating information, and integrating research into your arguments.</p>
+                                    <a href="#" class="resource-link">Download Guide</a>
+                                </div>
+                                <div class="resource-item">
+                                    <div class="resource-icon">
+                                        <i data-lucide="check-circle"></i>
+                                    </div>
+                                    <h4>Citation & References</h4>
+                                    <p>Complete guide to APA, MLA, and Chicago citation styles with examples and common mistakes to avoid.</p>
+                                    <a href="#" class="resource-link">Download Guide</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="writing-tools">
+                                    <i data-lucide="tool"></i>
+                                    Writing Tools
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                        </div>
+                        <div class="collapsible-content category-content" id="writing-tools">
+                            <div class="resource-grid">
+                                <div class="resource-item">
+                                    <div class="resource-icon">
+                                        <i data-lucide="layout"></i>
+                                    </div>
+                                    <h4>Essay Outline Generator</h4>
+                                    <p>Interactive tool to help you create structured outlines for any essay topic or argument type.</p>
+                                    <a href="#" class="resource-link">Use Tool</a>
+                                </div>
+                                <div class="resource-item">
+                                    <div class="resource-icon">
+                                        <i data-lucide="spell-check"></i>
+                                    </div>
+                                    <h4>Grammar Checker</h4>
+                                    <p>Advanced grammar and style checker specifically designed for academic essay writing.</p>
+                                    <a href="#" class="resource-link">Use Tool</a>
+                                </div>
+                                <div class="resource-item">
+                                    <div class="resource-icon">
+                                        <i data-lucide="bookmark"></i>
+                                    </div>
+                                    <h4>Citation Generator</h4>
+                                    <p>Automatically generate properly formatted citations in APA, MLA, or Chicago style.</p>
+                                    <a href="#" class="resource-link">Use Tool</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <h3>
+                                <button class="collapsible-btn category-toggle" data-target="expert-tips">
+                                    <i data-lucide="lightbulb"></i>
+                                    Expert Tips
+                                    <i data-lucide="chevron-down" class="chevron"></i>
+                                </button>
+                            </h3>
+                        </div>
+                        <div class="collapsible-content category-content" id="expert-tips">
+                            <div class="tips-grid">
+                                <div class="tip-card">
+                                    <div class="tip-author">
+                                        <div class="author-avatar">
+                                            <i data-lucide="user"></i>
+                                        </div>
+                                        <div class="author-info">
+                                            <span class="author-name">Dr. Robert Kim</span>
+                                            <span class="author-title">Essay Challenge Director</span>
+                                        </div>
+                                    </div>
+                                    <h4>"Start with a question, not an answer"</h4>
+                                    <p>"The best essays begin with genuine curiosity. Instead of starting with your conclusion, start with a question that genuinely intrigues you. Let your exploration of that question guide your reader through your thought process."</p>
+                                </div>
+                                <div class="tip-card">
+                                    <div class="tip-author">
+                                        <div class="author-avatar">
+                                            <i data-lucide="user"></i>
+                                        </div>
+                                        <div class="author-info">
+                                            <span class="author-name">Prof. Sarah Martinez</span>
+                                            <span class="author-title">Writing Coach</span>
+                                        </div>
+                                    </div>
+                                    <h4>"Show, don't just tell"</h4>
+                                    <p>"Abstract concepts come alive through concrete examples. Instead of simply stating that 'technology changes education,' show how a specific technology transformed a specific learning experience."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="webinar-section">
+                    <h3>Upcoming Writing Workshops</h3>
+                    <div class="webinar-card">
+                        <div class="webinar-date">
+                            <div class="month">FEB</div>
+                            <div class="day">15</div>
+                        </div>
+                        <div class="webinar-info">
+                            <h4>Advanced Argumentation Techniques</h4>
+                            <p>Learn how to construct compelling arguments that persuade and engage your readers.</p>
+                            <div class="webinar-details">
+                                <span><i data-lucide="clock"></i> 2:00 PM EST</span>
+                                <span><i data-lucide="users"></i> 50 spots available</span>
+                                <span><i data-lucide="video"></i> Online Workshop</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Register</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Participation Form -->
+        <section class="participation-section" id="participate" data-section>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="pen-tool"></i>
+                        <span>Join the Challenge</span>
+                    </div>
+                    <h2>Submit Your Essay</h2>
+                    <p>Ready to showcase your writing skills? Submit your essay and join the competition for prestigious awards and recognition.</p>
+                </div>
+
+                <div class="participation-content">
+                    <div class="participation-info">
+                        <h3>Why Participate?</h3>
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <i data-lucide="trophy"></i>
+                                <div>
+                                    <h5>Cash Prizes</h5>
+                                    <p>Win up to $5,000 in prize money</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="users"></i>
+                                <div>
+                                    <h5>Expert Feedback</h5>
+                                    <p>Receive detailed feedback from professional writers</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="book-open"></i>
+                                <div>
+                                    <h5>Publication</h5>
+                                    <p>Top essays featured in our journal</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="network"></i>
+                                <div>
+                                    <h5>Network</h5>
+                                    <p>Connect with fellow writers and mentors</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="submission-checklist">
+                            <h4>Submission Checklist</h4>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="check1">
+                                <label for="check1">Essay meets word count requirements</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="check2">
+                                <label for="check2">Proper citations and bibliography included</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="check3">
+                                <label for="check3">Original work - no plagiarism</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="check4">
+                                <label for="check4">PDF format with cover page</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="participation-form">
+                        <form class="essay-submission-form" id="essayForm">
+                            <div class="form-header">
+                                <h3>Essay Submission Form</h3>
+                                <p>Complete all fields to submit your essay for evaluation.</p>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="age">Age *</label>
+                                    <input type="number" id="age" name="age" min="14" max="30" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="country">Country *</label>
+                                    <input type="text" id="country" name="country" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="institution">School/University *</label>
+                                <input type="text" id="institution" name="institution" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="challenge">Select Challenge *</label>
+                                <select id="challenge" name="challenge" required>
+                                    <option value="">Choose a challenge</option>
+                                    <option value="ai-education">The Future of AI in Education</option>
+                                    <option value="climate-youth">Climate Change: Youth Leadership</option>
+                                    <option value="ai-ethics">Ethics in the Age of AI</option>
+                                    <option value="other">Other (specify in comments)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="essayTitle">Essay Title *</label>
+                                <input type="text" id="essayTitle" name="essayTitle" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="abstract">Abstract (250 words max) *</label>
+                                <textarea id="abstract" name="abstract" rows="4" maxlength="250" placeholder="Provide a brief summary of your essay's main arguments and conclusions..." required></textarea>
+                                <div class="character-count">
+                                    <span id="abstractCount">0</span>/250 characters
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="keywords">Keywords (5-10 keywords separated by commas) *</label>
+                                <input type="text" id="keywords" name="keywords" placeholder="artificial intelligence, education, technology, innovation" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="wordCount">Word Count *</label>
+                                <input type="number" id="wordCount" name="wordCount" min="1000" max="3000" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="essayFile">Upload Essay (PDF only) *</label>
+                                <input type="file" id="essayFile" name="essayFile" accept=".pdf" required>
+                                <div class="file-requirements">
+                                    <p>Requirements: PDF format, maximum 10MB, include cover page with your information</p>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="previousSubmissions">Previous Essay Competition Experience</label>
+                                <textarea id="previousSubmissions" name="previousSubmissions" rows="3" placeholder="List any previous essay competitions you've participated in and awards received..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="motivation">Why This Topic? *</label>
+                                <textarea id="motivation" name="motivation" rows="4" placeholder="Explain why you chose this topic and what unique perspective you bring to the discussion..." required></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="originality" value="yes" required>
+                                    <span class="checkmark"></span>
+                                    <span>I confirm this is my original work and I have not submitted it elsewhere</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="guidelines" value="yes" required>
+                                    <span class="checkmark"></span>
+                                    <span>I have read and agree to follow all competition guidelines</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="publication" value="yes">
+                                    <span class="checkmark"></span>
+                                    <span>I consent to having my essay published if selected as a winner</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" value="yes">
+                                    <span class="checkmark"></span>
+                                    <span>Send me updates about future essay challenges and writing opportunities</span>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <i data-lucide="send"></i>
+                                Submit Essay
+                            </button>
+
+                            <p class="form-note">
+                                <i data-lucide="info"></i>
+                                Your submission will be reviewed within 2 weeks. You'll receive a confirmation email and evaluation timeline.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">SMART</span>
+                        <span class="logo-subtitle">Education Ecosystem</span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering the next generation through Science, Mathematics, Academy, Research, and Technology.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i data-lucide="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Programs</h4>
+                        <ul>
+                            <li><a href="olympiad.html">Olympiad</a></li>
+                            <li><a href="academy.html">Academy</a></li>
+                            <li><a href="startup.html">Start-Up</a></li>
+                            <li><a href="essay.html">Essay Challenge</a></li>
+                            <li><a href="journal.html">Journal</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="partners.html">Partners</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">News</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Newsletter</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Community</a></li>
+                            <li><a href="#">Alumni</a></li>
+                            <li><a href="#">Mentorship</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 SMART Education Ecosystem. All rights reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Telegram Bot Integration
+        const TELEGRAM_BOT_TOKEN = '7618051696:AAEkGRf5A9fFoL-QTVCWgiqV7Hpf_OD6WVQ';
+        const TELEGRAM_CHAT_ID = '6325688361';
+
+        async function sendToTelegram(message, file = null) {
+            const baseUrl = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}`;
+            
+            try {
+                if (file) {
+                    const formData = new FormData();
+                    formData.append('chat_id', TELEGRAM_CHAT_ID);
+                    formData.append('document', file);
+                    formData.append('caption', message);
+                    formData.append('parse_mode', 'HTML');
+                    
+                    const response = await fetch(`${baseUrl}/sendDocument`, {
+                        method: 'POST',
+                        body: formData
+                    });
+                    return response.ok;
+                } else {
+                    const response = await fetch(`${baseUrl}/sendMessage`, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            chat_id: TELEGRAM_CHAT_ID,
+                            text: message,
+                            parse_mode: 'HTML'
+                        })
+                    });
+                    return response.ok;
+                }
+            } catch (error) {
+                console.error('Error sending to Telegram:', error);
+                return false;
+            }
+        }
+
+        // PDF Generation
+        function generateApplicationPDF(formData) {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+            
+            // Header
+            doc.setFontSize(20);
+            doc.setTextColor(247, 165, 36);
+            doc.text('SMART Essay Challenge Application', 20, 30);
+            
+            // Content
+            doc.setFontSize(12);
+            doc.setTextColor(0, 0, 0);
+            
+            let y = 50;
+            const lineHeight = 8;
+            
+            const fields = [
+                ['Name', `${formData.firstName} ${formData.lastName}`],
+                ['Email', formData.email],
+                ['Age', formData.age],
+                ['Country', formData.country],
+                ['Institution', formData.institution],
+                ['Challenge', formData.challenge],
+                ['Essay Title', formData.essayTitle],
+                ['Word Count', formData.wordCount],
+                ['Keywords', formData.keywords]
+            ];
+            
+            fields.forEach(([label, value]) => {
+                doc.setFont(undefined, 'bold');
+                doc.text(`${label}:`, 20, y);
+                doc.setFont(undefined, 'normal');
+                doc.text(String(value), 60, y);
+                y += lineHeight;
+            });
+            
+            // Abstract
+            y += 10;
+            doc.setFont(undefined, 'bold');
+            doc.text('Abstract:', 20, y);
+            y += lineHeight;
+            doc.setFont(undefined, 'normal');
+            const abstractLines = doc.splitTextToSize(formData.abstract, 170);
+            doc.text(abstractLines, 20, y);
+            y += abstractLines.length * lineHeight;
+            
+            // Motivation
+            y += 10;
+            doc.setFont(undefined, 'bold');
+            doc.text('Motivation:', 20, y);
+            y += lineHeight;
+            doc.setFont(undefined, 'normal');
+            const motivationLines = doc.splitTextToSize(formData.motivation, 170);
+            doc.text(motivationLines, 20, y);
+            
+            // Footer
+            doc.setFontSize(10);
+            doc.setTextColor(128, 128, 128);
+            doc.text('Generated by SMART Education Ecosystem', 20, 280);
+            doc.text(`Application Date: ${new Date().toLocaleString()}`, 20, 290);
+            
+            return doc;
+        }
+
+        // Essay page specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Quick navigation
+            const quickNavBtns = document.querySelectorAll('.quick-nav-btn');
+            quickNavBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const target = btn.dataset.target;
+                    scrollToSection(target);
+                    
+                    // Update active state
+                    quickNavBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                });
+            });
+
+            // Collapsible content
+            const collapsibleBtns = document.querySelectorAll('.collapsible-btn');
+            collapsibleBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetId = btn.dataset.target;
+                    const content = document.getElementById(targetId);
+                    const isOpen = content.classList.contains('open');
+                    
+                    // Close all other collapsibles in the same section
+                    const section = btn.closest('section');
+                    section.querySelectorAll('.collapsible-content').forEach(c => {
+                        c.classList.remove('open');
+                    });
+                    section.querySelectorAll('.collapsible-btn').forEach(b => {
+                        b.classList.remove('active');
+                    });
+                    
+                    if (!isOpen) {
+                        content.classList.add('open');
+                        btn.classList.add('active');
+                        
+                        // Auto-scroll to show content
+                        setTimeout(() => {
+                            content.scrollIntoView({ 
+                                behavior: 'smooth', 
+                                block: 'nearest' 
+                            });
+                        }, 300);
+                    }
+                });
+            });
+
+            // Category toggles for resources
+            const categoryToggles = document.querySelectorAll('.category-toggle');
+            categoryToggles.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetId = btn.dataset.target;
+                    const content = document.getElementById(targetId);
+                    const chevron = btn.querySelector('.chevron');
+                    const isOpen = content.classList.contains('open');
+                    
+                    if (isOpen) {
+                        content.classList.remove('open');
+                        chevron.style.transform = 'rotate(0deg)';
+                    } else {
+                        content.classList.add('open');
+                        chevron.style.transform = 'rotate(180deg)';
+                        
+                        // Auto-scroll to show content
+                        setTimeout(() => {
+                            content.scrollIntoView({ 
+                                behavior: 'smooth', 
+                                block: 'nearest' 
+                            });
+                        }, 300);
+                    }
+                });
+            });
+
+            // Character counter for abstract
+            const abstractTextarea = document.getElementById('abstract');
+            const abstractCounter = document.getElementById('abstractCount');
+            
+            if (abstractTextarea && abstractCounter) {
+                abstractTextarea.addEventListener('input', () => {
+                    const count = abstractTextarea.value.length;
+                    abstractCounter.textContent = count;
+                    
+                    if (count > 250) {
+                        abstractCounter.style.color = 'var(--smart-error)';
+                    } else {
+                        abstractCounter.style.color = 'var(--muted-foreground)';
+                    }
+                });
+            }
+
+            // Archive year buttons
+            const yearBtns = document.querySelectorAll('.year-btn');
+            yearBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const year = btn.dataset.year;
+                    
+                    // Update active state
+                    yearBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    // Load archive content (simulate)
+                    const archiveContent = document.getElementById('archiveContent');
+                    archiveContent.innerHTML = `<p>Loading ${year} winners...</p>`;
+                    
+                    // Simulate loading
+                    setTimeout(() => {
+                        archiveContent.innerHTML = `
+                            <div class="archive-results">
+                                <h4>${year} Winners</h4>
+                                <p>Winner archive for ${year} will be displayed here with essays and achievements.</p>
+                            </div>
+                        `;
+                    }, 500);
+                });
+            });
+
+            // Countdown timer
+            function updateCountdown() {
+                const deadline = new Date('2025-03-15T23:59:59');
+                const now = new Date();
+                const timeLeft = deadline - now;
+                
+                if (timeLeft > 0) {
+                    const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+                    const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+                    
+                    document.getElementById('days').textContent = days;
+                    document.getElementById('hours').textContent = hours;
+                    document.getElementById('minutes').textContent = minutes;
+                }
+            }
+            
+            updateCountdown();
+            setInterval(updateCountdown, 60000); // Update every minute
+
+            // Form submission with PDF generation and Telegram integration
+            const essayForm = document.getElementById('essayForm');
+            essayForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                const formData = new FormData(essayForm);
+                const data = Object.fromEntries(formData);
+                
+                // Show loading state
+                const submitBtn = essayForm.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i data-lucide="loader"></i> Processing...';
+                submitBtn.disabled = true;
+
+                try {
+                    // Generate PDF
+                    const pdf = generateApplicationPDF(data);
+                    const pdfBlob = pdf.output('blob');
+                    const pdfFile = new File([pdfBlob], `essay-application-${data.firstName}-${data.lastName}.pdf`, { type: 'application/pdf' });
+                    
+                    // Create Telegram message
+                    const message = `
+📝 <b>New Essay Challenge Submission</b>
+
+👤 <b>Participant Information:</b>
+Name: ${data.firstName} ${data.lastName}
+Email: ${data.email}
+Age: ${data.age}
+Country: ${data.country}
+Institution: ${data.institution}
+
+📚 <b>Essay Details:</b>
+Challenge: ${data.challenge}
+Title: "${data.essayTitle}"
+Word Count: ${data.wordCount}
+Keywords: ${data.keywords}
+
+📄 <b>Abstract:</b>
+${data.abstract}
+
+🎯 <b>Motivation:</b>
+${data.motivation}
+
+✅ <b>Confirmations:</b>
+Original Work: ${data.originality ? 'Yes' : 'No'}
+Guidelines Accepted: ${data.guidelines ? 'Yes' : 'No'}
+Publication Consent: ${data.publication ? 'Yes' : 'No'}
+Newsletter: ${data.newsletter ? 'Yes' : 'No'}
+
+⏰ Submitted: ${new Date().toLocaleString()}
+                    `;
+
+                    // Send to Telegram with PDF
+                    const success = await sendToTelegram(message, pdfFile);
+                    
+                    if (success) {
+                        alert('Essay submitted successfully! Your application has been received and will be reviewed within 2 weeks. You\'ll receive a confirmation email shortly.');
+                        essayForm.reset();
+                        
+                        // Reset character counter
+                        if (abstractCounter) {
+                            abstractCounter.textContent = '0';
+                            abstractCounter.style.color = 'var(--muted-foreground)';
+                        }
+                    } else {
+                        alert('There was an error submitting your essay. Please try again or contact us directly.');
+                    }
+                    
+                } catch (error) {
+                    console.error('Submission error:', error);
+                    alert('There was an error processing your submission. Please try again.');
+                }
+
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                lucide.createIcons();
+            });
+        });
+
+        // Auto-scroll function
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Scroll spy for quick navigation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[data-section]');
+            const quickNavBtns = document.querySelectorAll('.quick-nav-btn');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop <= 100) {
+                    currentSection = section.id;
+                }
+            });
+            
+            quickNavBtns.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.target === currentSection) {
+                    btn.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+    <style>
+        /* Essay page specific styles */
+        .essay-hero {
+            background: linear-gradient(135deg, #8b5cf6 0%, var(--primary) 50%, #06b6d4 100%);
+            color: var(--primary-foreground);
+            padding: 8rem 0 6rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quick-nav {
+            position: fixed;
+            right: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: var(--z-fixed);
+            display: none;
+        }
+
+        @media (min-width: 1200px) {
+            .quick-nav {
+                display: flex;
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+
+        .quick-nav-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius);
+            color: var(--foreground);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            min-width: 120px;
+            opacity: 0.8;
+        }
+
+        .quick-nav-btn:hover,
+        .quick-nav-btn.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+            opacity: 1;
+            transform: translateX(-5px);
+        }
+
+        .quick-nav-btn span {
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .next-deadline {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 3rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius-lg);
+            backdrop-filter: blur(10px);
+        }
+
+        .deadline-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .deadline-info i {
+            font-size: var(--font-size-2xl);
+        }
+
+        .deadline-label {
+            display: block;
+            font-size: var(--font-size-sm);
+            opacity: 0.9;
+        }
+
+        .deadline-date {
+            display: block;
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-bold);
+        }
+
+        .countdown {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .countdown-item {
+            text-align: center;
+            min-width: 60px;
+        }
+
+        .countdown .number {
+            display: block;
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-bold);
+            line-height: 1;
+        }
+
+        .countdown .label {
+            display: block;
+            font-size: var(--font-size-sm);
+            opacity: 0.9;
+        }
+
+        .writing-workspace {
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--smart-navy);
+            border-radius: var(--border-radius-lg);
+            padding: 1.5rem;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            min-width: 400px;
+        }
+
+        .workspace-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .editor-tabs {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .tab {
+            padding: 0.5rem 1rem;
+            background: var(--muted);
+            border-radius: var(--border-radius-sm);
+            font-size: var(--font-size-sm);
+            cursor: pointer;
+        }
+
+        .tab.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+        }
+
+        .word-count {
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .editor-content {
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius);
+            padding: 1rem;
+            min-height: 200px;
+            font-family: 'Courier New', monospace;
+            font-size: var(--font-size-sm);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .editor-line {
+            display: flex;
+            margin-bottom: 0.25rem;
+        }
+
+        .line-number {
+            width: 30px;
+            color: var(--muted-foreground);
+            font-size: var(--font-size-xs);
+            flex-shrink: 0;
+        }
+
+        .text {
+            color: var(--foreground);
+        }
+
+        .cursor {
+            position: absolute;
+            width: 1px;
+            height: 16px;
+            background: var(--primary);
+            animation: blink 1s infinite;
+            top: 3.75rem;
+            left: 9.5rem;
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        .writing-tools {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .tool-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: var(--muted);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-sm);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .tool-btn:hover {
+            background: var(--primary);
+            color: var(--primary-foreground);
+        }
+
+        .challenges-section {
+            padding: 6rem 0;
+            background: var(--muted);
+        }
+
+        .dark .challenges-section {
+            background: var(--smart-slate);
+        }
+
+        .challenges-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .challenges-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .challenges-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .challenge-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            transition: all var(--transition-normal);
+            position: relative;
+        }
+
+        .challenge-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .challenge-card.featured {
+            border: 2px solid var(--primary);
+            grid-column: 1 / -1;
+        }
+
+        @media (min-width: 1200px) {
+            .challenge-card.featured {
+                grid-column: span 2;
+            }
+        }
+
+        .challenge-card.featured::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), #06b6d4);
+        }
+
+        .challenge-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .challenge-category {
+            padding: 0.25rem 0.75rem;
+            background: rgba(139, 92, 246, 0.1);
+            color: #8b5cf6;
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .challenge-prize {
+            padding: 0.25rem 0.75rem;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-bold);
+        }
+
+        .challenge-content h3 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .challenge-content p {
+            color: var(--muted-foreground);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .challenge-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+        }
+
+        .detail-item i {
+            color: var(--primary);
+        }
+
+        .challenge-prizes {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+        }
+
+        .prize {
+            text-align: center;
+        }
+
+        .position {
+            display: block;
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+            margin-bottom: 0.25rem;
+        }
+
+        .amount {
+            display: block;
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-bold);
+            color: var(--primary);
+        }
+
+        .challenge-actions {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .collapsible-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-normal);
+        }
+
+        .collapsible-content.open {
+            max-height: 1000px;
+        }
+
+        .guidelines {
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+            margin-top: 1rem;
+        }
+
+        .guidelines h4 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .guidelines ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .guidelines li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--muted-foreground);
+        }
+
+        .guidelines li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: var(--font-weight-bold);
+        }
+
+        .collapsible-btn {
+            position: relative;
+        }
+
+        .collapsible-btn.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+        }
+
+        .winners-section {
+            padding: 6rem 0;
+        }
+
+        .winners-showcase {
+            margin-top: 3rem;
+        }
+
+        .winner-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: all var(--transition-normal);
+        }
+
+        .winner-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .winner-card.featured {
+            border: 2px solid var(--primary);
+            position: relative;
+        }
+
+        .winner-card.featured::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), #06b6d4);
+        }
+
+        .winner-medal {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .winner-medal i {
+            font-size: 3rem;
+            color: #ffd700;
+        }
+
+        .winner-content h3 {
+            color: var(--foreground);
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .winning-essay {
+            font-style: italic;
+            color: var(--primary);
+            text-align: center;
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: 1rem;
+        }
+
+        .winner-bio {
+            color: var(--muted-foreground);
+            text-align: center;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .winner-details {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .detail {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+        }
+
+        .detail i {
+            color: var(--primary);
+        }
+
+        .winners-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .winners-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .winners-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .winners-grid .winner-card {
+            margin-bottom: 0;
+        }
+
+        .winner-rank {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: 50%;
+            font-weight: var(--font-weight-bold);
+            margin-bottom: 1rem;
+        }
+
+        .winners-grid .winner-card h4 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .winners-grid .winning-essay {
+            text-align: left;
+            font-size: var(--font-size-sm);
+            margin-bottom: 0.5rem;
+        }
+
+        .winner-school {
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+            margin-bottom: 1rem;
+        }
+
+        .essay-excerpt {
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+            margin-top: 1rem;
+        }
+
+        .essay-excerpt h4 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .essay-excerpt blockquote {
+            font-style: italic;
+            color: var(--foreground);
+            border-left: 4px solid var(--primary);
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .read-full-link {
+            color: var(--primary);
+            font-weight: var(--font-weight-medium);
+            text-decoration: underline;
+        }
+
+        .winners-archive {
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        .winners-archive h3 {
+            color: var(--foreground);
+            margin-bottom: 2rem;
+        }
+
+        .archive-years {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .year-btn {
+            padding: 0.75rem 1.5rem;
+            border: 1px solid var(--border);
+            background: var(--background);
+            color: var(--foreground);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .year-btn:hover,
+        .year-btn.active {
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-color: var(--primary);
+        }
+
+        .archive-content {
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--muted-foreground);
+        }
+
+        .resources-section {
+            padding: 6rem 0;
+            background: var(--muted);
+        }
+
+        .dark .resources-section {
+            background: var(--smart-slate);
+        }
+
+        .resources-grid {
+            margin-top: 3rem;
+        }
+
+        .resource-category {
+            margin-bottom: 2rem;
+        }
+
+        .category-header {
+            margin-bottom: 1rem;
+        }
+
+        .category-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 1.5rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            color: var(--foreground);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .category-toggle:hover {
+            background: var(--muted);
+        }
+
+        .category-toggle i.chevron {
+            transition: transform var(--transition-fast);
+        }
+
+        .category-content {
+            padding: 2rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-top: none;
+            border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .resource-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .resource-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .resource-item {
+            padding: 1.5rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+            text-align: center;
+            transition: all var(--transition-normal);
+        }
+
+        .resource-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .resource-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius);
+            margin: 0 auto 1rem;
+            font-size: var(--font-size-2xl);
+        }
+
+        .resource-item h4 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .resource-item p {
+            color: var(--muted-foreground);
+            margin-bottom: 1.5rem;
+        }
+
+        .resource-link {
+            color: var(--primary);
+            font-weight: var(--font-weight-medium);
+            text-decoration: underline;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .tips-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .tip-card {
+            padding: 2rem;
+            background: var(--muted);
+            border-radius: var(--border-radius-lg);
+            transition: all var(--transition-normal);
+        }
+
+        .tip-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .tip-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .author-avatar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: 50%;
+        }
+
+        .author-name {
+            font-weight: var(--font-weight-semibold);
+            color: var(--foreground);
+            display: block;
+        }
+
+        .author-title {
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+        }
+
+        .tip-card h4 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+        }
+
+        .tip-card p {
+            color: var(--muted-foreground);
+            line-height: 1.6;
+        }
+
+        .webinar-section {
+            margin-top: 4rem;
+        }
+
+        .webinar-section h3 {
+            color: var(--foreground);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .webinar-card {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 2rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            transition: all var(--transition-normal);
+        }
+
+        .webinar-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .webinar-date {
+            text-align: center;
+            padding: 1rem;
+            background: var(--primary);
+            color: var(--primary-foreground);
+            border-radius: var(--border-radius);
+            min-width: 80px;
+        }
+
+        .month {
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-bold);
+        }
+
+        .day {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-bold);
+            line-height: 1;
+        }
+
+        .webinar-info {
+            flex: 1;
+        }
+
+        .webinar-info h4 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .webinar-info p {
+            color: var(--muted-foreground);
+            margin-bottom: 1rem;
+        }
+
+        .webinar-details {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .webinar-details span {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+        }
+
+        .webinar-details i {
+            color: var(--primary);
+        }
+
+        .participation-section {
+            padding: 6rem 0;
+        }
+
+        .participation-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: start;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 1024px) {
+            .participation-content {
+                grid-template-columns: 1fr 0.8fr;
+            }
+        }
+
+        .participation-info h3 {
+            color: var(--foreground);
+            margin-bottom: 2rem;
+        }
+
+        .benefits-list {
+            margin-bottom: 3rem;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .benefit-item i {
+            color: var(--primary);
+            font-size: var(--font-size-xl);
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+
+        .benefit-item h5 {
+            color: var(--foreground);
+            margin-bottom: 0.25rem;
+        }
+
+        .benefit-item p {
+            color: var(--muted-foreground);
+            margin: 0;
+        }
+
+        .submission-checklist {
+            padding: 2rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+        }
+
+        .submission-checklist h4 {
+            color: var(--foreground);
+            margin-bottom: 1.5rem;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .checklist-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--primary);
+        }
+
+        .checklist-item label {
+            color: var(--muted-foreground);
+            cursor: pointer;
+        }
+
+        .participation-form {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            box-shadow: 0 10px 30px var(--shadow);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .form-header h3 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-header p {
+            color: var(--muted-foreground);
+        }
+
+        /* Reuse form styles from previous pages */
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 640px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--foreground);
+            font-weight: var(--font-weight-medium);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--border-radius);
+            background: var(--input-background);
+            color: var(--foreground);
+            font-family: inherit;
+            transition: border-color var(--transition-fast);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .character-count {
+            text-align: right;
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+            margin-top: 0.25rem;
+        }
+
+        .file-requirements {
+            margin-top: 0.5rem;
+        }
+
+        .file-requirements p {
+            font-size: var(--font-size-sm);
+            color: var(--muted-foreground);
+            margin: 0;
+        }
+
+        .checkbox-group {
+            margin: 2rem 0;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            cursor: pointer;
+            font-weight: var(--font-weight-normal);
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            width: auto;
+            margin: 0;
+        }
+
+        .checkmark {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--border);
+            border-radius: 4px;
+            background: var(--background);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .checkbox-label input[type="checkbox"]:checked + .checkmark {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .checkbox-label input[type="checkbox"]:checked + .checkmark::after {
+            content: '✓';
+            color: var(--primary-foreground);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            display: none;
+        }
+
+        .form-note {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            padding: 1rem;
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--muted-foreground);
+            border-radius: var(--border-radius);
+            font-size: var(--font-size-sm);
+        }
+
+        @media (max-width: 767px) {
+            .essay-hero {
+                padding: 6rem 0 4rem;
+            }
+
+            .writing-workspace {
+                min-width: auto;
+                margin-top: 3rem;
+            }
+
+            .next-deadline {
+                flex-direction: column;
+                gap: 1.5rem;
+                text-align: center;
+            }
+
+            .countdown {
+                justify-content: center;
+            }
+
+            .challenge-card.featured {
+                grid-column: 1;
+            }
+
+            .challenge-actions {
+                flex-direction: column;
+            }
+
+            .winner-details {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .webinar-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</body>
+</html>

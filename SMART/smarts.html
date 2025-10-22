@@ -1,0 +1,5103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART - Science, Math, Academy, Research, Technology</title>
+    <meta name="description" content="Empowering the next generation through Science, Math, Academy, Research, and Technology. Today Creates Tomorrow.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23f7a524' width='100' height='100' rx='20'/><text y='75' font-size='60' text-anchor='middle' x='50' fill='white'>S</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="logo-animation">
+                <div class="icon-display" id="loading-icon">🧪</div>
+                <h1 class="loading-title">SMART</h1>
+                <p class="loading-subtitle" id="loading-subtitle">Science</p>
+            </div>
+            <div class="loading-dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <p class="loading-slogan">Today Creates Tomorrow</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">S</div>
+                    <div class="logo-text">
+                        <h1>SMART</h1>
+                        <p>Science • Math • Academy • Research • Technology</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#olympiad" class="nav-link">Olympiad</a>
+                    <a href="#academy" class="nav-link">Academy</a>
+                    <a href="#journal" class="nav-link">Journal</a>
+                    <a href="#startup" class="nav-link">Start-Up</a>
+                    <a href="#smartverse" class="nav-link">SMARTverse</a>
+                    <a href="#team" class="nav-link">Team</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#partners" class="nav-link">Partners</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="header-actions">
+                    <!-- Search -->
+                    <div class="search-container">
+                        <button id="search-btn" class="action-btn">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                        <div id="search-form" class="search-form hidden">
+                            <input type="text" id="search-input" placeholder="Search..." />
+                            <button id="search-close" class="search-close">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Dark Mode Toggle -->
+                    <button id="dark-mode-toggle" class="action-btn">
+                        <svg id="sun-icon" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg id="moon-icon" class="icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav id="mobile-menu" class="mobile-menu">
+                <a href="#home" class="mobile-nav-link">Home</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#olympiad" class="mobile-nav-link">Olympiad</a>
+                <a href="#academy" class="mobile-nav-link">Academy</a>
+                <a href="#journal" class="mobile-nav-link">Journal</a>
+                <a href="#startup" class="mobile-nav-link">Start-Up</a>
+                <a href="#smartverse" class="mobile-nav-link">SMARTverse</a>
+                <a href="#team" class="mobile-nav-link">Team</a>
+                <a href="#gallery" class="mobile-nav-link">Gallery</a>
+                <a href="#partners" class="mobile-nav-link">Partners</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        <!-- Search Results -->
+        <section id="search-results" class="search-results hidden">
+            <div class="container">
+                <div class="search-results-content">
+                    <h2 id="search-results-title">Search Results</h2>
+                    <div id="search-results-list" class="search-results-list">
+                        <!-- Search results will be populated here -->
+                    </div>
+                    <button id="clear-search" class="btn btn-primary">Clear Search</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <img src="https://images.unsplash.com/photo-1543295523-78c9bbdba65c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHVkZW50cyUyMHN0dWR5aW5nJTIwdGVjaG5vbG9neSUyMHNjaWVuY2V8ZW58MXx8fHwxNzU3NTA5OTU0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Students studying technology and science" class="hero-bg-image">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <!-- Floating Elements -->
+            <div class="floating-elements">
+                <!-- Will be populated by JS -->
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <div class="hero-logo-icon">S</div>
+                </div>
+                
+                <h1 class="hero-title">SMART</h1>
+                <p class="hero-subtitle">Science • Math • Academy • Research • Technology</p>
+                
+                <h2 class="hero-slogan">Today Creates Tomorrow</h2>
+
+                <!-- Search Bar -->
+                <form class="hero-search" id="hero-search-form">
+                    <input type="text" id="hero-search-input" placeholder="Search for courses, olympiads, articles..." />
+                    <button type="submit" class="search-submit">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </form>
+
+                <!-- CTA Buttons -->
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="scrollToSection('about')">
+                        Join SMART
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9,18 15,12 9,6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('olympiad')">
+                        Take the Olympiad
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                    </button>
+                    <button class="btn btn-ghost" onclick="scrollToSection('about')">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="5,3 19,12 5,21 5,3"></polygon>
+                        </svg>
+                        Watch Intro
+                    </button>
+                </div>
+
+                <!-- Stats -->
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                        <div class="stat-number">10,000+</div>
+                        <div class="stat-label">Students Empowered</div>
+                    </div>
+                    <div class="stat-card">
+                        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Olympiads Held</div>
+                    </div>
+                    <div class="stat-card">
+                        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                        </svg>
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Courses Available</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About SMART</h2>
+                    <p>Empowering the next generation through Science, Math, Academy, Research, and Technology. We are dedicated to fostering innovation, critical thinking, and academic excellence.</p>
+                </div>
+
+                <!-- Mission & Vision -->
+                <div class="mission-vision">
+                    <div class="mission-card">
+                        <div class="card-header">
+                            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12,6 12,12 16,14"></polyline>
+                            </svg>
+                            <h3>Our Mission</h3>
+                        </div>
+                        <p>To democratize high-quality education in STEM fields, providing accessible learning opportunities that inspire innovation and prepare students for the challenges of tomorrow.</p>
+                        <ul class="mission-list">
+                            <li>
+                                <svg class="list-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                </svg>
+                                Excellence in STEM Education
+                            </li>
+                            <li>
+                                <svg class="list-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                                Building Global Learning Communities
+                            </li>
+                            <li>
+                                <svg class="list-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                                </svg>
+                                Fostering Innovation and Critical Thinking
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="vision-card">
+                        <div class="card-header">
+                            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M2 12l3 3 7-7"></path>
+                            </svg>
+                            <h3>Our Vision</h3>
+                        </div>
+                        <p>To become the world's leading platform for STEM education, creating a generation of innovators who will solve humanity's greatest challenges through science and technology.</p>
+                        <div class="vision-quote">
+                            "Today Creates Tomorrow" - Our commitment to shaping the future through education
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Values -->
+                <div class="values">
+                    <h3>Our Values</h3>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon">🎯</div>
+                            <h4>Excellence</h4>
+                            <p>Pursuing the highest standards in education and research</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">🌍</div>
+                            <h4>Global Impact</h4>
+                            <p>Creating positive change worldwide through education</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">💡</div>
+                            <h4>Innovation</h4>
+                            <p>Embracing cutting-edge approaches to learning</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">👥</div>
+                            <h4>Community</h4>
+                            <p>Building strong networks of learners and educators</p>
+                        </div>
+                    </div>
+                </div>
+<!-- Read More trigger -->
+<div class="smart-readmore">
+  <button id="smartReadMore" class="btn btn-primary">
+    <i class="fas fa-book-open"></i> Read more about SMART
+  </button>
+</div>
+
+<!-- Half-page SMART drawer -->
+<div id="smartScrim" class="smart-scrim" hidden></div>
+<aside id="smartDrawer" class="smart-drawer" aria-hidden="true" aria-labelledby="smartTitle" role="dialog">
+  <header class="smart-drawer__header">
+    <h3 id="smartTitle"><i class="fas fa-atom"></i> SMART — The Real System</h3>
+    <button id="smartClose" class="smart-drawer__close" aria-label="Close details">
+      <i class="fas fa-times"></i>
+    </button>
+  </header>
+
+  <div class="smart-drawer__body" tabindex="0">
+    <!-- What SMART is -->
+    <section class="smart-section">
+      <h4>What it is</h4>
+      <p><strong>SMART</strong> = Science • Math • Academy • Research • Technology. It’s a youth platform that blends an adaptive assessment (like AP-style rigor + Olympiad formats) with coaching and challenges. Goal: help students in Uzbekistan—especially outside big cities—gain real skills, credentials, and opportunities.</p>
+    </section>
+
+    <!-- How it works (pipeline) -->
+    <section class="smart-section smart-pipeline">
+      <h4>How it works (pipeline)</h4>
+      <ol class="pipeline">
+        <li><span>Diagnose</span> One big adaptive test pinpoints exact gaps and strengths across math & science bands (Foundation / Core / Advanced).</li>
+        <li><span>Coach</span> Students get a personalized study path: free offline English classes + online SAT Math prep, with weekly checkpoints.</li>
+        <li><span>Challenge</span> SMART Olympiad, Essay Challenge, and Jeopardy Games validate progress through real competition.</li>
+        <li><span>Certify</span> Level badges and public leaderboards; schools can adopt SMART as a parallel track for their students.</li>
+      </ol>
+    </section>
+
+    <!-- Programs -->
+    <section class="smart-section">
+      <h4>Programs</h4>
+      <div class="smart-programs">
+        <div class="prog">
+          <h5>SMART Olympiad</h5>
+          <p>Adaptive math & science rounds mapped to difficulty bands; anti-cheat rules; proctored finals.</p>
+        </div>
+        <div class="prog">
+          <h5>SMART Academy</h5>
+          <p>After-school track: <strong>free offline English</strong> (community rooms) + <strong>online SAT Math</strong> problem-sets and review.</p>
+        </div>
+        <div class="prog">
+          <h5>SMART Start-Up</h5>
+          <p>Microgrants of $1,000 / $500 / $250 for youth ventures; mentorship + demo days; simple reporting.</p>
+        </div>
+        <div class="prog">
+          <h5>SMART Essay Challenge</h5>
+          <p>Monthly prompts; originality checks; rubric-based scoring; winners featured and mentored.</p>
+        </div>
+        <div class="prog">
+          <h5>SMART Ambassadors</h5>
+          <p>Train student reps to run local clubs, recruit peers, and host micro-events at schools.</p>
+        </div>
+        <div class="prog">
+          <h5>SMART Jeopardy</h5>
+          <p>Fast team games to build recall, strategy, and speaking; school-vs-school brackets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access & Equity -->
+    <section class="smart-section">
+      <h4>Access & Equity</h4>
+      <ul class="smart-list">
+        <li>Rural access: traveling bootcamps + print packs for low-internet zones.</li>
+        <li>Zero-cost entry tier; fee waivers for finalists; sponsor-backed scholarships.</li>
+        <li>Telegram bots for registration, updates, and support.</li>
+      </ul>
+    </section>
+
+    <!-- Tech & AI -->
+    <section class="smart-section">
+      <h4>Tech & AI</h4>
+      <p>Placement engine assigns targeted materials from the diagnostic. Analytics track item difficulty and learning curves to improve future test forms.</p>
+    </section>
+
+    <!-- Governance -->
+    <section class="smart-section">
+      <h4>Governance & Fair Play</h4>
+      <ul class="smart-list">
+        <li>Clear code of conduct, item security, and review board for appeals.</li>
+        <li>No data selling; minimal personal data; parent/school consent where required.</li>
+      </ul>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="smart-section">
+      <h4>Roadmap (Q4 2025 → Q2 2026)</h4>
+      <ul class="smart-list">
+        <li><strong>Q4 2025</strong>: public beta of adaptive test; 3 pilot schools in Samarkand; 2 bootcamps in rural districts.</li>
+        <li><strong>Q1 2026</strong>: first SMART Olympiad season; Start-Up cohort #1; ambassador network in 10 schools.</li>
+        <li><strong>Q2 2026</strong>: SAT Math track v2; cross-school league tables; teacher PD workshops.</li>
+      </ul>
+    </section>
+
+    <!-- KPIs -->
+    <section class="smart-section smart-kpis">
+      <h4>What we track</h4>
+      <div class="kpi-grid">
+        <div class="kpi"><span id="kpiStudents">—</span><label>students reached</label></div>
+        <div class="kpi"><span id="kpiScholar">—</span><label>scholarship seats</label></div>
+        <div class="kpi"><span id="kpiGain">—</span><label>avg. SAT-Math gain</label></div>
+      </div>
+      <small class="kpi-note">KPI values auto-update as we onboard schools; placeholder dashes until connected.</small>
+    </section>
+
+    <!-- CTA -->
+    <section class="smart-section smart-cta">
+      <a href="#apply" class="btn btn-primary"><i class="fas fa-handshake"></i> Apply / Partner</a>
+      <a href="#docs" class="btn btn-outline"><i class="fas fa-file-alt"></i> Get School Pack (PDF)</a>
+    </section>
+  </div>
+</aside>
+<style>
+/* ==== BEAUTY PASS — SMART Drawer (scoped) ==== */
+.smart-drawer{
+  --smart-accent:#f7a524;      /* SMART orange */
+  --smart-bg1:#0b1224;         /* deep navy */
+  --smart-bg2:#192441;         /* SMART navy */
+  --smart-card:rgba(255,255,255,.06);
+  --smart-border:rgba(255,255,255,.12);
+  --smart-text:#eef2ff;
+  --smart-muted:#c7cbe6;
+  --ring:0 0 0 3px rgba(247,165,36,.35);
+
+  color:var(--smart-text);
+  background:
+    radial-gradient(900px 320px at 15% -10%, rgba(247,165,36,.22), transparent 60%),
+    radial-gradient(720px 260px at 115% 110%, rgba(25,36,65,.75), transparent 55%),
+    linear-gradient(180deg, var(--smart-bg1), var(--smart-bg2));
+  border-top-left-radius:18px;
+  border-top-right-radius:18px;
+  overflow:clip;
+  box-shadow:0 -22px 60px rgba(0,0,0,.35);
+}
+
+/* subtle animated sheen */
+.smart-drawer::after{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(120deg, transparent 0%, rgba(255,255,255,.06) 20%, transparent 40%),
+             linear-gradient(0deg, rgba(0,0,0,.25), transparent 40%);
+  mix-blend-mode:screen;
+  opacity:.6;
+}
+
+/* scrim upgrade */
+.smart-scrim{
+  background:rgba(11,18,36,.55);
+  backdrop-filter:blur(3px) saturate(110%);
+}
+
+/* sticky header with handle + glow line */
+.smart-drawer__header{
+  position:sticky; top:0; z-index:2;
+  background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.smart-drawer__header::before{
+  content:""; position:absolute; top:8px; left:50%;
+  width:48px; height:4px; transform:translateX(-50%);
+  background:rgba(255,255,255,.45); border-radius:999px;
+}
+.smart-drawer__header::after{
+  content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px;
+  background:linear-gradient(90deg, transparent, var(--smart-accent), transparent);
+  opacity:.8;
+}
+
+/* body: comfy reading + custom scrollbar */
+.smart-drawer__body{
+  padding:16px 18px;
+  font-size:15px; line-height:1.55;
+  scrollbar-width:thin; scrollbar-color: rgba(247,165,36,.55) rgba(255,255,255,.05);
+}
+.smart-drawer__body::-webkit-scrollbar{width:10px; height:10px}
+.smart-drawer__body::-webkit-scrollbar-track{background:rgba(255,255,255,.05); border-radius:12px}
+.smart-drawer__body::-webkit-scrollbar-thumb{
+  background:linear-gradient(180deg, rgba(247,165,36,.9), rgba(247,165,36,.65));
+  border-radius:12px; border:2px solid rgba(255,255,255,.1);
+}
+
+/* section titles: gradient text */
+.smart-section h4{
+  margin:0 0 10px;
+  background:linear-gradient(180deg, #fff, #ffe3b8);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  letter-spacing:.2px; font-weight:800;
+  text-shadow:0 2px 18px rgba(247,165,36,.15);
+}
+.smart-section p{opacity:.95}
+
+/* pipeline as timeline */
+.smart-pipeline .pipeline{
+  position:relative; margin:10px 0 0; padding-left:28px; list-style:none;
+}
+.smart-pipeline .pipeline::before{
+  content:""; position:absolute; left:12px; top:0; bottom:0; width:2px;
+  background:linear-gradient(180deg, var(--smart-accent), transparent);
+  opacity:.65;
+}
+.smart-pipeline .pipeline li{
+  position:relative; margin:10px 0; padding-left:2px;
+}
+.smart-pipeline .pipeline li::before{
+  content:""; position:absolute; left:7px; top:.62em; width:11px; height:11px;
+  border-radius:50%; background:var(--smart-accent);
+  box-shadow:0 0 0 3px rgba(247,165,36,.25), 0 8px 18px rgba(247,165,36,.25);
+}
+.smart-pipeline .pipeline li span{
+  display:inline-block; margin-right:6px; padding:2px 8px;
+  border-radius:999px; font-weight:700; color:#0b1224;
+  background:linear-gradient(180deg, #f7a524, #e09a1f);
+  box-shadow:0 6px 18px rgba(247,165,36,.25);
+}
+
+/* program cards — glass, lift, accent border on hover */
+.smart-programs{gap:12px}
+.prog{
+  background:var(--smart-card);
+  border:1px solid var(--smart-border);
+  border-radius:14px; padding:12px 14px;
+  backdrop-filter:blur(6px);
+  transition:transform .28s cubic-bezier(.2,.7,.2,1), box-shadow .28s, border-color .28s;
+}
+.prog:hover{
+  transform:translateY(-4px);
+  box-shadow:0 16px 46px rgba(0,0,0,.35), inset 0 0 0 1px rgba(247,165,36,.2);
+  border-color:rgba(247,165,36,.35);
+}
+.prog h5{margin:0 0 6px; font-weight:800; letter-spacing:.2px}
+
+/* KPIs — glossy numbers + gradient border */
+.kpi{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:14px; padding:12px 14px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.04);
+  border-image:linear-gradient(180deg, rgba(247,165,36,.35), rgba(255,255,255,.06)) 1;
+}
+.kpi span{
+  font-size:24px; font-weight:900;
+  background:linear-gradient(180deg, #fff, #ffd9a3);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.kpi label{font-size:11px; opacity:.85; letter-spacing:.2px}
+
+/* CTA buttons — refined */
+.smart-cta .btn{
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:12px; padding:10px 14px; font-weight:800; letter-spacing:.2px;
+  transition:transform .18s, box-shadow .18s, background .18s, border-color .18s;
+  box-shadow:0 10px 30px rgba(0,0,0,.18);
+}
+.smart-cta .btn:hover{transform:translateY(-2px)}
+.smart-cta .btn:focus-visible{outline:none; box-shadow:var(--ring)}
+.smart-cta .btn.btn-primary{
+  color:#0b1224;
+  background:linear-gradient(180deg, #f7a524, #d98912);
+  border-color:rgba(0,0,0,.15);
+  box-shadow:0 14px 38px rgba(247,165,36,.35);
+}
+.smart-cta .btn.btn-primary:hover{
+  box-shadow:0 18px 50px rgba(247,165,36,.45);
+}
+.smart-cta .btn.btn-outline{
+  color:var(--smart-text);
+  background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+  border-color:rgba(255,255,255,.18);
+}
+
+/* focus styles inside drawer */
+.smart-drawer :where(a,button,input,select,textarea){outline:none}
+.smart-drawer :where(a,button,input,select,textarea):focus-visible{
+  box-shadow:var(--ring);
+  border-color:rgba(247,165,36,.6);
+}
+
+/* entrance micro-bounce (respecting reduced motion) */
+@media (prefers-reduced-motion: no-preference){
+  .smart-drawer[aria-hidden="false"]{
+    animation:smart-reveal .5s cubic-bezier(.2,.7,.2,1);
+  }
+  @keyframes smart-reveal{
+    0%{transform:translateY(100%)}
+    60%{transform:translateY(-3%)}
+    100%{transform:translateY(0)}
+  }
+}
+
+/* mobile polish */
+@media (max-width:680px){
+  .smart-drawer{height:60vh}
+  .smart-programs{grid-template-columns:1fr}
+  .kpi span{font-size:22px}
+}
+
+</style>
+<script>
+(function () {
+  const btn    = document.getElementById('smartReadMore');
+  const drawer = document.getElementById('smartDrawer');
+  const scrim  = document.getElementById('smartScrim');
+  const close  = document.getElementById('smartClose');
+
+  if (!btn || !drawer || !scrim || !close) return;
+
+  function openDrawer() {
+    drawer.setAttribute('aria-hidden', 'false');
+    scrim.hidden = false;
+    // optional: lock page scroll
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+    // focus body for keyboard scroll
+    drawer.querySelector('.smart-drawer__body').focus();
+  }
+
+  function closeDrawer() {
+    drawer.setAttribute('aria-hidden', 'true');
+    scrim.hidden = true;
+    document.documentElement.style.overflow = '';
+    document.body.style.overflow = '';
+    btn.focus();
+  }
+
+  btn.addEventListener('click', openDrawer);
+  close.addEventListener('click', closeDrawer);
+  scrim.addEventListener('click', closeDrawer);
+
+  // ESC to close
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer.getAttribute('aria-hidden') === 'false') closeDrawer();
+  });
+
+  // (Optional) dummy KPI values – replace with live counters later
+  const fmt = (n) => n.toLocaleString('en-US');
+  const students = document.getElementById('kpiStudents');
+  const scholar  = document.getElementById('kpiScholar');
+  const gain     = document.getElementById('kpiGain');
+  if (students) students.textContent = fmt(250);   // e.g., pilot reach
+  if (scholar)  scholar.textContent  = fmt(40);    // scholarship seats planned
+  if (gain)     gain.textContent     = '+90 pts';  // SAT-Math average gain target
+})();
+</script>
+
+                <!-- Timeline -->
+                <div class="timeline">
+                    <h3>Our Journey</h3>
+                    <div class="timeline-container">
+                        <div class="timeline-line"></div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-year">2020</div>
+                                <h4>SMART Foundation</h4>
+                                <p>Established with a vision to revolutionize education</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-year">2021</div>
+                                <h4>First Olympiad</h4>
+                                <p>Launched our inaugural mathematics olympiad</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-year">2022</div>
+                                <h4>HULT Prize Recognition</h4>
+                                <p>Recognized as innovative educational platform</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-year">2023</div>
+                                <h4>Global Expansion</h4>
+                                <p>Extended programs to international students</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-year">2024</div>
+                                <h4>Academy Launch</h4>
+                                <p>Comprehensive course platform established</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-year">2025</div>
+                                <h4>Future Vision</h4>
+                                <p>Expanding into AI-powered personalized learning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recognition -->
+                <div class="recognition">
+                    <svg class="recognition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9l6 6 6-6"></path>
+                    </svg>
+                    <h3>International Recognition</h3>
+                    <p>SMART has been recognized by the HULT Prize Foundation for our innovative approach to educational technology and our commitment to creating positive social impact through accessible STEM education.</p>
+                    <button class="btn btn-primary">Learn More About Our Impact</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Olympiad Section -->
+        <section id="olympiad" class="olympiad">
+            <div class="container">
+                <div class="section-header">
+                    <h2>SMART Olympiad</h2>
+                    <p>Challenge yourself in our international competitions designed to showcase excellence in mathematics, science, and technology.</p>
+                </div>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-container">
+                    <h3>Next Olympiad Starts In</h3>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="days">15</div>
+                            <div class="countdown-label">Days</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="hours">8</div>
+                            <div class="countdown-label">Hours</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="minutes">42</div>
+                            <div class="countdown-label">Minutes</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="seconds">30</div>
+                            <div class="countdown-label">Seconds</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Register Now</button>
+                </div>
+
+                <!-- Upcoming Olympiads -->
+                <div class="upcoming-olympiads">
+                    <h3>Upcoming Events</h3>
+                    <div class="olympiad-grid">
+                        <div class="olympiad-card">
+                            <div class="olympiad-header">
+                                <div class="olympiad-badges">
+                                    <span class="badge badge-primary">Mathematics</span>
+                                    <span class="badge badge-secondary">Advanced</span>
+                                </div>
+                            </div>
+                            <h4>International Mathematics Olympiad</h4>
+                            <div class="olympiad-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                                    </svg>
+                                    February 15, 2025
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    14:00 UTC
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    2,500 participants
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M6 9l6 6 6-6"></path>
+                                    </svg>
+                                    Prize Pool: $5,000
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Register</button>
+                        </div>
+
+                        <div class="olympiad-card">
+                            <div class="olympiad-header">
+                                <div class="olympiad-badges">
+                                    <span class="badge badge-primary">Science</span>
+                                    <span class="badge badge-secondary">Intermediate</span>
+                                </div>
+                            </div>
+                            <h4>Science Innovation Challenge</h4>
+                            <div class="olympiad-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                                    </svg>
+                                    March 1, 2025
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    16:00 UTC
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    1,800 participants
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M6 9l6 6 6-6"></path>
+                                    </svg>
+                                    Prize Pool: $3,000
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Register</button>
+                        </div>
+
+                        <div class="olympiad-card">
+                            <div class="olympiad-header">
+                                <div class="olympiad-badges">
+                                    <span class="badge badge-primary">Technology</span>
+                                    <span class="badge badge-secondary">Expert</span>
+                                </div>
+                            </div>
+                            <h4>Technology Research Olympiad</h4>
+                            <div class="olympiad-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                                    </svg>
+                                    March 20, 2025
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    15:00 UTC
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    1,200 participants
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M6 9l6 6 6-6"></path>
+                                    </svg>
+                                    Prize Pool: $7,500
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Register</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leaderboard & Achievements -->
+                <div class="leaderboard-section">
+                    <div class="leaderboard">
+                        <h3>Top Performers</h3>
+                        <div class="leaderboard-list">
+                            <div class="leaderboard-item">
+                                <div class="rank gold">1</div>
+                                <div class="performer-info">
+                                    <div class="performer-avatar">👩‍🎓</div>
+                                    <div class="performer-details">
+                                        <div class="performer-name">Sarah Chen</div>
+                                        <div class="performer-country">Singapore</div>
+                                    </div>
+                                </div>
+                                <div class="performer-score">98%</div>
+                            </div>
+                            <div class="leaderboard-item">
+                                <div class="rank silver">2</div>
+                                <div class="performer-info">
+                                    <div class="performer-avatar">👨‍🎓</div>
+                                    <div class="performer-details">
+                                        <div class="performer-name">Alex Rodriguez</div>
+                                        <div class="performer-country">Spain</div>
+                                    </div>
+                                </div>
+                                <div class="performer-score">96%</div>
+                            </div>
+                            <div class="leaderboard-item">
+                                <div class="rank bronze">3</div>
+                                <div class="performer-info">
+                                    <div class="performer-avatar">👩‍🔬</div>
+                                    <div class="performer-details">
+                                        <div class="performer-name">Priya Sharma</div>
+                                        <div class="performer-country">India</div>
+                                    </div>
+                                </div>
+                                <div class="performer-score">95%</div>
+                            </div>
+                            <div class="leaderboard-item">
+                                <div class="rank">4</div>
+                                <div class="performer-info">
+                                    <div class="performer-avatar">👨‍💻</div>
+                                    <div class="performer-details">
+                                        <div class="performer-name">David Kim</div>
+                                        <div class="performer-country">South Korea</div>
+                                    </div>
+                                </div>
+                                <div class="performer-score">94%</div>
+                            </div>
+                            <div class="leaderboard-item">
+                                <div class="rank">5</div>
+                                <div class="performer-info">
+                                    <div class="performer-avatar">👩‍💼</div>
+                                    <div class="performer-details">
+                                        <div class="performer-name">Emma Johnson</div>
+                                        <div class="performer-country">Canada</div>
+                                    </div>
+                                </div>
+                                <div class="performer-score">93%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="achievements">
+                        <h3>Achievements</h3>
+                        <div class="achievements-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-icon">🧩</div>
+                                <div class="achievement-title">Problem Solver</div>
+                                <div class="achievement-desc">Solved 100+ problems</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon">⚡</div>
+                                <div class="achievement-title">Speed Runner</div>
+                                <div class="achievement-desc">Completed test in record time</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon">🎯</div>
+                                <div class="achievement-title">Consistent Performer</div>
+                                <div class="achievement-desc">Top 10 in 5 olympiads</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon">💡</div>
+                                <div class="achievement-title">Innovation Award</div>
+                                <div class="achievement-desc">Most creative solution</div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-section">
+                            <div class="progress-info">
+                                <span>Progress to Next Level</span>
+                                <span class="progress-value">750/1000 XP</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="olympiad-cta">
+                    <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9l6 6 6-6"></path>
+                    </svg>
+                    <h3>Ready to Compete?</h3>
+                    <p>Join thousands of students worldwide in our challenging olympiads. Test your skills, earn recognition, and win amazing prizes!</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-secondary">View Past Results</button>
+                        <button class="btn btn-primary">Start Practicing</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academy Section -->
+        <section id="academy" class="academy">
+            <div class="container">
+                <div class="section-header">
+                    <h2>SMART Academy</h2>
+                    <p>Advance your knowledge with our comprehensive courses in STEM fields. Learn from world-class instructors and join a global community of learners.</p>
+                </div>
+
+                <!-- Stats -->
+                <div class="academy-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">47+</div>
+                        <div class="stat-label">Active Courses</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Expert Instructors</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">8,500+</div>
+                        <div class="stat-label">Students Enrolled</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">94%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+
+                <!-- Filters and View Toggle -->
+                <div class="course-controls">
+                    <div class="course-filters">
+                        <button class="filter-btn active" data-filter="all">All Courses <span class="count">47</span></button>
+                        <button class="filter-btn" data-filter="science">Science <span class="count">15</span></button>
+                        <button class="filter-btn" data-filter="math">Mathematics <span class="count">12</span></button>
+                        <button class="filter-btn" data-filter="research">Research <span class="count">8</span></button>
+                        <button class="filter-btn" data-filter="technology">Technology <span class="count">12</span></button>
+                    </div>
+                    
+                    <div class="view-toggle">
+                        <button class="view-btn active" data-view="grid">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="14" width="7" height="7"></rect>
+                                <rect x="3" y="14" width="7" height="7"></rect>
+                            </svg>
+                        </button>
+                        <button class="view-btn" data-view="list">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="8" y1="6" x2="21" y2="6"></line>
+                                <line x1="8" y1="12" x2="21" y2="12"></line>
+                                <line x1="8" y1="18" x2="21" y2="18"></line>
+                                <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                                <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course Grid -->
+                <div id="course-grid" class="course-grid grid-view">
+                    <div class="course-card" data-category="math">
+                        <div class="course-image">
+                            <img src="https://images.unsplash.com/photo-1665074240972-fb19507f6ec8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYXRoZW1hdGljcyUyMG9seW1waWFkJTIwY29tcGV0aXRpb258ZW58MXx8fHwxNzU3NTA5OTU2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Advanced Calculus Mastery">
+                            <div class="course-badges">
+                                <span class="badge badge-level">Advanced</span>
+                                <span class="course-price">$299</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-header">
+                                <span class="badge badge-category">Mathematics</span>
+                                <div class="course-rating">
+                                    <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                                        <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon>
+                                    </svg>
+                                    <span>4.9</span>
+                                </div>
+                            </div>
+                            <h4>Advanced Calculus Mastery</h4>
+                            <p>Master advanced calculus concepts with real-world applications</p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    12 weeks
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    1,250 students
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                    </svg>
+                                    8 modules • 15 assignments
+                                </div>
+                            </div>
+                            <div class="course-footer">
+                                <div class="instructor">by Dr. Sarah Chen</div>
+                                <svg class="certificate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </div>
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card" data-category="science">
+                        <div class="course-image">
+                            <img src="https://images.unsplash.com/photo-1543295523-78c9bbdba65c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHVkZW50cyUyMHN0dWR5aW5nJTIwdGVjaG5vbG9neSUyMHNjaWVuY2V8ZW58MXx8fHwxNzU3NTA5OTU0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Quantum Physics Fundamentals">
+                            <div class="course-badges">
+                                <span class="badge badge-level">Intermediate</span>
+                                <span class="course-price">$349</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-header">
+                                <span class="badge badge-category">Science</span>
+                                <div class="course-rating">
+                                    <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                                        <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon>
+                                    </svg>
+                                    <span>4.8</span>
+                                </div>
+                            </div>
+                            <h4>Quantum Physics Fundamentals</h4>
+                            <p>Explore the fascinating world of quantum mechanics</p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    10 weeks
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    890 students
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                    </svg>
+                                    6 modules • 12 assignments
+                                </div>
+                            </div>
+                            <div class="course-footer">
+                                <div class="instructor">by Prof. Michael Torres</div>
+                                <svg class="certificate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </div>
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card" data-category="technology">
+                        <div class="course-image">
+                            <img src="https://images.unsplash.com/photo-1590097520752-3258327b7548?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdGFydHVwJTIwaW5ub3ZhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzU3NDQyMjI0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Machine Learning & AI">
+                            <div class="course-badges">
+                                <span class="badge badge-level">Advanced</span>
+                                <span class="course-price">$449</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-header">
+                                <span class="badge badge-category">Technology</span>
+                                <div class="course-rating">
+                                    <svg class="star" viewBox="0 0 24 24" fill="currentColor">
+                                        <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon>
+                                    </svg>
+                                    <span>4.9</span>
+                                </div>
+                            </div>
+                            <h4>Machine Learning & AI</h4>
+                            <p>Comprehensive course on AI and machine learning algorithms</p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    16 weeks
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    2,100 students
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                    </svg>
+                                    12 modules • 20 assignments
+                                </div>
+                            </div>
+                            <div class="course-footer">
+                                <div class="instructor">by Dr. Alex Johnson</div>
+                                <svg class="certificate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"></path>
+                                </svg>
+                            </div>
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <!-- More course cards would go here -->
+                </div>
+
+                <!-- Learning Paths -->
+                <div class="learning-paths">
+                    <h3>Learning Paths</h3>
+                    <div class="paths-grid">
+                        <div class="path-card">
+                            <div class="path-icon">📊</div>
+                            <h4>Data Science Path</h4>
+                            <div class="path-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                    </svg>
+                                    6 courses
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    6 months
+                                </div>
+                            </div>
+                            <button class="btn btn-outline">Start Path</button>
+                        </div>
+
+                        <div class="path-card">
+                            <div class="path-icon">⚙️</div>
+                            <h4>Engineering Path</h4>
+                            <div class="path-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                    </svg>
+                                    8 courses
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    8 months
+                                </div>
+                            </div>
+                            <button class="btn btn-outline">Start Path</button>
+                        </div>
+
+                        <div class="path-card">
+                            <div class="path-icon">🔬</div>
+                            <h4>Research Path</h4>
+                            <div class="path-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                    </svg>
+                                    5 courses
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    4 months
+                                </div>
+                            </div>
+                            <button class="btn btn-outline">Start Path</button>
+                        </div>
+
+                        <div class="path-card">
+                            <div class="path-icon">💼</div>
+                            <h4>Business Path</h4>
+                            <div class="path-details">
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                    </svg>
+                                    7 courses
+                                </div>
+                                <div class="detail-item">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12,6 12,12 16,14"></polyline>
+                                    </svg>
+                                    5 months
+                                </div>
+                            </div>
+                            <button class="btn btn-outline">Start Path</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academy CTA -->
+                <div class="academy-cta">
+                    <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                    </svg>
+                    <h3>Start Your Learning Journey</h3>
+                    <p>Join thousands of students advancing their careers through our comprehensive STEM education programs.</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary">Browse All Courses</button>
+                        <button class="btn btn-secondary">Get Free Trial</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (Forms) -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p>We're here to help you on your educational journey. Reach out for support, share feedback, or apply for scholarships.</p>
+                </div>
+
+                <!-- Form Type Selector -->
+                <div class="form-selector">
+                    <button class="form-tab active" data-form="contact">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        Contact Us
+                    </button>
+                    <button class="form-tab" data-form="feedback">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14,2 14,8 20,8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10,9 9,9 8,9"></polyline>
+                        </svg>
+                        Feedback
+                    </button>
+                    <button class="form-tab" data-form="scholarship">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                        Scholarship Application
+                    </button>
+                </div>
+
+                <div class="forms-container">
+                    <!-- Contact Form -->
+                    <div id="contact-form" class="form-card active">
+                        <div class="form-header">
+                            <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            <h3>Contact Form</h3>
+                        </div>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="contact-name">Full Name *</label>
+                                    <input type="text" id="contact-name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Email Address *</label>
+                                    <input type="email" id="contact-email" name="email" required>
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="contact-phone">Phone Number</label>
+                                    <input type="tel" id="contact-phone" name="phone">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-subject">Subject *</label>
+                                    <input type="text" id="contact-subject" name="subject" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Message *</label>
+                                <textarea id="contact-message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading hidden">Sending...</span>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22,2 15,22 11,13 2,9 22,2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Feedback Form -->
+                    <div id="feedback-form" class="form-card">
+                        <div class="form-header">
+                            <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14,2 14,8 20,8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10,9 9,9 8,9"></polyline>
+                            </svg>
+                            <h3>Feedback Form</h3>
+                        </div>
+                        <form class="feedback-form" id="feedbackForm">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="feedback-name">Full Name *</label>
+                                    <input type="text" id="feedback-name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="feedback-email">Email Address *</label>
+                                    <input type="email" id="feedback-email" name="email" required>
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="feedback-rating">Rating *</label>
+                                    <select id="feedback-rating" name="rating" required>
+                                        <option value="">Rate your experience</option>
+                                        <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                                        <option value="4">⭐⭐⭐⭐ Good</option>
+                                        <option value="3">⭐⭐⭐ Average</option>
+                                        <option value="2">⭐⭐ Poor</option>
+                                        <option value="1">⭐ Very Poor</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="feedback-category">Category *</label>
+                                    <select id="feedback-category" name="category" required>
+                                        <option value="">Select category</option>
+                                        <option value="courses">Courses</option>
+                                        <option value="olympiad">Olympiad</option>
+                                        <option value="website">Website</option>
+                                        <option value="support">Support</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Would you recommend SMART to others? *</label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="recommend" value="yes" required>
+                                        <span class="radio-custom"></span>
+                                        Yes, definitely
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="recommend" value="maybe" required>
+                                        <span class="radio-custom"></span>
+                                        Maybe
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="recommend" value="no" required>
+                                        <span class="radio-custom"></span>
+                                        No
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="feedback-message">Your Feedback *</label>
+                                <textarea id="feedback-message" name="feedback" rows="5" placeholder="Please share your thoughts, suggestions, or experiences..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Submit Feedback</span>
+                                <span class="btn-loading hidden">Submitting...</span>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22,2 15,22 11,13 2,9 22,2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Scholarship Form -->
+                    <div id="scholarship-form" class="form-card">
+                        <div class="form-header">
+                            <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                            <h3>Scholarship Application</h3>
+                            <p>Complete all sections thoroughly. This application will be reviewed by our scholarship committee.</p>
+                        </div>
+                        <form class="scholarship-form" id="scholarshipForm">
+                            <!-- Personal Information -->
+                            <div class="form-section">
+                                <h4>Personal Information</h4>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="first-name">First Name *</label>
+                                        <input type="text" id="first-name" name="firstName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="last-name">Last Name *</label>
+                                        <input type="text" id="last-name" name="lastName" required>
+                                    </div>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="scholarship-email">Email Address *</label>
+                                        <input type="email" id="scholarship-email" name="email" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="scholarship-phone">Phone Number *</label>
+                                        <input type="tel" id="scholarship-phone" name="phone" required>
+                                    </div>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="date-of-birth">Date of Birth *</label>
+                                        <input type="date" id="date-of-birth" name="dateOfBirth" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="nationality">Nationality *</label>
+                                        <input type="text" id="nationality" name="nationality" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Academic Information -->
+                            <div class="form-section">
+                                <h4>Academic Information</h4>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="education-level">Current Education Level *</label>
+                                        <select id="education-level" name="educationLevel" required>
+                                            <option value="">Select education level</option>
+                                            <option value="high-school">High School</option>
+                                            <option value="undergraduate">Undergraduate</option>
+                                            <option value="graduate">Graduate</option>
+                                            <option value="postgraduate">Postgraduate</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="institution">Institution Name *</label>
+                                        <input type="text" id="institution" name="institution" required>
+                                    </div>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label for="gpa">GPA/Grade Average *</label>
+                                        <input type="text" id="gpa" name="gpa" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="field-of-study">Field of Study *</label>
+                                        <input type="text" id="field-of-study" name="fieldOfStudy" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Essays -->
+                            <div class="form-section">
+                                <h4>Essay Questions</h4>
+                                <div class="form-group">
+                                    <label for="motivation">Why do you want this scholarship? (Max 500 words) *</label>
+                                    <textarea id="motivation" name="motivation" rows="4" maxlength="2500" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="goals">What are your academic and career goals? (Max 500 words) *</label>
+                                    <textarea id="goals" name="goals" rows="4" maxlength="2500" required></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Agreements -->
+                            <div class="form-section">
+                                <h4>Agreements</h4>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="termsAccepted" required>
+                                        <span class="checkbox-custom"></span>
+                                        I accept the terms and conditions *
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="dataProcessing" required>
+                                        <span class="checkbox-custom"></span>
+                                        I consent to data processing for scholarship evaluation *
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Submit Scholarship Application</span>
+                                <span class="btn-loading hidden">Submitting Application...</span>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22,2 15,22 11,13 2,9 22,2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">S</div>
+                        <h3>SMART</h3>
+                    </div>
+                    <p>
+                        Empowering the next generation through Science, Math, Academy, Research, and Technology.
+                    </p>
+                    <p class="footer-slogan">Today Creates Tomorrow</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About SMART</a></li>
+                        <li><a href="#olympiad">Olympiad</a></li>
+                        <li><a href="#academy">Academy</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#academy">SMART Academy</a></li>
+                        <li><a href="#olympiad">Competitions</a></li>
+                        <li><a href="#contact">Scholarships</a></li>
+                        <li><a href="#contact">Research Programs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://t.me/smart_academy">Telegram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">YouTube</a></li>
+                        <li><a href="#contact">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Developed by Mirjahon Mamatkarimov | © SMART 2025. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#contact">Contact</a>
+                    <a href="https://t.me/smart_bot">Telegram Bot</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+<style>
+    /* CSS Variables */
+:root {
+  --primary: #f7a524;
+  --secondary: #192441;
+  --background: #ffffff;
+  --foreground: #192441;
+  --muted: #f8f9fa;
+  --muted-foreground: #6c757d;
+  --card: #ffffff;
+  --border: rgba(25, 36, 65, 0.1);
+  --ring: #f7a524;
+  --radius: 0.625rem;
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  
+  /* Animations */
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark {
+  --background: #0f1419;
+  --foreground: #ffffff;
+  --card: #192441;
+  --muted: #2d3748;
+  --muted-foreground: #a0aec0;
+  --border: rgba(255, 255, 255, 0.1);
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.5), 0 8px 10px -6px rgb(0 0 0 / 0.5);
+}
+
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  line-height: 1.6;
+  transition: var(--transition);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Utility Classes */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+  position: relative;
+  font-size: 1rem;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn .icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-left: 0.5rem;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #e6941f);
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: white;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--foreground);
+  border: 2px solid var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--muted);
+  border-color: var(--primary);
+}
+
+.icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke-width: 2;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: calc(var(--radius) - 2px);
+  white-space: nowrap;
+}
+
+.badge-primary {
+  background: rgba(247, 165, 36, 0.1);
+  color: var(--primary);
+  border: 1px solid rgba(247, 165, 36, 0.2);
+}
+
+.badge-secondary {
+  background: var(--muted);
+  color: var(--muted-foreground);
+}
+
+.badge-level {
+  background: rgba(25, 36, 65, 0.1);
+  color: var(--secondary);
+  border: 1px solid rgba(25, 36, 65, 0.2);
+}
+
+.badge-category {
+  background: rgba(247, 165, 36, 0.1);
+  color: var(--primary);
+  border: 1px solid rgba(247, 165, 36, 0.2);
+}
+
+/* Loading Screen */
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--secondary), #0f1419);
+  color: white;
+  opacity: 1;
+  transition: opacity 0.8s ease-out;
+}
+
+.loading-screen.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loading-content {
+  text-align: center;
+}
+
+.logo-animation {
+  margin-bottom: 2rem;
+}
+
+.icon-display {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  animation: pulse 1s infinite;
+}
+
+.loading-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.loading-subtitle {
+  font-size: 1.25rem;
+  color: var(--primary);
+  transition: var(--transition);
+}
+
+.loading-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: var(--primary);
+  opacity: 0.3;
+  transition: var(--transition);
+}
+
+.dot.active {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.loading-slogan {
+  font-size: 1.125rem;
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out 1s forwards;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: transparent;
+  transition: var(--transition);
+  padding: 1rem 0;
+}
+
+.header.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow);
+}
+
+.dark .header.scrolled {
+  background: rgba(25, 36, 65, 0.95);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo-icon {
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(135deg, var(--primary), #e6941f);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.logo-text h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.logo-text p {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.desktop-nav {
+  display: none;
+  align-items: center;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .desktop-nav {
+    display: flex;
+  }
+}
+
+.nav-link {
+  color: var(--foreground);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transition);
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: var(--transition);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  color: var(--foreground);
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.action-btn:hover {
+  background: var(--muted);
+}
+
+.search-container {
+  position: relative;
+}
+
+.search-form {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  padding: 0.5rem;
+  min-width: 250px;
+}
+
+.search-form input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  padding: 0.5rem;
+  color: var(--foreground);
+}
+
+.search-close {
+  background: transparent;
+  border: none;
+  color: var(--muted-foreground);
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.search-close:hover {
+  color: var(--foreground);
+}
+
+.mobile-menu-toggle {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+@media (min-width: 1024px) {
+  .mobile-menu-toggle {
+    display: none;
+  }
+}
+
+.mobile-menu-toggle span {
+  width: 20px;
+  height: 2px;
+  background: var(--foreground);
+  transition: var(--transition);
+}
+
+.mobile-menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+  margin-top: 1rem;
+}
+
+.mobile-menu.active {
+  display: flex;
+}
+
+.mobile-nav-link {
+  color: var(--foreground);
+  text-decoration: none;
+  padding: 0.75rem 0;
+  transition: var(--transition);
+}
+
+.mobile-nav-link:hover {
+  color: var(--primary);
+}
+
+/* Search Results */
+.search-results {
+  padding: 6rem 0 2rem;
+  background: var(--muted);
+}
+
+.search-results-content {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.search-result-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: var(--transition);
+}
+
+.search-result-item:hover {
+  box-shadow: var(--shadow);
+}
+
+.search-result-title {
+  font-size: 1.25rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.search-result-desc {
+  color: var(--muted-foreground);
+  margin-bottom: 1rem;
+}
+
+.search-result-link {
+  color: var(--primary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.search-result-link:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--secondary), #0f1419);
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.2;
+  animation: slowZoom 20s ease-in-out infinite alternate;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(25, 36, 65, 0.8), rgba(15, 20, 25, 0.9));
+}
+
+@keyframes slowZoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
+}
+
+.floating-elements {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.floating-particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--primary);
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px);
+    opacity: 0.3;
+  }
+  50% { 
+    transform: translateY(-20px);
+    opacity: 0.8;
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 72rem;
+  padding: 0 1rem;
+}
+
+.hero-logo {
+  margin-bottom: 2rem;
+  animation: slideUp 1s ease-out 0.2s both;
+}
+
+.hero-logo-icon {
+  width: 8rem;
+  height: 8rem;
+  background: linear-gradient(135deg, var(--primary), #e6941f);
+  border-radius: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 3.75rem;
+  font-weight: 700;
+  color: white;
+  box-shadow: var(--shadow-xl);
+  transition: var(--transition);
+}
+
+.hero-logo-icon:hover {
+  transform: scale(1.05) rotate(5deg);
+}
+
+.hero-title {
+  font-size: clamp(4rem, 12vw, 9rem);
+  font-weight: 900;
+  margin-bottom: 1rem;
+  letter-spacing: -0.05em;
+  animation: slideUp 1s ease-out 0.4s both;
+}
+
+.hero-subtitle {
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  color: var(--primary);
+  margin-bottom: 1rem;
+  animation: slideUp 1s ease-out 0.6s both;
+}
+
+.hero-slogan {
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 2rem;
+  animation: slideUp 1s ease-out 0.8s both;
+}
+
+.hero-search {
+  max-width: 32rem;
+  margin: 0 auto 2rem;
+  position: relative;
+  animation: slideUp 1s ease-out 1s both;
+}
+
+.hero-search input {
+  width: 100%;
+  padding: 1rem 1.5rem 1rem 1.5rem;
+  padding-right: 4rem;
+  font-size: 1.125rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  color: white;
+  outline: none;
+  transition: var(--transition);
+}
+
+.hero-search input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.hero-search input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(247, 165, 36, 0.1);
+}
+
+.search-submit {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--primary);
+  border: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  color: white;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-submit:hover {
+  background: #e6941f;
+  transform: translateY(-50%) scale(1.05);
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+  animation: slideUp 1s ease-out 1.2s both;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  max-width: 64rem;
+  margin: 0 auto;
+  animation: slideUp 1s ease-out 1.4s both;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
+}
+
+.stat-icon {
+  width: 2rem;
+  height: 2rem;
+  color: var(--primary);
+  margin: 0 auto 0.75rem;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  animation: bounce 2s infinite;
+}
+
+.scroll-mouse {
+  width: 1.5rem;
+  height: 2.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 0.75rem;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.scroll-wheel {
+  width: 0.25rem;
+  height: 0.75rem;
+  background: var(--primary);
+  border-radius: 0.125rem;
+  margin-top: 0.5rem;
+  animation: scroll 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(10px); }
+}
+
+@keyframes scroll {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(16px); opacity: 0; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section Styles */
+section {
+  padding: 5rem 0;
+  position: relative;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.section-header h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--foreground);
+}
+
+.section-header p {
+  font-size: 1.25rem;
+  color: var(--muted-foreground);
+  max-width: 48rem;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* About Section */
+.about {
+  background: var(--background);
+}
+
+.mission-vision {
+  display: grid;
+  gap: 3rem;
+  margin-bottom: 5rem;
+}
+
+@media (min-width: 1024px) {
+  .mission-vision {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.mission-card,
+.vision-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.vision-card {
+  animation: slideInRight 0.8s ease-out;
+}
+
+.mission-card:hover,
+.vision-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.card-icon {
+  width: 2rem;
+  height: 2rem;
+  color: var(--primary);
+  margin-right: 0.75rem;
+}
+
+.card-header h3 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.mission-list {
+  list-style: none;
+  margin-top: 1.5rem;
+}
+
+.mission-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.list-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--primary);
+  margin-right: 0.75rem;
+  flex-shrink: 0;
+}
+
+.vision-quote {
+  background: linear-gradient(135deg, var(--primary), #e6941f);
+  color: white;
+  padding: 1rem;
+  border-radius: var(--radius);
+  font-style: italic;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.values {
+  margin-bottom: 5rem;
+}
+
+.values h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--foreground);
+}
+
+.values-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.value-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.value-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.value-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 0.75rem;
+}
+
+.value-card p {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.timeline {
+  margin-bottom: 5rem;
+}
+
+.timeline h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--foreground);
+}
+
+.timeline-container {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--primary), var(--secondary));
+  transform: translateX(-50%);
+}
+
+@media (max-width: 768px) {
+  .timeline-line {
+    left: 2rem;
+  }
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+  display: flex;
+  align-items: center;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+  margin-left: auto;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .timeline-item:nth-child(even) .timeline-content {
+    margin-left: 0;
+    text-align: left;
+    margin-left: 4rem;
+  }
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: var(--primary);
+  border-radius: 50%;
+  border: 4px solid var(--background);
+  transform: translateX(-50%);
+  box-shadow: var(--shadow);
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .timeline-dot {
+    left: 2rem;
+  }
+}
+
+.timeline-content {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  max-width: 350px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+@media (max-width: 768px) {
+  .timeline-content {
+    margin-left: 4rem;
+    max-width: none;
+  }
+}
+
+.timeline-content:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.timeline-year {
+  background: linear-gradient(135deg, var(--primary), #e6941f);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+}
+
+.timeline-content h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content p {
+  color: var(--muted-foreground);
+}
+
+.recognition {
+  background: linear-gradient(135deg, var(--secondary), #0f1419);
+  border-radius: 1.5rem;
+  padding: 3rem;
+  text-align: center;
+  color: white;
+}
+
+.recognition-icon {
+  width: 4rem;
+  height: 4rem;
+  color: var(--primary);
+  margin: 0 auto 1.5rem;
+}
+
+.recognition h3 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.recognition p {
+  font-size: 1.25rem;
+  opacity: 0.8;
+  margin-bottom: 2rem;
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Olympiad Section */
+.olympiad {
+  background: var(--muted);
+}
+
+.countdown-container {
+  background: linear-gradient(135deg, var(--secondary), #0f1419);
+  border-radius: 1.5rem;
+  padding: 3rem;
+  text-align: center;
+  color: white;
+  margin-bottom: 4rem;
+}
+
+.countdown-container h3 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.5rem;
+  max-width: 32rem;
+  margin: 0 auto 2rem;
+}
+
+.countdown-item {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: var(--transition);
+}
+
+.countdown-item:hover {
+  transform: scale(1.05);
+}
+
+.countdown-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.countdown-label {
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: capitalize;
+}
+
+.upcoming-olympiads {
+  margin-bottom: 4rem;
+}
+
+.upcoming-olympiads h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--foreground);
+}
+
+.olympiad-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+.olympiad-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+}
+
+.olympiad-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
+}
+
+.olympiad-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.olympiad-badges {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.olympiad-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 1rem;
+}
+
+.olympiad-details {
+  margin-bottom: 1.5rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  color: var(--muted-foreground);
+  margin-bottom: 0.5rem;
+}
+
+.detail-item .icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--primary);
+  margin-right: 0.75rem;
+}
+
+.leaderboard-section {
+  display: grid;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+@media (min-width: 1024px) {
+  .leaderboard-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.leaderboard,
+.achievements {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.leaderboard h3,
+.achievements h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.leaderboard h3 .icon,
+.achievements h3 .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--primary);
+  margin-right: 0.75rem;
+}
+
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.leaderboard-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background: var(--muted);
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.leaderboard-item:hover {
+  transform: scale(1.02);
+}
+
+.performer-info {
+  display: flex;
+  align-items: center;
+}
+
+.performer-avatar {
+  font-size: 2.5rem;
+  margin-right: 1rem;
+}
+
+.performer-name {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.performer-country {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.rank {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-right: 1rem;
+  color: white;
+}
+
+.rank.gold {
+  background: linear-gradient(135deg, #ffd700, #ffed4a);
+  color: #8b5a00;
+}
+
+.rank.silver {
+  background: linear-gradient(135deg, #c0c0c0, #e2e8f0);
+  color: #4a5568;
+}
+
+.rank.bronze {
+  background: linear-gradient(135deg, #cd7f32, #d69e2e);
+  color: #744210;
+}
+
+.rank:not(.gold):not(.silver):not(.bronze) {
+  background: var(--muted);
+  color: var(--muted-foreground);
+}
+
+.performer-score {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.achievement-card {
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, rgba(247, 165, 36, 0.1), rgba(247, 165, 36, 0.05));
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.achievement-card:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, rgba(247, 165, 36, 0.2), rgba(247, 165, 36, 0.1));
+}
+
+.achievement-icon {
+  font-size: 1.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.achievement-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 0.25rem;
+}
+
+.achievement-desc {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.progress-section {
+  padding: 1rem;
+  background: var(--muted);
+  border-radius: var(--radius);
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.progress-info span:first-child {
+  font-size: 0.875rem;
+  color: var(--foreground);
+}
+
+.progress-value {
+  font-size: 0.875rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.progress-bar {
+  height: 0.5rem;
+  background: rgba(247, 165, 36, 0.2);
+  border-radius: 0.25rem;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), #e6941f);
+  border-radius: 0.25rem;
+  transition: width 0.3s ease;
+}
+
+.olympiad-cta {
+  background: linear-gradient(135deg, var(--primary), #e6941f);
+  border-radius: 1.5rem;
+  padding: 3rem;
+  text-align: center;
+  color: white;
+}
+
+.cta-icon {
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1.5rem;
+}
+
+.olympiad-cta h3 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.olympiad-cta p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+  max-width: 32rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* Academy Section */
+.academy {
+  background: var(--background);
+}
+
+.academy-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.academy-stats .stat-card {
+  background: var(--muted);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.academy-stats .stat-card:hover {
+  transform: scale(1.05);
+}
+
+.academy-stats .stat-number {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.academy-stats .stat-label {
+  color: var(--muted-foreground);
+}
+
+.course-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--muted);
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+.course-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-btn {
+  background: transparent;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  color: var(--muted-foreground);
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--primary);
+  color: white;
+}
+
+.filter-btn .count {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+}
+
+.view-toggle {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.view-btn {
+  background: transparent;
+  border: none;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  color: var(--muted-foreground);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.view-btn:hover,
+.view-btn.active {
+  background: var(--primary);
+  color: white;
+}
+
+.course-grid {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.course-grid.grid-view {
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+.course-grid.list-view {
+  grid-template-columns: 1fr;
+}
+
+.course-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
+}
+
+.course-grid.list-view .course-card {
+  display: flex;
+}
+
+.course-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.course-grid.grid-view .course-image {
+  height: 12rem;
+}
+
+.course-grid.list-view .course-image {
+  width: 33.333%;
+  height: auto;
+}
+
+.course-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition);
+}
+
+.course-card:hover .course-image img {
+  transform: scale(1.1);
+}
+
+.course-badges {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.course-price {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  color: white;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.course-content {
+  padding: 1.5rem;
+}
+
+.course-grid.list-view .course-content {
+  flex: 1;
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.course-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.star {
+  width: 1rem;
+  height: 1rem;
+  color: #fbbf24;
+}
+
+.course-rating span {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.course-content h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 0.5rem;
+}
+
+.course-content p {
+  color: var(--muted-foreground);
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.course-details {
+  margin-bottom: 1rem;
+}
+
+.course-details .detail-item {
+  display: flex;
+  align-items: center;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.course-details .detail-item .icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--primary);
+  margin-right: 0.5rem;
+}
+
+.course-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.instructor {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.certificate-icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--primary);
+}
+
+.learning-paths {
+  margin-bottom: 4rem;
+}
+
+.learning-paths h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--foreground);
+}
+
+.paths-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.path-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+}
+
+.path-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.path-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.path-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 1rem;
+}
+
+.path-details {
+  margin-bottom: 1.5rem;
+}
+
+.path-details .detail-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.path-details .detail-item .icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--primary);
+  margin-right: 0.5rem;
+}
+
+.academy-cta {
+  background: linear-gradient(135deg, var(--secondary), #0f1419);
+  border-radius: 1.5rem;
+  padding: 3rem;
+  text-align: center;
+  color: white;
+}
+
+.academy-cta .cta-icon {
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1.5rem;
+}
+
+.academy-cta h3 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.academy-cta p {
+  font-size: 1.25rem;
+  opacity: 0.8;
+  margin-bottom: 2rem;
+  max-width: 32rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Contact Section */
+.contact {
+  background: var(--muted);
+}
+
+.form-selector {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 0.5rem;
+  box-shadow: var(--shadow);
+  max-width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.form-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius);
+  color: var(--muted-foreground);
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.form-tab:hover,
+.form-tab.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.form-tab .icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.forms-container {
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.form-card {
+  display: none;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.form-card.active {
+  display: block;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.form-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.form-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--primary);
+  margin-right: 0.75rem;
+}
+
+.form-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.form-header p {
+  color: var(--muted-foreground);
+  margin-top: 0.5rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.form-section h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  color: var(--foreground);
+  margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--background);
+  color: var(--foreground);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(247, 165, 36, 0.1);
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.radio-group,
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.radio-label,
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: normal !important;
+}
+
+.radio-label input[type="radio"],
+.checkbox-label input[type="checkbox"] {
+  display: none;
+}
+
+.radio-custom,
+.checkbox-custom {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--border);
+  margin-right: 0.75rem;
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.radio-custom {
+  border-radius: 50%;
+}
+
+.checkbox-custom {
+  border-radius: 0.25rem;
+}
+
+.radio-label input[type="radio"]:checked + .radio-custom {
+  border-color: var(--primary);
+  background: var(--primary);
+  position: relative;
+}
+
+.radio-label input[type="radio"]:checked + .radio-custom::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  background: white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkbox-custom {
+  border-color: var(--primary);
+  background: var(--primary);
+  position: relative;
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkbox-custom::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transform: translate(-50%, -50%);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1rem 2rem;
+  margin-top: 1rem;
+  position: relative;
+}
+
+.btn-loading {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Footer */
+.footer {
+  background: var(--secondary);
+  color: white;
+  padding: 3rem 0;
+}
+
+.footer-content {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .footer-content {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+  }
+}
+
+.footer-brand {
+  margin-bottom: 1rem;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.footer-logo-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: linear-gradient(135deg, var(--primary), #e6941f);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+}
+
+.footer-logo h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.footer-brand p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.footer-slogan {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.875rem;
+}
+
+.footer-links h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-links ul li a:hover {
+  color: var(--primary);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 2rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 1rem;
+}
+
+.footer-bottom-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-bottom-links a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-bottom-links a:hover {
+  color: var(--primary);
+}
+
+/* Toast Notifications */
+.toast-container {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.toast {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.5rem;
+  box-shadow: var(--shadow-lg);
+  min-width: 300px;
+  animation: slideInRight 0.3s ease-out;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.toast.success {
+  border-left: 4px solid #10b981;
+}
+
+.toast.error {
+  border-left: 4px solid #ef4444;
+}
+
+.toast-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.toast.success .toast-icon {
+  color: #10b981;
+}
+
+.toast.error .toast-icon {
+  color: #ef4444;
+}
+
+.toast-message {
+  flex: 1;
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+.toast-close {
+  background: transparent;
+  border: none;
+  color: var(--muted-foreground);
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  transition: var(--transition);
+}
+
+.toast-close:hover {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-cta {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .countdown {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .olympiad-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .course-grid.grid-view {
+    grid-template-columns: 1fr;
+  }
+  
+  .course-grid.list-view .course-card {
+    flex-direction: column;
+  }
+  
+  .course-grid.list-view .course-image {
+    width: 100%;
+    height: 12rem;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-selector {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .form-tab {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 0.5rem;
+  }
+  
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .hero-slogan {
+    font-size: 1.5rem;
+  }
+  
+  .section-header h2 {
+    font-size: 2rem;
+  }
+  
+  .countdown-number {
+    font-size: 1.5rem;
+  }
+  
+  .stat-card {
+    padding: 1rem;
+  }
+  
+  .form-card {
+    padding: 1rem;
+  }
+}
+
+/* Scroll Animations */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-on-scroll.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e6941f;
+}
+
+/* Print Styles */
+@media print {
+  .header,
+  .footer,
+  .floating-elements,
+  .scroll-indicator,
+  .toast-container {
+    display: none !important;
+  }
+  
+  .hero {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+  
+  section {
+    padding: 1rem 0;
+    break-inside: avoid;
+  }
+}
+</style>
+    <script>
+        // Global Variables
+let darkMode = false;
+let currentFormTab = 'contact';
+let currentCourseFilter = 'all';
+let currentViewMode = 'grid';
+let countdownInterval;
+let floatingParticlesInterval;
+
+// Telegram Bot Configuration
+const TELEGRAM_BOT_TOKEN = '8470558641:AAGZk_MYe-EamA8W5Bbr6qEgFFogUXjC0JE';
+const TELEGRAM_CHAT_ID = '6325688361';
+
+// DOM Elements
+const loadingScreen = document.getElementById('loading-screen');
+const mainContent = document.getElementById('main-content');
+const header = document.getElementById('header');
+const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+const mobileMenu = document.getElementById('mobile-menu');
+const darkModeToggle = document.getElementById('dark-mode-toggle');
+const searchBtn = document.getElementById('search-btn');
+const searchForm = document.getElementById('search-form');
+const searchInput = document.getElementById('search-input');
+const searchClose = document.getElementById('search-close');
+const heroSearchForm = document.getElementById('hero-search-form');
+const heroSearchInput = document.getElementById('hero-search-input');
+const searchResults = document.getElementById('search-results');
+const clearSearchBtn = document.getElementById('clear-search');
+
+// Utility Functions
+function $(selector) {
+    return document.querySelector(selector);
+}
+
+function $$(selector) {
+    return document.querySelectorAll(selector);
+}
+
+function showToast(message, type = 'success') {
+    const toastContainer = $('#toast-container');
+    const toast = document.createElement('div');
+    toast.className = `toast ${type}`;
+    
+    const iconSvg = type === 'success' 
+        ? '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20,6 9,17 4,12"></polyline></svg>'
+        : '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>';
+    
+    toast.innerHTML = `
+        ${iconSvg}
+        <div class="toast-message">${message}</div>
+        <button class="toast-close">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+    `;
+    
+    toastContainer.appendChild(toast);
+    
+    // Close button functionality
+    toast.querySelector('.toast-close').addEventListener('click', () => {
+        toast.remove();
+    });
+    
+    // Auto remove after 5 seconds
+    setTimeout(() => {
+        if (toast.parentNode) {
+            toast.remove();
+        }
+    }, 5000);
+}
+
+function scrollToSection(sectionId) {
+    const element = document.getElementById(sectionId);
+    if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+    }
+}
+
+function createFloatingParticles() {
+    const heroSection = $('.hero');
+    const floatingElements = $('.floating-elements');
+    
+    if (!floatingElements) return;
+    
+    // Clear existing particles
+    floatingElements.innerHTML = '';
+    
+    // Create 20 floating particles
+    for (let i = 0; i < 20; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'floating-particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.top = Math.random() * 100 + '%';
+        particle.style.animationDelay = Math.random() * 2 + 's';
+        particle.style.animationDuration = (3 + Math.random() * 2) + 's';
+        floatingElements.appendChild(particle);
+    }
+}
+
+// Loading Screen
+function initLoadingScreen() {
+    const icons = ['🧪', '📊', '🎓', '🔬', '💻'];
+    const labels = ['Science', 'Math', 'Academy', 'Research', 'Technology'];
+    let currentIcon = 0;
+    
+    const loadingIcon = $('#loading-icon');
+    const loadingSubtitle = $('#loading-subtitle');
+    const dots = $$('.loading-dots .dot');
+    
+    const iconInterval = setInterval(() => {
+        currentIcon = (currentIcon + 1) % icons.length;
+        loadingIcon.textContent = icons[currentIcon];
+        loadingSubtitle.textContent = labels[currentIcon];
+        
+        // Update dots
+        dots.forEach((dot, index) => {
+            dot.classList.toggle('active', index === currentIcon);
+        });
+    }, 600);
+    
+    setTimeout(() => {
+        clearInterval(iconInterval);
+        loadingScreen.classList.add('fade-out');
+        
+        setTimeout(() => {
+            loadingScreen.style.display = 'none';
+            mainContent.classList.remove('hidden');
+            createFloatingParticles();
+            initScrollAnimations();
+        }, 800);
+    }, 4000);
+}
+
+// Dark Mode Toggle
+function initDarkMode() {
+    // Check for saved dark mode preference
+    darkMode = localStorage.getItem('darkMode') === 'true';
+    applyDarkMode();
+    
+    darkModeToggle.addEventListener('click', () => {
+        darkMode = !darkMode;
+        localStorage.setItem('darkMode', darkMode);
+        applyDarkMode();
+    });
+}
+
+function applyDarkMode() {
+    if (darkMode) {
+        document.documentElement.classList.add('dark');
+        $('#sun-icon').classList.add('hidden');
+        $('#moon-icon').classList.remove('hidden');
+    } else {
+        document.documentElement.classList.remove('dark');
+        $('#sun-icon').classList.remove('hidden');
+        $('#moon-icon').classList.add('hidden');
+    }
+}
+
+// Header Scroll Effect
+function initHeaderScroll() {
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+}
+
+// Mobile Menu
+function initMobileMenu() {
+    mobileMenuToggle.addEventListener('click', () => {
+        mobileMenuToggle.classList.toggle('active');
+        mobileMenu.classList.toggle('active');
+    });
+    
+    // Close mobile menu when clicking on links
+    $$('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenuToggle.classList.remove('active');
+            mobileMenu.classList.remove('active');
+        });
+    });
+}
+
+// Search Functionality
+function initSearch() {
+    const searchableContent = [
+        { title: 'SMART Academy Courses', type: 'academy', description: 'Comprehensive STEM courses' },
+        { title: 'Mathematics Olympiad', type: 'olympiad', description: 'International math competitions' },
+        { title: 'Science Competitions', type: 'olympiad', description: 'Science innovation challenges' },
+        { title: 'Research Programs', type: 'research', description: 'Academic research opportunities' },
+        { title: 'Technology Courses', type: 'academy', description: 'AI, ML, and programming courses' },
+        { title: 'Scholarship Applications', type: 'scholarship', description: 'Financial aid opportunities' },
+        { title: 'SMART Journal', type: 'journal', description: 'Academic publications and articles' },
+        { title: 'Start-Up Funding', type: 'startup', description: 'Entrepreneurship support' },
+        { title: 'Community Programs', type: 'community', description: 'SMARTverse community initiatives' }
+    ];
+    
+    function handleSearch(query) {
+        if (!query.trim()) return;
+        
+        const searchTerms = query.toLowerCase().split(' ');
+        const results = searchableContent.filter(item =>
+            searchTerms.some(term =>
+                item.title.toLowerCase().includes(term) ||
+                item.description.toLowerCase().includes(term) ||
+                item.type.toLowerCase().includes(term)
+            )
+        );
+        
+        displaySearchResults(query, results);
+        
+        // Scroll to relevant section if specific match found
+        if (results.length > 0) {
+            const firstResult = results[0];
+            let sectionId = 'about';
+            
+            if (firstResult.type === 'academy') sectionId = 'academy';
+            else if (firstResult.type === 'olympiad') sectionId = 'olympiad';
+            else if (firstResult.type === 'scholarship') sectionId = 'contact';
+            
+            setTimeout(() => {
+                scrollToSection(sectionId);
+            }, 100);
+        }
+    }
+    
+    function displaySearchResults(query, results) {
+        const resultsTitle = $('#search-results-title');
+        const resultsList = $('#search-results-list');
+        
+        resultsTitle.textContent = `Search Results for "${query}"`;
+        
+        resultsList.innerHTML = '';
+        
+        if (results.length === 0) {
+            resultsList.innerHTML = '<div class="text-center text-muted-foreground">No results found</div>';
+        } else {
+            results.forEach(result => {
+                const resultElement = document.createElement('div');
+                resultElement.className = 'search-result-item';
+                resultElement.innerHTML = `
+                    <h3 class="search-result-title">${result.title}</h3>
+                    <p class="search-result-desc">${result.description}</p>
+                    <button class="search-result-link" onclick="navigateToResult('${result.type}')">
+                        View ${result.type === 'academy' ? 'Academy' : result.type === 'olympiad' ? 'Olympiad' : 'Section'} →
+                    </button>
+                `;
+                resultsList.appendChild(resultElement);
+            });
+        }
+        
+        searchResults.classList.remove('hidden');
+        searchResults.scrollIntoView({ behavior: 'smooth' });
+    }
+    
+    // Header search
+    searchBtn.addEventListener('click', () => {
+        searchForm.classList.toggle('hidden');
+        if (!searchForm.classList.contains('hidden')) {
+            searchInput.focus();
+        }
+    });
+    
+    searchClose.addEventListener('click', () => {
+        searchForm.classList.add('hidden');
+        searchInput.value = '';
+    });
+    
+    searchInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter' && searchInput.value.trim()) {
+            handleSearch(searchInput.value);
+            searchForm.classList.add('hidden');
+        }
+    });
+    
+    // Hero search
+    heroSearchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (heroSearchInput.value.trim()) {
+            handleSearch(heroSearchInput.value);
+        }
+    });
+    
+    // Clear search
+    clearSearchBtn.addEventListener('click', () => {
+        searchResults.classList.add('hidden');
+        searchInput.value = '';
+        heroSearchInput.value = '';
+    });
+}
+
+// Global function for search result navigation
+function navigateToResult(type) {
+    searchResults.classList.add('hidden');
+    
+    let sectionId = 'about';
+    if (type === 'academy') sectionId = 'academy';
+    else if (type === 'olympiad') sectionId = 'olympiad';
+    else if (type === 'scholarship') sectionId = 'contact';
+    
+    setTimeout(() => {
+        scrollToSection(sectionId);
+    }, 300);
+}
+
+// Countdown Timer
+function initCountdown() {
+    let timeLeft = {
+        days: 15,
+        hours: 8,
+        minutes: 42,
+        seconds: 30
+    };
+    
+    const daysEl = $('#days');
+    const hoursEl = $('#hours');
+    const minutesEl = $('#minutes');
+    const secondsEl = $('#seconds');
+    
+    function updateCountdown() {
+        if (timeLeft.seconds > 0) {
+            timeLeft.seconds--;
+        } else if (timeLeft.minutes > 0) {
+            timeLeft.minutes--;
+            timeLeft.seconds = 59;
+        } else if (timeLeft.hours > 0) {
+            timeLeft.hours--;
+            timeLeft.minutes = 59;
+            timeLeft.seconds = 59;
+        } else if (timeLeft.days > 0) {
+            timeLeft.days--;
+            timeLeft.hours = 23;
+            timeLeft.minutes = 59;
+            timeLeft.seconds = 59;
+        }
+        
+        daysEl.textContent = timeLeft.days;
+        hoursEl.textContent = timeLeft.hours;
+        minutesEl.textContent = timeLeft.minutes;
+        secondsEl.textContent = timeLeft.seconds;
+    }
+    
+    countdownInterval = setInterval(updateCountdown, 1000);
+}
+
+// Course Filtering
+function initCourseFiltering() {
+    const filterBtns = $$('.filter-btn');
+    const viewBtns = $$('.view-btn');
+    const courseGrid = $('#course-grid');
+    const courseCards = $$('.course-card');
+    
+    // Filter functionality
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const filter = btn.dataset.filter;
+            
+            // Update active state
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            
+            currentCourseFilter = filter;
+            
+            // Filter courses
+            courseCards.forEach(card => {
+                const category = card.dataset.category;
+                if (filter === 'all' || category === filter) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // View toggle functionality
+    viewBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const view = btn.dataset.view;
+            
+            // Update active state
+            viewBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            
+            currentViewMode = view;
+            
+            // Update grid class
+            courseGrid.className = `course-grid ${view}-view`;
+        });
+    });
+}
+
+// Form Switching
+function initFormSwitching() {
+    const formTabs = $$('.form-tab');
+    const formCards = $$('.form-card');
+    
+    formTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            const formType = tab.dataset.form;
+            
+            // Update active tab
+            formTabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+            
+            // Show corresponding form
+            formCards.forEach(card => {
+                card.classList.remove('active');
+                if (card.id === `${formType}-form`) {
+                    card.classList.add('active');
+                }
+            });
+            
+            currentFormTab = formType;
+        });
+    });
+}
+
+// Telegram Integration
+async function sendToTelegram(message, formType) {
+    try {
+        const response = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                chat_id: TELEGRAM_CHAT_ID,
+                text: `📋 ${formType.toUpperCase()} FORM SUBMISSION\n\n${message}`,
+                parse_mode: 'HTML'
+            }),
+        });
+
+        if (response.ok) {
+            showToast('Form submitted successfully!', 'success');
+            return true;
+        } else {
+            throw new Error('Failed to send message');
+        }
+    } catch (error) {
+        showToast('Failed to submit form. Please try again.', 'error');
+        console.error('Telegram API error:', error);
+        return false;
+    }
+}
+
+// Form Submissions
+function initFormSubmissions() {
+    // Contact Form
+    const contactForm = $('#contactForm');
+    contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const submitBtn = contactForm.querySelector('.submit-btn');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const btnLoading = submitBtn.querySelector('.btn-loading');
+        
+        // Show loading state
+        submitBtn.disabled = true;
+        btnText.classList.add('hidden');
+        btnLoading.classList.remove('hidden');
+        
+        const formData = new FormData(contactForm);
+        const data = Object.fromEntries(formData.entries());
+        
+        const message = `
+<b>Contact Form Submission</b>
+
+<b>Name:</b> ${data.name}
+<b>Email:</b> ${data.email}
+<b>Phone:</b> ${data.phone || 'Not provided'}
+<b>Subject:</b> ${data.subject}
+
+<b>Message:</b>
+${data.message}
+
+<b>Submission Time:</b> ${new Date().toLocaleString()}
+        `;
+        
+        const success = await sendToTelegram(message, 'CONTACT');
+        
+        if (success) {
+            contactForm.reset();
+        }
+        
+        // Hide loading state
+        submitBtn.disabled = false;
+        btnText.classList.remove('hidden');
+        btnLoading.classList.add('hidden');
+    });
+    
+    // Feedback Form
+    const feedbackForm = $('#feedbackForm');
+    feedbackForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const submitBtn = feedbackForm.querySelector('.submit-btn');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const btnLoading = submitBtn.querySelector('.btn-loading');
+        
+        // Show loading state
+        submitBtn.disabled = true;
+        btnText.classList.add('hidden');
+        btnLoading.classList.remove('hidden');
+        
+        const formData = new FormData(feedbackForm);
+        const data = Object.fromEntries(formData.entries());
+        
+        const message = `
+<b>Feedback Form Submission</b>
+
+<b>Name:</b> ${data.name}
+<b>Email:</b> ${data.email}
+<b>Rating:</b> ${data.rating}/5 stars
+<b>Category:</b> ${data.category}
+<b>Would Recommend:</b> ${data.recommend}
+
+<b>Feedback:</b>
+${data.feedback}
+
+<b>Submission Time:</b> ${new Date().toLocaleString()}
+        `;
+        
+        const success = await sendToTelegram(message, 'FEEDBACK');
+        
+        if (success) {
+            feedbackForm.reset();
+        }
+        
+        // Hide loading state
+        submitBtn.disabled = false;
+        btnText.classList.remove('hidden');
+        btnLoading.classList.add('hidden');
+    });
+    
+    // Scholarship Form
+    const scholarshipForm = $('#scholarshipForm');
+    scholarshipForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const submitBtn = scholarshipForm.querySelector('.submit-btn');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const btnLoading = submitBtn.querySelector('.btn-loading');
+        
+        // Show loading state
+        submitBtn.disabled = true;
+        btnText.classList.add('hidden');
+        btnLoading.classList.remove('hidden');
+        
+        const formData = new FormData(scholarshipForm);
+        const data = Object.fromEntries(formData.entries());
+        
+        const message = `
+<b>Scholarship Application Submission</b>
+
+<b>PERSONAL INFORMATION</b>
+<b>Name:</b> ${data.firstName} ${data.lastName}
+<b>Email:</b> ${data.email}
+<b>Phone:</b> ${data.phone}
+<b>Date of Birth:</b> ${data.dateOfBirth}
+<b>Nationality:</b> ${data.nationality}
+
+<b>ACADEMIC INFORMATION</b>
+<b>Education Level:</b> ${data.educationLevel}
+<b>Institution:</b> ${data.institution}
+<b>GPA:</b> ${data.gpa}
+<b>Field of Study:</b> ${data.fieldOfStudy}
+
+<b>ESSAYS</b>
+<b>Motivation:</b> ${data.motivation.substring(0, 200)}...
+<b>Goals:</b> ${data.goals.substring(0, 200)}...
+
+<b>Submission Time:</b> ${new Date().toLocaleString()}
+        `;
+        
+        const success = await sendToTelegram(message, 'SCHOLARSHIP');
+        
+        if (success) {
+            scholarshipForm.reset();
+        }
+        
+        // Hide loading state
+        submitBtn.disabled = false;
+        btnText.classList.remove('hidden');
+        btnLoading.classList.add('hidden');
+    });
+}
+
+// Scroll Animations
+function initScrollAnimations() {
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animated');
+            }
+        });
+    }, observerOptions);
+    
+    // Add animation class to elements
+    const elementsToAnimate = [
+        '.section-header',
+        '.mission-card',
+        '.vision-card',
+        '.value-card',
+        '.timeline-item',
+        '.olympiad-card',
+        '.course-card',
+        '.path-card'
+    ];
+    
+    elementsToAnimate.forEach(selector => {
+        $$(selector).forEach(element => {
+            element.classList.add('animate-on-scroll');
+            observer.observe(element);
+        });
+    });
+}
+
+// Navigation Links
+function initNavigation() {
+    const navLinks = $$('.nav-link, .mobile-nav-link');
+    
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const href = link.getAttribute('href');
+            if (href.startsWith('#')) {
+                const sectionId = href.substring(1);
+                scrollToSection(sectionId);
+            }
+        });
+    });
+}
+
+// Smooth Scrolling for all internal links
+function initSmoothScrolling() {
+    $$('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const targetId = link.getAttribute('href').substring(1);
+            const targetElement = document.getElementById(targetId);
+            
+            if (targetElement) {
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+}
+
+// Course Card Interactions
+function initCourseInteractions() {
+    const courseCards = $$('.course-card');
+    
+    courseCards.forEach(card => {
+        card.addEventListener('mouseenter', () => {
+            card.style.transform = 'translateY(-10px) scale(1.02)';
+        });
+        
+        card.addEventListener('mouseleave', () => {
+            card.style.transform = 'translateY(0) scale(1)';
+        });
+    });
+}
+
+// Parallax Effect for Hero Section
+function initParallax() {
+    const heroBackground = $('.hero-bg-image');
+    
+    window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        const parallax = scrolled * 0.5;
+        
+        if (heroBackground) {
+            heroBackground.style.transform = `translateY(${parallax}px)`;
+        }
+    });
+}
+
+// Statistics Counter Animation
+function initStatsCounter() {
+    const statNumbers = $$('.stat-number');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const target = entry.target;
+                const finalValue = target.textContent.replace(/[^\d]/g, '');
+                animateCounter(target, 0, parseInt(finalValue), 2000);
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    statNumbers.forEach(stat => {
+        observer.observe(stat);
+    });
+}
+
+function animateCounter(element, start, end, duration) {
+    const range = end - start;
+    const increment = range / (duration / 16);
+    let current = start;
+    
+    const timer = setInterval(() => {
+        current += increment;
+        if (current >= end) {
+            current = end;
+            clearInterval(timer);
+        }
+        
+        const suffix = element.textContent.replace(/[\d,]/g, '');
+        element.textContent = Math.floor(current).toLocaleString() + suffix;
+    }, 16);
+}
+
+// Progress Bar Animation
+function initProgressBars() {
+    const progressBars = $$('.progress-fill');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const progressBar = entry.target;
+                const width = progressBar.style.width;
+                progressBar.style.width = '0%';
+                setTimeout(() => {
+                    progressBar.style.width = width;
+                }, 100);
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    progressBars.forEach(bar => {
+        observer.observe(bar);
+    });
+}
+
+// Typewriter Effect for Hero Title
+function initTypewriter() {
+    const heroTitle = $('.hero-title');
+    if (!heroTitle) return;
+    
+    const text = 'SMART';
+    const speed = 200;
+    let i = 0;
+    
+    heroTitle.textContent = '';
+    
+    function typeWriter() {
+        if (i < text.length) {
+            heroTitle.textContent += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, speed);
+        }
+    }
+    
+    setTimeout(typeWriter, 1000);
+}
+
+// Lazy Loading for Images
+function initLazyLoading() {
+    const images = $$('img[data-src]');
+    
+    const imageObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const img = entry.target;
+                img.src = img.dataset.src;
+                img.classList.remove('lazy');
+                imageObserver.unobserve(img);
+            }
+        });
+    });
+    
+    images.forEach(img => {
+        imageObserver.observe(img);
+    });
+}
+
+// Form Validation Enhancement
+function initFormValidation() {
+    const forms = $$('form');
+    
+    forms.forEach(form => {
+        const inputs = form.querySelectorAll('input, textarea, select');
+        
+        inputs.forEach(input => {
+            input.addEventListener('blur', () => {
+                validateField(input);
+            });
+            
+            input.addEventListener('input', () => {
+                if (input.classList.contains('error')) {
+                    validateField(input);
+                }
+            });
+        });
+    });
+}
+
+function validateField(field) {
+    const value = field.value.trim();
+    const isRequired = field.hasAttribute('required');
+    const type = field.type;
+    
+    // Remove existing error state
+    field.classList.remove('error');
+    const existingError = field.parentNode.querySelector('.error-message');
+    if (existingError) {
+        existingError.remove();
+    }
+    
+    // Check if required field is empty
+    if (isRequired && !value) {
+        showFieldError(field, 'This field is required');
+        return false;
+    }
+    
+    // Email validation
+    if (type === 'email' && value) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(value)) {
+            showFieldError(field, 'Please enter a valid email address');
+            return false;
+        }
+    }
+    
+    // Phone validation
+    if (type === 'tel' && value) {
+        const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
+        if (!phoneRegex.test(value.replace(/[\s\-\(\)]/g, ''))) {
+            showFieldError(field, 'Please enter a valid phone number');
+            return false;
+        }
+    }
+    
+    return true;
+}
+
+function showFieldError(field, message) {
+    field.classList.add('error');
+    
+    const errorDiv = document.createElement('div');
+    errorDiv.className = 'error-message';
+    errorDiv.textContent = message;
+    errorDiv.style.color = '#ef4444';
+    errorDiv.style.fontSize = '0.875rem';
+    errorDiv.style.marginTop = '0.25rem';
+    
+    field.parentNode.appendChild(errorDiv);
+}
+
+// Keyboard Navigation
+function initKeyboardNavigation() {
+    document.addEventListener('keydown', (e) => {
+        // Escape key closes modals and menus
+        if (e.key === 'Escape') {
+            // Close mobile menu
+            if (mobileMenu.classList.contains('active')) {
+                mobileMenuToggle.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            }
+            
+            // Close search form
+            if (!searchForm.classList.contains('hidden')) {
+                searchForm.classList.add('hidden');
+            }
+            
+            // Clear search results
+            if (!searchResults.classList.contains('hidden')) {
+                searchResults.classList.add('hidden');
+            }
+        }
+        
+        // Ctrl/Cmd + K opens search
+        if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+            e.preventDefault();
+            searchForm.classList.remove('hidden');
+            searchInput.focus();
+        }
+    });
+}
+
+// Error Handling
+function initErrorHandling() {
+    window.addEventListener('error', (e) => {
+        console.error('JavaScript Error:', e.error);
+        showToast('An error occurred. Please refresh the page.', 'error');
+    });
+    
+    window.addEventListener('unhandledrejection', (e) => {
+        console.error('Unhandled Promise Rejection:', e.reason);
+        showToast('A network error occurred. Please try again.', 'error');
+    });
+}
+
+// Performance Monitoring
+function initPerformanceMonitoring() {
+    if ('performance' in window) {
+        window.addEventListener('load', () => {
+            const perfData = performance.timing;
+            const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
+            console.log(`Page loaded in ${pageLoadTime}ms`);
+        });
+    }
+}
+
+// Initialize all features when DOM is loaded
+document.addEventListener('DOMContentLoaded', () => {
+    initLoadingScreen();
+    initDarkMode();
+    initHeaderScroll();
+    initMobileMenu();
+    initSearch();
+    initCountdown();
+    initCourseFiltering();
+    initFormSwitching();
+    initFormSubmissions();
+    initNavigation();
+    initSmoothScrolling();
+    initCourseInteractions();
+    initParallax();
+    initStatsCounter();
+    initProgressBars();
+    initLazyLoading();
+    initFormValidation();
+    initKeyboardNavigation();
+    initErrorHandling();
+    initPerformanceMonitoring();
+});
+
+// Initialize when page is fully loaded
+window.addEventListener('load', () => {
+    // Additional initialization that requires full page load
+    console.log('SMART website fully loaded');
+});
+
+// Clean up intervals when page is unloaded
+window.addEventListener('beforeunload', () => {
+    if (countdownInterval) {
+        clearInterval(countdownInterval);
+    }
+    if (floatingParticlesInterval) {
+        clearInterval(floatingParticlesInterval);
+    }
+});
+
+// Global functions for inline event handlers
+window.scrollToSection = scrollToSection;
+window.navigateToResult = navigateToResult;
+    </script>
+</body>
+</html>

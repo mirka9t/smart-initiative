@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Table Layout – Registration</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="frame">
+    <!-- ЕДИНАЯ таблица с общими линиями -->
+    <table class="grid">
+      <colgroup>
+        <col style="width:220px" />
+        <col />
+        <col style="width:300px" />
+        <col style="width:380px" />
+      </colgroup>
+
+      <!-- Ряд 1 -->
+      <tr>
+        <!-- Левый столбик: верхний блок "Table" -->
+        <td class="cell">
+          <div class="pad center">Table</div>
+        </td>
+
+        <!-- Центральная большая область с иллюстрацией (тянется на 3 ряда) -->
+        <td class="cell" rowspan="3">
+          <div class="canvas center">
+            <img class="team-illu"
+                 src="https://images.unsplash.com/photo-1600880292089-90e7e86ef8b6?q=80&w=800&auto=format&fit=crop"
+                 alt="team"/>
+          </div>
+        </td>
+
+        <!-- Средний-правый стек: верхний синий блок -->
+        <td class="cell">
+          <div class="block blue"></div>
+        </td>
+
+        <!-- Правый столбик: карточка формы (тянется на 3 ряда) -->
+        <td class="cell" rowspan="3" valign="top">
+          <div class="form-card" aria-labelledby="regTitle">
+            <h2 id="regTitle" class="form-title">enter your username</h2>
+            <input type="text" placeholder="enter your username" />
+
+            <h2 class="form-title">enter your email</h2>
+            <input type="email" placeholder="enter your email" />
+
+            <h2 class="form-title">enter your password</h2>
+            <input type="password" placeholder="enter your password" minlength="6" />
+
+            <div class="select-wrap">
+              <select>
+                <option value="" disabled selected>choose your country</option>
+                <option>Uzbekistan</option>
+                <option>Russia</option>
+                <option>United States</option>
+                <option>Germany</option>
+                <option>Türkiye</option>
+              </select>
+            </div>
+
+            <button class="btn">register</button>
+          </div>
+        </td>
+      </tr>
+
+      <!-- Ряд 2 -->
+      <tr>
+        <!-- Левый столбик: средний текст -->
+        <td class="cell">
+          <div class="pad left-mid">
+            <p class="bold">Bold text with<br>monterrast font</p>
+          </div>
+        </td>
+
+        <!-- Средний-правый стек: белый блок с бейджем -->
+        <td class="cell">
+          <div class="block white center">
+            <span class="name-badge">beautiful bg with your name</span>
+          </div>
+        </td>
+      </tr>
+
+      <!-- Ряд 3 -->
+      <tr>
+        <!-- Левый столбик: нижний "table test" -->
+        <td class="cell">
+          <div class="pad center italic">table test</div>
+        </td>
+
+        <!-- Средний-правый стек: зелёный блок -->
+        <td class="cell">
+          <div class="block green"></div>
+        </td>
+      </tr>
+
+      <!-- Нижняя полоса -->
+      <tr>
+        <td class="cell banner-cell" colspan="4">
+          <div class="aqua-line"></div>
+          <div class="banner">you can make me!</div>
+          <div class="aqua-line"></div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <style>
+    /* Базовые */
+*{ box-sizing:border-box }
+html,body{ height:100% }
+body{
+  margin:0;
+  font-family:"Montserrat",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:#0f172a;
+}
+
+/* Внешняя рамка макета */
+.frame{
+  max-width:1280px;
+  margin:24px auto;
+  border:4px solid #000;
+  border-radius:8px;
+  padding:0; /* как на картинке — без внутренних отступов */
+}
+
+/* ЕДИНАЯ таблица: соединённые линии */
+.grid{
+  width:100%;
+  border-collapse:collapse;    /* <-- ключ: общие линии */
+  table-layout:fixed;
+}
+
+/* Общая сетка: чёрные границы у всех ячеек */
+.cell{
+  border:4px solid #000;
+  vertical-align:top;
+}
+
+/* Внутренние контейнеры для отступов */
+.pad{ padding:18px }
+.center{ display:grid; place-items:center; text-align:center }
+.left-mid{ min-height:280px; display:flex; align-items:center }
+.italic{ font-style:italic }
+.bold{ font-weight:800; line-height:1.35 }
+
+/* Центральная картинка */
+.canvas{ height:640px }
+.team-illu{
+  max-width:360px; width:100%; height:auto;
+  border:4px solid #000; border-radius:6px;
+}
+
+/* Средний-правый стек блоков */
+.block{ height:120px }
+.block.blue{ background:#0b5fc6 }
+.block.white{ background:#fff; height:280px }
+.block.green{ background:#11b981; height:160px }
+
+/* Жёлтый бейдж */
+.name-badge{
+  display:inline-block;
+  background:#f8d458;
+  padding:8px 12px;
+  border-radius:10px;
+  font-weight:800;
+  border:4px solid #000;
+}
+
+/* Форма — единственный hover c тенью */
+.form-card{
+  background:#12bcd4;
+  margin:24px;
+  padding:24px;
+  border:4px solid #000;
+  border-radius:16px;
+  transition: box-shadow .25s ease, transform .2s ease;
+}
+.form-card:hover{
+  box-shadow: 0 20px 60px rgba(0,0,0,.28);  /* ТОЛЬКО здесь тень */
+  transform: translateY(-2px);
+}
+.form-title{
+  font-size:16px;
+  margin:6px 0 8px;
+  font-weight:800;
+  text-align:center;
+}
+
+/* Поля формы — как на картинке */
+input, select{
+  width:100%;
+  padding:10px 12px;
+  border:4px solid #000;
+  border-radius:6px;
+  font:inherit;
+  background:#fff;
+  margin-bottom:12px;
+}
+.select-wrap select{ border-color:#ef4444 } /* красная рамка у селекта */
+.btn{
+  display:block;
+  margin:12px auto 0;
+  background:#f8d458;
+  border:4px solid #000;
+  border-radius:6px;
+  padding:10px 22px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+/* Нижняя полоса */
+.banner-cell{ padding:0 }
+.aqua-line{ height:14px; background:#73e4ea; border-top:4px solid #000; border-bottom:4px solid #000 }
+.banner{
+  background:#11b981;
+  color:#003024;
+  text-align:center;
+  font-weight:800;
+  font-size:22px;
+  padding:16px 10px;
+  border-left:4px solid #000; border-right:4px solid #000;
+}
+
+/* Небольшой адаптив, без ломки таблицы */
+@media (max-width:1100px){
+  .team-illu{ max-width:300px }
+  .canvas{ height:520px }
+}
+
+  </style>
+</body>
+</html>

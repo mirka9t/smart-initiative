@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - SMART Academy</title>
+    <meta name="description" content="Meet the exceptional educators and researchers at SMART Academy.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-main" id="navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="nav-logo">
+                    <span class="logo-text">SMART</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="programs.html" class="nav-link">Programs</a>
+                <a href="team.html" class="nav-link active">Team</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-text">EN</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main style="padding-top: 70px;">
+        <!-- Header Section -->
+        <section class="hero-section" style="min-height: 60vh;">
+            <div class="hero-background">
+                <div class="hero-gradient"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content" style="text-align: center; max-width: 800px; margin: 0 auto;">
+                    <h1 class="hero-title" style="font-size: var(--font-size-4xl);">
+                        Meet Our <span class="title-highlight">Exceptional Team</span>
+                    </h1>
+                    <p class="hero-description">
+                        Our team consists of world-class educators, researchers, and mentors dedicated to nurturing the next generation of innovators and leaders in STEM fields.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Faculty Section -->
+        <section class="team-section" style="padding: var(--spacing-3xl) 0;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Faculty Members</h2>
+                    <p class="section-subtitle">
+                        Leading experts in their respective fields
+                    </p>
+                </div>
+                
+                <div class="team-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="team-member card-hover" data-member="sarah-johnson">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=400&h=400&fit=crop&crop=face" alt="Dr. Sarah Johnson">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Dr. Sarah Johnson</h3>
+                            <p class="member-role">Director of Mathematics</p>
+                            <p class="member-specialty">Number Theory, Combinatorics</p>
+                            <div class="member-stats" style="display: flex; justify-content: center; gap: 1rem; margin-top: 1rem;">
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">15+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Years Exp.</div>
+                                </div>
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">50+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Publications</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member card-hover" data-member="michael-chen">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face" alt="Prof. Michael Chen">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Prof. Michael Chen</h3>
+                            <p class="member-role">Head of Computer Science</p>
+                            <p class="member-specialty">AI, Machine Learning</p>
+                            <div class="member-stats" style="display: flex; justify-content: center; gap: 1rem; margin-top: 1rem;">
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">12+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Years Exp.</div>
+                                </div>
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">35+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Publications</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member card-hover" data-member="emily-davis">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face" alt="Dr. Emily Davis">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Dr. Emily Davis</h3>
+                            <p class="member-role">Physics Department</p>
+                            <p class="member-specialty">Quantum Physics, Astronomy</p>
+                            <div class="member-stats" style="display: flex; justify-content: center; gap: 1rem; margin-top: 1rem;">
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">10+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Years Exp.</div>
+                                </div>
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">40+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Publications</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member card-hover" data-member="david-wilson">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="Dr. David Wilson">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Dr. David Wilson</h3>
+                            <p class="member-role">Biology & Chemistry</p>
+                            <p class="member-specialty">Molecular Biology, Genetics</p>
+                            <div class="member-stats" style="display: flex; justify-content: center; gap: 1rem; margin-top: 1rem;">
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">14+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Years Exp.</div>
+                                </div>
+                                <div style="text-align: center;">
+                                    <div style="font-weight: 600; color: var(--primary);">45+</div>
+                                    <div style="font-size: 0.75rem; color: var(--muted-foreground);">Publications</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Research Staff Section -->
+        <section style="background: var(--muted); padding: var(--spacing-3xl) 0;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Research Staff</h2>
+                    <p class="section-subtitle">
+                        Dedicated researchers advancing knowledge in STEM fields
+                    </p>
+                </div>
+                
+                <div class="team-grid">
+                    <div class="team-member card-hover">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face" alt="Dr. Alex Rodriguez">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Dr. Alex Rodriguez</h3>
+                            <p class="member-role">Research Scientist</p>
+                            <p class="member-specialty">Computational Biology</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member card-hover">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face" alt="Dr. Maria Petrov">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Dr. Maria Petrov</h3>
+                            <p class="member-role">Senior Researcher</p>
+                            <p class="member-specialty">Theoretical Physics</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member card-hover">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&crop=face" alt="Dr. James Kim">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Dr. James Kim</h3>
+                            <p class="member-role">Research Associate</p>
+                            <p class="member-specialty">Data Science</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Administrative Team Section -->
+        <section style="padding: var(--spacing-3xl) 0;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Administrative Team</h2>
+                    <p class="section-subtitle">
+                        Supporting excellence in education and student experience
+                    </p>
+                </div>
+                
+                <div class="team-grid">
+                    <div class="team-member card-hover">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face" alt="Lisa Thompson">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Lisa Thompson</h3>
+                            <p class="member-role">Academic Director</p>
+                            <p class="member-specialty">Educational Leadership</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member card-hover">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=400&fit=crop&crop=face" alt="Robert Anderson">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Robert Anderson</h3>
+                            <p class="member-role">Student Affairs Manager</p>
+                            <p class="member-specialty">Student Support Services</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member card-hover">
+                        <div class="member-image">
+                            <img src="https://images.unsplash.com/photo-1590086782792-42dd2350140d?w=400&h=400&fit=crop&crop=face" alt="Jennifer Lee">
+                            <div class="member-overlay">
+                                <button class="btn btn-small">View Profile</button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Jennifer Lee</h3>
+                            <p class="member-role">Program Coordinator</p>
+                            <p class="member-specialty">Operations Management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Join Our Team CTA -->
+        <section style="background: var(--primary); color: var(--primary-foreground); padding: var(--spacing-3xl) 0; text-align: center;">
+            <div class="container">
+                <h2 style="font-size: var(--font-size-3xl); margin-bottom: var(--spacing-lg);">Join Our Team</h2>
+                <p style="font-size: var(--font-size-lg); margin-bottom: var(--spacing-xl); opacity: 0.9; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Are you passionate about education and research? We're always looking for talented individuals to join our mission of advancing STEM education.
+                </p>
+                <a href="contact.html" class="btn btn-secondary" style="background: var(--primary-foreground); color: var(--primary);">
+                    View Open Positions
+                </a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-text">SMART</span>
+                        <span class="logo-subtitle">Academy</span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering the next generation of innovators through excellence in STEM education and research.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="programs.html#mathematics">Mathematics</a></li>
+                        <li><a href="programs.html#physics">Physics</a></li>
+                        <li><a href="programs.html#computer-science">Computer Science</a></li>
+                        <li><a href="programs.html#biology">Biology</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li>hello@smartacademy.org</li>
+                        <li>+998 (71) 123-45-67</li>
+                        <li>Tashkent, Uzbekistan</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SMART Academy. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Code of Conduct</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Team Member Modal -->
+    <div id="teamModal" class="modal">
+        <div class="modal-backdrop" onclick="closeTeamModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeTeamModal()">×</button>
+            <div id="modalContent">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

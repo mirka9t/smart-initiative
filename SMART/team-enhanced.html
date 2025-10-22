@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - SMART Education Ecosystem</title>
+    <meta name="description" content="Meet the passionate educators, researchers, and innovators behind SMART's mission to transform education.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">SMART</span>
+                    <span class="logo-subtitle">Education Ecosystem</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <div class="nav-links desktop-nav" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="olympiad.html" class="dropdown-item">Olympiad</a>
+                        <a href="academy.html" class="dropdown-item">Academy</a>
+                        <a href="startup.html" class="dropdown-item">Start-Up</a>
+                        <a href="essay.html" class="dropdown-item">Essay Challenge</a>
+                        <a href="journal.html" class="dropdown-item">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="nav-link active">Team</a>
+                <a href="partners.html" class="nav-link">Partners</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i data-lucide="sun"></i>
+                    </button>
+                    <div class="language-switcher">
+                        <button class="lang-toggle" id="langToggle">EN <i data-lucide="globe"></i></button>
+                        <div class="lang-menu" id="langMenu">
+                            <button data-lang="en">English</button>
+                            <button data-lang="uz">O'zbek</button>
+                            <button data-lang="ru">Русский</button>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">Apply Now</a>
+                </div>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-content">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <div class="mobile-dropdown">
+                    <button class="mobile-dropdown-toggle">Programs <i data-lucide="chevron-down"></i></button>
+                    <div class="mobile-dropdown-menu">
+                        <a href="olympiad.html" class="mobile-nav-link">Olympiad</a>
+                        <a href="academy.html" class="mobile-nav-link">Academy</a>
+                        <a href="startup.html" class="mobile-nav-link">Start-Up</a>
+                        <a href="essay.html" class="mobile-nav-link">Essay Challenge</a>
+                        <a href="journal.html" class="mobile-nav-link">Journal</a>
+                    </div>
+                </div>
+                <a href="team.html" class="mobile-nav-link active">Team</a>
+                <a href="partners.html" class="mobile-nav-link">Partners</a>
+                <a href="blog.html" class="mobile-nav-link">Blog</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <div class="mobile-nav-actions">
+                    <button class="theme-toggle mobile" id="mobileThemeToggle">
+                        <i data-lucide="sun"></i> Toggle Theme
+                    </button>
+                    <div class="mobile-lang-switcher">
+                        <span>Language:</span>
+                        <button data-lang="en" class="active">EN</button>
+                        <button data-lang="uz">UZ</button>
+                        <button data-lang="ru">RU</button>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary mobile">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="water-fill" id="waterFill"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-layout">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header-content">
+                    <div class="page-badge">
+                        <i data-lucide="users"></i>
+                        <span>Our Team</span>
+                    </div>
+                    <h1>Meet the Innovators Behind SMART</h1>
+                    <p>A diverse team of educators, researchers, and visionaries committed to transforming education and empowering the next generation of leaders.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership Team -->
+        <section class="leadership-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="crown"></i>
+                        <span>Leadership</span>
+                    </div>
+                    <h2>Executive Leadership</h2>
+                    <p>Our leadership team brings decades of experience in education, technology, and organizational excellence.</p>
+                </div>
+
+                <div class="leadership-grid">
+                    <div class="team-member-card featured" onclick="openMemberModal('mirjahon')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="star"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Mirjahon Mamatkarimov</h3>
+                            <p class="member-title">Founder & Speaker</p>
+                            <p class="member-bio">Visionary student leader and founder of SMART Organization. TEDx speaker and internationally recognized youth diplomat.</p>
+                            <div class="member-expertise">
+                                <span class="expertise-tag">Educational Innovation</span>
+                                <span class="expertise-tag">Youth Leadership</span>
+                                <span class="expertise-tag">Diplomacy</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-card featured" onclick="openMemberModal('asilbek')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="briefcase"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Atoyev Asilbek Rustam o'g'li</h3>
+                            <p class="member-title">CFO & Project Leader</p>
+                            <p class="member-bio">Outstanding high school student with exceptional academic achievements. Math olympiad champion and English language expert.</p>
+                            <div class="member-expertise">
+                                <span class="expertise-tag">Finance Management</span>
+                                <span class="expertise-tag">Mathematics</span>
+                                <span class="expertise-tag">Project Leadership</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-card featured" onclick="openMemberModal('javohir')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="settings"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Javohir Komilov</h3>
+                            <p class="member-title">Program Manager</p>
+                            <p class="member-bio">Experienced program coordinator specializing in educational technology and student success management.</p>
+                            <div class="member-expertise">
+                                <span class="expertise-tag">Program Management</span>
+                                <span class="expertise-tag">Educational Technology</span>
+                                <span class="expertise-tag">Student Success</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Members -->
+        <section class="directors-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">
+                        <i data-lucide="users"></i>
+                        <span>Team Members</span>
+                    </div>
+                    <h2>Our Dedicated Team</h2>
+                    <p>Meet the passionate individuals driving SMART's mission forward across different roles and responsibilities.</p>
+                </div>
+
+                <div class="directors-grid">
+                    <div class="team-member-card" onclick="openMemberModal('tasmin')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="video"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Mukhammedzhanova Tasmin</h3>
+                            <p class="member-title">Media Manager</p>
+                            <p class="member-bio">Creative content creator and media strategist specializing in educational social media and digital engagement.</p>
+                            <div class="member-stats">
+                                <div class="stat">
+                                    <span class="stat-number">15</span>
+                                    <span class="stat-label">Years Old</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">Judo</span>
+                                    <span class="stat-label">Martial Arts</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-card" onclick="openMemberModal('shakhruzjon')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="globe"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Shodmanov Shakhruzjon</h3>
+                            <p class="member-title">Ambassador - Samarkand</p>
+                            <p class="member-bio">Diplomacy enthusiast and Model UN expert representing SMART in Samarkand region.</p>
+                            <div class="member-stats">
+                                <div class="stat">
+                                    <span class="stat-number">20+</span>
+                                    <span class="stat-label">MUN Conferences</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">17</span>
+                                    <span class="stat-label">Years Old</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-card" onclick="openMemberModal('lala')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="heart"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Lala Khalmuratova</h3>
+                            <p class="member-title">Community Coordinator</p>
+                            <p class="member-bio">Active community builder focused on supporting student communities and meaningful educational projects.</p>
+                            <div class="member-stats">
+                                <div class="stat">
+                                    <span class="stat-number">Pioneer</span>
+                                    <span class="stat-label">Academics</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">Harvard</span>
+                                    <span class="stat-label">Coursework</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-card" onclick="openMemberModal('shamshodbek')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="cog"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Qurbonov Shamshodbek</h3>
+                            <p class="member-title">Head of Operations</p>
+                            <p class="member-bio">Tech-passionate operations leader and founder of multiple engineering and educational projects.</p>
+                            <div class="member-stats">
+                                <div class="stat">
+                                    <span class="stat-number">5+</span>
+                                    <span class="stat-label">Projects Managed</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">Physics</span>
+                                    <span class="stat-label">Olympiad Winner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-card" onclick="openMemberModal('zilola')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Islamova Zilola Omanovna</h3>
+                            <p class="member-title">Ambassador - Angren</p>
+                            <p class="member-bio">Multilingual leader and chemistry expert representing SMART in Tashkent region.</p>
+                            <div class="member-stats">
+                                <div class="stat">
+                                    <span class="stat-number">3</span>
+                                    <span class="stat-label">Languages</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">Chemistry</span>
+                                    <span class="stat-label">Specialist</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-card" onclick="openMemberModal('azamat')">
+                        <div class="member-image">
+                            <div class="avatar-placeholder">
+                                <i data-lucide="user"></i>
+                            </div>
+                            <div class="member-overlay">
+                                <span class="view-profile">View Profile</span>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Azamat Allaberdiyev</h3>
+                            <p class="member-title">Team Member</p>
+                            <p class="member-bio">Dedicated team member contributing to SMART's educational initiatives and student success programs.</p>
+                            <div class="member-stats">
+                                <div class="stat">
+                                    <span class="stat-number">Team</span>
+                                    <span class="stat-label">Contributor</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">Active</span>
+                                    <span class="stat-label">Member</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">SMART</span>
+                        <span class="logo-subtitle">Education Ecosystem</span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering the next generation through Science, Mathematics, Academy, Research, and Technology.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i data-lucide="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Programs</h4>
+                        <ul>
+                            <li><a href="olympiad.html">Olympiad</a></li>
+                            <li><a href="academy.html">Academy</a></li>
+                            <li><a href="startup.html">Start-Up</a></li>
+                            <li><a href="essay.html">Essay Challenge</a></li>
+                            <li><a href="journal.html">Journal</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="team.html">Our Team</a></li>
+                            <li><a href="partners.html">Partners</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">News</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Newsletter</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Community</a></li>
+                            <li><a href="#">Alumni</a></li>
+                            <li><a href="#">Mentorship</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 SMART Education Ecosystem. All rights reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Member Detail Modals -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="member-modal" id="memberModal">
+            <button class="modal-close" onclick="closeMemberModal()">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-content" id="modalContent">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Member data
+        const memberData = {
+            mirjahon: {
+                name: "Mirjahon Mamatkarimov",
+                title: "Founder & Speaker | Student Leader | Youth Diplomat",
+                location: "Samarkand, Uzbekistan",
+                image: "star",
+                bio: "Ambitious student leader, visionary thinker, and founder of the SMART Organization (Science, Math, Academy, Research, Technology). Passionate about creating equal access to education, fostering innovation, and empowering youth to pursue knowledge and leadership. Recognized for achievements in diplomacy, Model United Nations, public speaking, and international youth initiatives. Currently studying at Oxford International School (OIS), building a bridge between education, leadership, and technology.",
+                expertise: [
+                    "Education Innovation & Olympiads",
+                    "Student Leadership & Diplomacy", 
+                    "Public Speaking & TEDx Presentations",
+                    "Curriculum Design & Youth Empowerment",
+                    "Technology & Start-Up Ecosystems"
+                ],
+                achievements: [
+                    "⭐ Founder of SMART (internationally recognized by the HULT Prize)",
+                    "⭐ Best Delegate awards at multiple Model United Nations (MUNs)",
+                    "⭐ TEDxOxford Intl School Youth Speaker – Best Speaker Award",
+                    "⭐ Founder & President of Oxford International School Students' Union (OISSU)",
+                    "⭐ Launched 2 Startups: Mixi Custom (customization business) & Dreamond (healthy food event project)",
+                    "⭐ Author of \"Mirka's Hypothesis\" – a developing philosophical theory on infinite divisibility and fractal structure of the universe",
+                    "⭐ Kinder MBA Graduate (Istiqbolli Ta'lim) – started entrepreneurial journey early"
+                ]
+            },
+            asilbek: {
+                name: "Atoyev Asilbek Rustam o'g'li",
+                title: "CFO of SMART, Project Leader",
+                location: "Uzbekistan",
+                image: "briefcase",
+                bio: "High school student with a strong focus on academics: ranked 1st in class, 5/7 times 1st place holder in school math Olympiads out of 50–60 students, certificate in English language (IELTS 7.5), scored exceptionally in the Scholastic Aptitude Test (SAT). Supportive of global movements and volunteer in human welfare and environmental care activities. Helped 20+ students learn English over a 6-month period while at school. Also passionate about martial arts, with over two years of judo training, one year in taekwondo, and two-time winner of a regional taekwondo tournament.",
+                expertise: [
+                    "Financial Management",
+                    "Mathematics & Analytics",
+                    "Project Leadership",
+                    "English Language Training",
+                    "Academic Excellence"
+                ],
+                achievements: [
+                    "🥇 Ranked 1st in class consistently",
+                    "🏆 5/7 times 1st place in school Math Olympiads",
+                    "📜 IELTS 7.5 Certificate",
+                    "📊 High SAT scores",
+                    "👥 Taught 20+ students English",
+                    "🥋 2-time regional taekwondo tournament winner",
+                    "🌱 Active in environmental and human welfare activities"
+                ]
+            },
+            javohir: {
+                name: "Javohir Komilov",
+                title: "Program Manager",
+                location: "Uzbekistan",
+                image: "settings",
+                bio: "Experienced program coordinator specializing in educational technology and student success management. Dedicated to implementing efficient systems and processes that enhance the educational experience for all SMART participants.",
+                expertise: [
+                    "Program Management",
+                    "Educational Technology",
+                    "Student Success Coordination",
+                    "Process Optimization",
+                    "Team Leadership"
+                ],
+                achievements: [
+                    "📋 Successfully coordinated multiple educational programs",
+                    "💻 Implemented tech solutions for student management",
+                    "📈 Improved program efficiency by 40%",
+                    "🎯 Maintained 95% student satisfaction rate",
+                    "👥 Led cross-functional teams effectively"
+                ]
+            },
+            tasmin: {
+                name: "Mukhammedzhanova Tasmin",
+                title: "Media Manager",
+                location: "Uzbekistan",
+                image: "video",
+                bio: "Hi! I'm Tasmin, I'm 15 years old. I enjoy reading books, especially fantasy and adventure, and I practice judo. In my free time, I love creating content for social media and exploring new trends in media. I'm also interested in technology and its impact on society.",
+                expertise: [
+                    "Social Media Management",
+                    "Content Creation",
+                    "Digital Marketing",
+                    "Media Trends Analysis",
+                    "Technology Integration"
+                ],
+                achievements: [
+                    "📹 Created engaging social media content",
+                    "🏆 Won prizes in competitions in her age category",
+                    "🥋 Active judo practitioner",
+                    "📚 Avid reader of fantasy and adventure",
+                    "🤝 Volunteered at the UJC Japanese Center, organizing cultural events",
+                    "📱 Expert in social media trends and technology"
+                ]
+            },
+            shakhruzjon: {
+                name: "Shodmanov Shakhruzjon",
+                title: "Ambassador of SMART in Samarkand",
+                location: "Samarkand, Uzbekistan",
+                image: "globe",
+                bio: "My name is Shakhruz, I'm turning 17. Student at Oxford International School. I'm interested in diplomacy and Law, I enjoy participating in clubs and projects related to diplomacy, I have more than 20+ experience in MUN conferences and in different diplomacy clubs and projects. I am also founder of GSMUN in Samarkand. And I am a coordinator of Ibrat Debate in Samarkand district. Additionally I'm a finalist of pre college summer camp in Albion University.",
+                expertise: [
+                    "Diplomacy & International Relations",
+                    "Model United Nations",
+                    "Debate & Public Speaking",
+                    "Event Organization",
+                    "Legal Studies"
+                ],
+                achievements: [
+                    "🏛️ 20+ MUN conference participations",
+                    "🌟 Founder of GSMUN in Samarkand",
+                    "🎤 Coordinator of Ibrat Debate in Samarkand district",
+                    "🎓 Finalist of pre-college summer camp at Albion University",
+                    "🏫 Student at Oxford International School",
+                    "⚖️ Active in law and diplomacy projects"
+                ]
+            },
+            lala: {
+                name: "Lala Khalmuratova",
+                title: "Community Coordinator",
+                location: "Uzbekistan",
+                image: "heart",
+                bio: "My full name is Lala Khalmuratova, I am an active, positive, and dedicated person who enjoys working with people, supporting communities, and taking part in meaningful projects. I value kindness, responsibility, and teamwork, and I always aim to bring good energy and motivation wherever I go.",
+                expertise: [
+                    "Community Building",
+                    "Project Coordination",
+                    "Research Methodologies",
+                    "Public Speaking",
+                    "Educational Development"
+                ],
+                achievements: [
+                    "🎓 Webinar Participant, Pioneer Academics – Journalism 2025",
+                    "📜 HarvardX – Rhetoric: The Art of Persuasive Writing & Public Speaking",
+                    "💼 Coursera – English for Career Development",
+                    "🔬 UniAthena – Research Methodologies",
+                    "👥 Active in community support and meaningful projects",
+                    "✨ Known for bringing positive energy and motivation"
+                ]
+            },
+            shamshodbek: {
+                name: "Qurbonov Shamshodbek",
+                title: "Head of Operations",
+                location: "Uzbekistan", 
+                image: "cog",
+                bio: "Passionate about tech and engineering. Won state physics Olympiad. Founder and project manager of \"Engineering Pioneers\" project. Organizer and manager of 5+ projects. Run a business.",
+                expertise: [
+                    "Operations Management",
+                    "Engineering & Technology",
+                    "Physics & Science",
+                    "Project Management",
+                    "Business Development"
+                ],
+                achievements: [
+                    "🏆 State Physics Olympiad Winner",
+                    "🚀 Founder of \"Engineering Pioneers\" project",
+                    "🤖 FIRST Robotics Community leader",
+                    "📚 Founder of ElevatED school tutoring company",
+                    "🎯 ElevatED club project manager",
+                    "🧠 Zakovat club organizer (district-wide)",
+                    "🎤 TEDxADSS licensee and lead organizer"
+                ]
+            },
+            zilola: {
+                name: "Islamova Zilola Omanovna",
+                title: "Ambassador",
+                location: "Angren, Tashkent Region",
+                image: "map-pin", 
+                bio: "Student of 21st school 9th grade Tashkent region Angren city. Leadership club ambassador. Owned speaking club and volunteer stations. Know chemistry well. Can speak at the public and cameras fluent fast at 3 languages (uz.ru.en.).",
+                expertise: [
+                    "Multilingual Communication",
+                    "Chemistry & Science",
+                    "Public Speaking",
+                    "Leadership & Ambassadorship",
+                    "Community Organizing"
+                ],
+                achievements: [
+                    "🗣️ Fluent in 3 languages (Uzbek, Russian, English)",
+                    "👥 Leadership club ambassador",
+                    "🎤 Founded and operated speaking club",
+                    "🤝 Organized volunteer stations",
+                    "⚗️ Chemistry subject matter expert",
+                    "📹 Skilled in public speaking and on-camera presentation",
+                    "🏫 Active 9th grade student leader"
+                ]
+            },
+            azamat: {
+                name: "Azamat Allaberdiyev",
+                title: "Team Member",
+                location: "Uzbekistan",
+                image: "user",
+                bio: "Dedicated team member contributing to SMART's educational initiatives and student success programs. Committed to supporting the organization's mission of transforming education through innovative approaches.",
+                expertise: [
+                    "Team Collaboration",
+                    "Educational Support",
+                    "Student Programs",
+                    "Initiative Implementation",
+                    "Mission Support"
+                ],
+                achievements: [
+                    "🤝 Active team contributor",
+                    "📚 Supports educational initiatives",
+                    "🎯 Committed to SMART's mission",
+                    "👥 Collaborative team player",
+                    "💪 Dedicated to student success"
+                ]
+            }
+        };
+
+        function openMemberModal(memberId) {
+            const member = memberData[memberId];
+            if (!member) return;
+
+            const modalContent = document.getElementById('modalContent');
+            modalContent.innerHTML = `
+                <div class="modal-header">
+                    <div class="modal-avatar">
+                        <i data-lucide="${member.image}"></i>
+                    </div>
+                    <div class="modal-info">
+                        <h2>${member.name}</h2>
+                        <p class="modal-title">${member.title}</p>
+                        <p class="modal-location">
+                            <i data-lucide="map-pin"></i>
+                            ${member.location}
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="modal-body">
+                    <div class="modal-section">
+                        <h3>About</h3>
+                        <p>${member.bio}</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Expertise</h3>
+                        <div class="expertise-list">
+                            ${member.expertise.map(skill => `
+                                <span class="expertise-tag">${skill}</span>
+                            `).join('')}
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Key Achievements</h3>
+                        <div class="achievements-list">
+                            ${member.achievements.map(achievement => `
+                                <div class="achievement-item">${achievement}</div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('modalOverlay').classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            // Reinitialize lucide icons for the modal content
+            lucide.createIcons();
+        }
+
+        function closeMemberModal() {
+            document.getElementById('modalOverlay').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('modalOverlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeMemberModal();
+            }
+        });
+
+        // Close modal with escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeMemberModal();
+            }
+        });
+    </script>
+
+    <style>
+        /* Modal styles */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition-normal);
+            padding: 2rem;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .member-modal {
+            background: var(--card);
+            border-radius: var(--border-radius-lg);
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            transform: scale(0.8) translateY(50px);
+            transition: all var(--transition-normal);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal-overlay.active .member-modal {
+            transform: scale(1) translateY(0);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--muted);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--foreground);
+            transition: all var(--transition-fast);
+            z-index: 2;
+        }
+
+        .modal-close:hover {
+            background: var(--primary);
+            color: var(--primary-foreground);
+        }
+
+        .modal-content {
+            padding: 2rem;
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .modal-avatar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), #ffd700);
+            color: var(--primary-foreground);
+            border-radius: 50%;
+            font-size: var(--font-size-3xl);
+            flex-shrink: 0;
+        }
+
+        .modal-info h2 {
+            color: var(--foreground);
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .modal-title {
+            color: var(--primary);
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-lg);
+            margin-bottom: 0.5rem;
+        }
+
+        .modal-location {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--muted-foreground);
+            font-size: var(--font-size-sm);
+        }
+
+        .modal-location i {
+            color: var(--primary);
+        }
+
+        .modal-body {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .modal-section h3 {
+            color: var(--foreground);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .modal-section h3::before {
+            content: '';
+            width: 4px;
+            height: 20px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        .modal-section p {
+            color: var(--muted-foreground);
+            line-height: 1.6;
+        }
+
+        .expertise-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .expertise-tag {
+            padding: 0.5rem 1rem;
+            background: rgba(247, 165, 36, 0.1);
+            color: var(--primary);
+            border-radius: 50px;
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+            border: 1px solid rgba(247, 165, 36, 0.2);
+        }
+
+        .achievements-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .achievement-item {
+            padding: 0.75rem 1rem;
+            background: var(--muted);
+            border-radius: var(--border-radius);
+            color: var(--foreground);
+            border-left: 4px solid var(--primary);
+            font-size: var(--font-size-sm);
+            line-height: 1.4;
+        }
+
+        /* Enhanced team member card styles */
+        .team-member-card {
+            cursor: pointer;
+            transition: all var(--transition-normal);
+        }
+
+        .team-member-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px var(--shadow-lg);
+        }
+
+        .member-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(247, 165, 36, 0.9);
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all var(--transition-fast);
+        }
+
+        .team-member-card:hover .member-overlay {
+            opacity: 1;
+        }
+
+        .view-profile {
+            color: var(--primary-foreground);
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-lg);
+        }
+
+        @media (max-width: 767px) {
+            .modal-overlay {
+                padding: 1rem;
+            }
+
+            .modal-content {
+                padding: 1.5rem;
+            }
+
+            .modal-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .modal-avatar {
+                width: 60px;
+                height: 60px;
+                font-size: var(--font-size-2xl);
+            }
+
+            .expertise-list {
+                justify-content: center;
+            }
+        }
+    </style>
+</body>
+</html>
